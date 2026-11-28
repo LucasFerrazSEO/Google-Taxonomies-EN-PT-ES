@@ -1,0 +1,705 @@
+id,parent_id,level,name_en,name_pt_br,name_es,path_en,path_pt_br,path_es
+150,,1,Attractions,Atrações,Atracciones,Attractions,Atrações,Atracciones
+151,150,2,Amusement and Theme Parks,Parques de diversões e temáticos,Parques de diversiones y temáticos,Attractions > Amusement and Theme Parks,Atrações > Parques de diversões e temáticos,Atracciones > Parques de diversiones y temáticos
+179,150,2,Bars & Restaurants,Bares e restaurantes,Bares y restaurantes,Attractions > Bars & Restaurants,Atrações > Bares e restaurantes,Atracciones > Bares y restaurantes
+181,150,2,Casinos & Gambling,Cassinos e jogos de azar,Casinos y juegos de azar,Attractions > Casinos & Gambling,Atrações > Cassinos e jogos de azar,Atracciones > Casinos y juegos de azar
+153,150,2,Historic Site and Landmark Tours,Passeios por locais históricos e monumentos,Recorridos por sitios históricos y monumentos,Attractions > Historic Site and Landmark Tours,Atrações > Passeios por locais históricos e monumentos,Atracciones > Recorridos por sitios históricos y monumentos
+154,150,2,Malls & Shopping Centers,Shoppings e centros comerciais,Centros comerciales,Attractions > Malls & Shopping Centers,Atrações > Shoppings e centros comerciais,Atracciones > Centros comerciales
+155,150,2,Museums & Galleries,Museus e galerias,Museos y galerías,Attractions > Museums & Galleries,Atrações > Museus e galerias,Atracciones > Museos y galerías
+158,150,2,Nightclubs,Casas noturnas,Discotecas,Attractions > Nightclubs,Atrações > Casas noturnas,Atracciones > Discotecas
+159,150,2,Outdoor Activities,Atividades ao ar livre,Actividades al aire libre,Attractions > Outdoor Activities,Atrações > Atividades ao ar livre,Atracciones > Actividades al aire libre
+160,150,2,Parks & Nature,Parques e natureza,Parques y naturaleza,Attractions > Parks & Nature,Atrações > Parques e natureza,Atracciones > Parques y naturaleza
+177,150,2,Theater Venues,Teatros e casas de espetáculo,Teatros y salas de espectáculos,Attractions > Theater Venues,Atrações > Teatros e casas de espetáculo,Atracciones > Teatros y salas de espectáculos
+178,150,2,Zoos & Aquariums,Zoológicos e aquários,Zoológicos y acuarios,Attractions > Zoos & Aquariums,Atrações > Zoológicos e aquários,Atracciones > Zoológicos y acuarios
+1,,1,Automotive,Automotivo,Automotor,Automotive,Automotivo,Automotor
+2,1,2,Auto Body Styles,Tipos de carroceria,Tipos de carrocería,Automotive > Auto Body Styles,Automotivo > Tipos de carroceria,Automotor > Tipos de carrocería
+3,2,3,Commercial Trucks,Caminhões comerciais,Camiones comerciales,Automotive > Auto Body Styles > Commercial Trucks,Automotivo > Tipos de carroceria > Caminhões comerciais,Automotor > Tipos de carrocería > Camiones comerciales
+8,2,3,Convertible,Conversível,Convertible,Automotive > Auto Body Styles > Convertible,Automotivo > Tipos de carroceria > Conversível,Automotor > Tipos de carrocería > Convertible
+9,2,3,Coupe,Cupê,Cupé,Automotive > Auto Body Styles > Coupe,Automotivo > Tipos de carroceria > Cupê,Automotor > Tipos de carrocería > Cupé
+10,2,3,Crossover,Crossover,Crossover,Automotive > Auto Body Styles > Crossover,Automotivo > Tipos de carroceria > Crossover,Automotor > Tipos de carrocería > Crossover
+11,2,3,Hatchback,Hatch,Hatchback,Automotive > Auto Body Styles > Hatchback,Automotivo > Tipos de carroceria > Hatch,Automotor > Tipos de carrocería > Hatchback
+12,2,3,Microcar,Microcarro,Microcoche,Automotive > Auto Body Styles > Microcar,Automotivo > Tipos de carroceria > Microcarro,Automotor > Tipos de carrocería > Microcoche
+13,2,3,Minivan,Minivan,Minivan,Automotive > Auto Body Styles > Minivan,Automotivo > Tipos de carroceria > Minivan,Automotor > Tipos de carrocería > Minivan
+14,2,3,Off-Road Vehicles,Veículos off-road,Vehículos todoterreno,Automotive > Auto Body Styles > Off-Road Vehicles,Automotivo > Tipos de carroceria > Veículos off-road,Automotor > Tipos de carrocería > Vehículos todoterreno
+15,2,3,Pickup Trucks,Picapes,Camionetas pickup,Automotive > Auto Body Styles > Pickup Trucks,Automotivo > Tipos de carroceria > Picapes,Automotor > Tipos de carrocería > Camionetas pickup
+4,2,3,Sedan,Sedã,Sedán,Automotive > Auto Body Styles > Sedan,Automotivo > Tipos de carroceria > Sedã,Automotor > Tipos de carrocería > Sedán
+5,2,3,Station Wagon,Perua,Station wagon,Automotive > Auto Body Styles > Station Wagon,Automotivo > Tipos de carroceria > Perua,Automotor > Tipos de carrocería > Station wagon
+6,2,3,SUV,SUV,SUV,Automotive > Auto Body Styles > SUV,Automotivo > Tipos de carroceria > SUV,Automotor > Tipos de carrocería > SUV
+7,2,3,Van,Van,Furgoneta,Automotive > Auto Body Styles > Van,Automotivo > Tipos de carroceria > Van,Automotor > Tipos de carrocería > Furgoneta
+30,1,2,Auto Buying and Selling,Compra e venda de veículos,Compra y venta de vehículos,Automotive > Auto Buying and Selling,Automotivo > Compra e venda de veículos,Automotor > Compra y venta de vehículos
+31,1,2,Auto Insurance,Seguro de automóvel,Seguro de auto,Automotive > Auto Insurance,Automotivo > Seguro de automóvel,Automotor > Seguro de auto
+32,1,2,Auto Parts,Autopeças,Autopartes,Automotive > Auto Parts,Automotivo > Autopeças,Automotor > Autopartes
+33,1,2,Auto Recalls,Recall de veículos,Llamados a revisión de vehículos,Automotive > Auto Recalls,Automotivo > Recall de veículos,Automotor > Llamados a revisión de vehículos
+41,1,2,Auto Rentals,Aluguel de carros,Alquiler de autos,Automotive > Auto Rentals,Automotivo > Aluguel de carros,Automotor > Alquiler de autos
+34,1,2,Auto Repair,Manutenção e reparo de veículos,Reparación de vehículos,Automotive > Auto Repair,Automotivo > Manutenção e reparo de veículos,Automotor > Reparación de vehículos
+35,1,2,Auto Safety,Segurança automotiva,Seguridad automotriz,Automotive > Auto Safety,Automotivo > Segurança automotiva,Automotor > Seguridad automotriz
+36,1,2,Auto Shows,Salões do automóvel,Salones del automóvil,Automotive > Auto Shows,Automotivo > Salões do automóvel,Automotor > Salones del automóvil
+37,1,2,Auto Technology,Tecnologia automotiva,Tecnología automotriz,Automotive > Auto Technology,Automotivo > Tecnologia automotiva,Automotor > Tecnología automotriz
+38,37,3,Auto Infotainment Technologies,Sistemas de infoentretenimento automotivo,Sistemas de infoentretenimiento automotriz,Automotive > Auto Technology > Auto Infotainment Technologies,Automotivo > Tecnologia automotiva > Sistemas de infoentretenimento automotivo,Automotor > Tecnología automotriz > Sistemas de infoentretenimiento automotriz
+39,37,3,Auto Navigation Systems,Sistemas de navegação automotiva,Sistemas de navegación para autos,Automotive > Auto Technology > Auto Navigation Systems,Automotivo > Tecnologia automotiva > Sistemas de navegação automotiva,Automotor > Tecnología automotriz > Sistemas de navegación para autos
+40,37,3,Auto Safety Technologies,Tecnologias de segurança automotiva,Tecnologías de seguridad automotriz,Automotive > Auto Technology > Auto Safety Technologies,Automotivo > Tecnologia automotiva > Tecnologias de segurança automotiva,Automotor > Tecnología automotriz > Tecnologías de seguridad automotriz
+16,1,2,Auto Type,Tipos de veículo,Tipos de vehículo,Automotive > Auto Type,Automotivo > Tipos de veículo,Automotor > Tipos de vehículo
+17,16,3,Budget Cars,Carros populares,Autos económicos,Automotive > Auto Type > Budget Cars,Automotivo > Tipos de veículo > Carros populares,Automotor > Tipos de vehículo > Autos económicos
+18,16,3,Certified Pre-Owned Cars,Seminovos certificados,Usados certificados,Automotive > Auto Type > Certified Pre-Owned Cars,Automotivo > Tipos de veículo > Seminovos certificados,Automotor > Tipos de vehículo > Usados certificados
+19,16,3,Classic Cars,Carros clássicos,Autos clásicos,Automotive > Auto Type > Classic Cars,Automotivo > Tipos de veículo > Carros clássicos,Automotor > Tipos de vehículo > Autos clásicos
+20,16,3,Concept Cars,Carros-conceito,Autos conceptuales,Automotive > Auto Type > Concept Cars,Automotivo > Tipos de veículo > Carros-conceito,Automotor > Tipos de vehículo > Autos conceptuales
+21,16,3,Driverless Cars,Carros autônomos,Autos autónomos,Automotive > Auto Type > Driverless Cars,Automotivo > Tipos de veículo > Carros autônomos,Automotor > Tipos de vehículo > Autos autónomos
+22,16,3,Green Vehicles,Veículos sustentáveis,Vehículos ecológicos,Automotive > Auto Type > Green Vehicles,Automotivo > Tipos de veículo > Veículos sustentáveis,Automotor > Tipos de vehículo > Vehículos ecológicos
+23,16,3,Luxury Cars,Carros de luxo,Autos de lujo,Automotive > Auto Type > Luxury Cars,Automotivo > Tipos de veículo > Carros de luxo,Automotor > Tipos de vehículo > Autos de lujo
+24,16,3,Performance Cars,Carros esportivos,Autos deportivos,Automotive > Auto Type > Performance Cars,Automotivo > Tipos de veículo > Carros esportivos,Automotor > Tipos de vehículo > Autos deportivos
+25,1,2,Car Culture,Cultura automotiva,Cultura automotriz,Automotive > Car Culture,Automotivo > Cultura automotiva,Automotor > Cultura automotriz
+26,1,2,Dash Cam Videos,Vídeos de câmera veicular,Videos de cámaras para autos,Automotive > Dash Cam Videos,Automotivo > Vídeos de câmera veicular,Automotor > Videos de cámaras para autos
+27,1,2,Motorcycles,Motocicletas,Motocicletas,Automotive > Motorcycles,Automotivo > Motocicletas,Automotor > Motocicletas
+28,1,2,Road-Side Assistance,Assistência na estrada,Asistencia en carretera,Automotive > Road-Side Assistance,Automotivo > Assistência na estrada,Automotor > Asistencia en carretera
+29,1,2,Scooters,Scooters,Scooters,Automotive > Scooters,Automotivo > Scooters,Automotor > Scooters
+42,,1,Books and Literature,Livros e literatura,Libros y literatura,Books and Literature,Livros e literatura,Libros y literatura
+43,42,2,Art and Photography,Arte e fotografia,Arte y fotografía,Books and Literature > Art and Photography,Livros e literatura > Arte e fotografia,Libros y literatura > Arte y fotografía
+46,42,2,Comics and Graphic Novels,Quadrinhos e graphic novels,Cómics y novelas gráficas,Books and Literature > Comics and Graphic Novels,Livros e literatura > Quadrinhos e graphic novels,Libros y literatura > Cómics y novelas gráficas
+48,42,2,Fiction,Ficção,Ficción,Books and Literature > Fiction,Livros e literatura > Ficção,Libros y literatura > Ficción
+49,42,2,Poetry,Poesia,Poesía,Books and Literature > Poetry,Livros e literatura > Poesia,Libros y literatura > Poesía
+52,,1,Business and Finance,Negócios e finanças,Negocios y finanzas,Business and Finance,Negócios e finanças,Negocios y finanzas
+53,52,2,Business,Negócios,Negocios,Business and Finance > Business,Negócios e finanças > Negócios,Negocios y finanzas > Negocios
+54,53,3,Business Accounting & Finance,Contabilidade e finanças empresariais,Contabilidad y finanzas empresariales,Business and Finance > Business > Business Accounting & Finance,Negócios e finanças > Negócios > Contabilidade e finanças empresariais,Negocios y finanzas > Negocios > Contabilidad y finanzas empresariales
+62,53,3,Business Administration,Administração de empresas,Administración de empresas,Business and Finance > Business > Business Administration,Negócios e finanças > Negócios > Administração de empresas,Negocios y finanzas > Negocios > Administración de empresas
+63,53,3,Business Banking & Finance,Bancos e finanças empresariais,Banca y finanzas empresariales,Business and Finance > Business > Business Banking & Finance,Negócios e finanças > Negócios > Bancos e finanças empresariais,Negocios y finanzas > Negocios > Banca y finanzas empresariales
+64,63,4,Angel Investment,Investimento-anjo,Inversión ángel,Business and Finance > Business > Business Banking & Finance > Angel Investment,Negócios e finanças > Negócios > Bancos e finanças empresariais > Investimento-anjo,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Inversión ángel
+65,63,4,Bankruptcy,Falência,Quiebra,Business and Finance > Business > Business Banking & Finance > Bankruptcy,Negócios e finanças > Negócios > Bancos e finanças empresariais > Falência,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Quiebra
+66,63,4,Business Loans,Empréstimos empresariais,Préstamos empresariales,Business and Finance > Business > Business Banking & Finance > Business Loans,Negócios e finanças > Negócios > Bancos e finanças empresariais > Empréstimos empresariais,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Préstamos empresariales
+67,63,4,Debt Factoring & Invoice Discounting,Factoring e desconto de recebíveis,Factoraje y descuento de facturas,Business and Finance > Business > Business Banking & Finance > Debt Factoring & Invoice Discounting,Negócios e finanças > Negócios > Bancos e finanças empresariais > Factoring e desconto de recebíveis,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Factoraje y descuento de facturas
+68,63,4,Mergers and Acquisitions,Fusões e aquisições,Fusiones y adquisiciones,Business and Finance > Business > Business Banking & Finance > Mergers and Acquisitions,Negócios e finanças > Negócios > Bancos e finanças empresariais > Fusões e aquisições,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Fusiones y adquisiciones
+69,63,4,Private Equity,Private equity,Capital privado,Business and Finance > Business > Business Banking & Finance > Private Equity,Negócios e finanças > Negócios > Bancos e finanças empresariais > Private equity,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Capital privado
+70,63,4,Sale & Lease Back,Sale and leaseback,Venta con arrendamiento posterior,Business and Finance > Business > Business Banking & Finance > Sale & Lease Back,Negócios e finanças > Negócios > Bancos e finanças empresariais > Sale and leaseback,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Venta con arrendamiento posterior
+71,63,4,Venture Capital,Capital de risco,Capital de riesgo,Business and Finance > Business > Business Banking & Finance > Venture Capital,Negócios e finanças > Negócios > Bancos e finanças empresariais > Capital de risco,Negocios y finanzas > Negocios > Banca y finanzas empresariales > Capital de riesgo
+72,53,3,Business I.T.,TI empresarial,TI empresarial,Business and Finance > Business > Business I.T.,Negócios e finanças > Negócios > TI empresarial,Negocios y finanzas > Negocios > TI empresarial
+73,53,3,Business Operations,Operações empresariais,Operaciones empresariales,Business and Finance > Business > Business Operations,Negócios e finanças > Negócios > Operações empresariais,Negocios y finanzas > Negocios > Operaciones empresariales
+79,53,3,Business Utilities,Serviços básicos para empresas,Servicios básicos para empresas,Business and Finance > Business > Business Utilities,Negócios e finanças > Negócios > Serviços básicos para empresas,Negocios y finanzas > Negocios > Servicios básicos para empresas
+74,53,3,Consumer Issues,Direitos do consumidor,Asuntos del consumidor,Business and Finance > Business > Consumer Issues,Negócios e finanças > Negócios > Direitos do consumidor,Negocios y finanzas > Negocios > Asuntos del consumidor
+75,74,4,Recalls,Recall de produtos,Retiros de productos,Business and Finance > Business > Consumer Issues > Recalls,Negócios e finanças > Negócios > Direitos do consumidor > Recall de produtos,Negocios y finanzas > Negocios > Asuntos del consumidor > Retiros de productos
+76,53,3,Executive Leadership & Management,Liderança e gestão executiva,Liderazgo y gestión ejecutiva,Business and Finance > Business > Executive Leadership & Management,Negócios e finanças > Negócios > Liderança e gestão executiva,Negocios y finanzas > Negocios > Liderazgo y gestión ejecutiva
+77,53,3,Government Business,Negócios com o governo,Negocios con el gobierno,Business and Finance > Business > Government Business,Negócios e finanças > Negócios > Negócios com o governo,Negocios y finanzas > Negocios > Negocios con el gobierno
+78,53,3,Green Solutions,Soluções sustentáveis,Soluciones sustentables,Business and Finance > Business > Green Solutions,Negócios e finanças > Negócios > Soluções sustentáveis,Negocios y finanzas > Negocios > Soluciones sustentables
+55,53,3,Human Resources,Recursos humanos,Recursos humanos,Business and Finance > Business > Human Resources,Negócios e finanças > Negócios > Recursos humanos,Negocios y finanzas > Negocios > Recursos humanos
+56,53,3,Large Business,Grandes empresas,Grandes empresas,Business and Finance > Business > Large Business,Negócios e finanças > Negócios > Grandes empresas,Negocios y finanzas > Negocios > Grandes empresas
+57,53,3,Logistics,Logística,Logística,Business and Finance > Business > Logistics,Negócios e finanças > Negócios > Logística,Negocios y finanzas > Negocios > Logística
+58,53,3,Marketing and Advertising,Marketing e publicidade,Marketing y publicidad,Business and Finance > Business > Marketing and Advertising,Negócios e finanças > Negócios > Marketing e publicidade,Negocios y finanzas > Negocios > Marketing y publicidad
+59,53,3,Sales,Vendas,Ventas,Business and Finance > Business > Sales,Negócios e finanças > Negócios > Vendas,Negocios y finanzas > Negocios > Ventas
+60,53,3,Small and Medium-sized Business,Pequenas e médias empresas,Pequeñas y medianas empresas,Business and Finance > Business > Small and Medium-sized Business,Negócios e finanças > Negócios > Pequenas e médias empresas,Negocios y finanzas > Negocios > Pequeñas y medianas empresas
+61,53,3,Startups,Startups,Startups,Business and Finance > Business > Startups,Negócios e finanças > Negócios > Startups,Negocios y finanzas > Negocios > Startups
+80,52,2,Economy,Economia,Economía,Business and Finance > Economy,Negócios e finanças > Economia,Negocios y finanzas > Economía
+81,80,3,Commodities,Commodities,Materias primas,Business and Finance > Economy > Commodities,Negócios e finanças > Economia > Commodities,Negocios y finanzas > Economía > Materias primas
+82,80,3,Currencies,Moedas,Divisas,Business and Finance > Economy > Currencies,Negócios e finanças > Economia > Moedas,Negocios y finanzas > Economía > Divisas
+83,80,3,Financial Crisis,Crise financeira,Crisis financiera,Business and Finance > Economy > Financial Crisis,Negócios e finanças > Economia > Crise financeira,Negocios y finanzas > Economía > Crisis financiera
+84,80,3,Financial Reform,Reforma financeira,Reforma financiera,Business and Finance > Economy > Financial Reform,Negócios e finanças > Economia > Reforma financeira,Negocios y finanzas > Economía > Reforma financiera
+85,80,3,Financial Regulation,Regulação financeira,Regulación financiera,Business and Finance > Economy > Financial Regulation,Negócios e finanças > Economia > Regulação financeira,Negocios y finanzas > Economía > Regulación financiera
+86,80,3,Gasoline Prices,Preço dos combustíveis,Precios de la gasolina,Business and Finance > Economy > Gasoline Prices,Negócios e finanças > Economia > Preço dos combustíveis,Negocios y finanzas > Economía > Precios de la gasolina
+87,80,3,Housing Market,Mercado imobiliário,Mercado de vivienda,Business and Finance > Economy > Housing Market,Negócios e finanças > Economia > Mercado imobiliário,Negocios y finanzas > Economía > Mercado de vivienda
+88,80,3,Interest Rates,Taxas de juros,Tasas de interés,Business and Finance > Economy > Interest Rates,Negócios e finanças > Economia > Taxas de juros,Negocios y finanzas > Economía > Tasas de interés
+89,80,3,Job Market,Mercado de trabalho,Mercado laboral,Business and Finance > Economy > Job Market,Negócios e finanças > Economia > Mercado de trabalho,Negocios y finanzas > Economía > Mercado laboral
+90,52,2,Industries,Setores,Industrias,Business and Finance > Industries,Negócios e finanças > Setores,Negocios y finanzas > Industrias
+91,90,3,Advertising Industry,Setor de publicidade,Industria publicitaria,Business and Finance > Industries > Advertising Industry,Negócios e finanças > Setores > Setor de publicidade,Negocios y finanzas > Industrias > Industria publicitaria
+102,90,3,Agriculture,Agricultura,Agricultura,Business and Finance > Industries > Agriculture,Negócios e finanças > Setores > Agricultura,Negocios y finanzas > Industrias > Agricultura
+113,90,3,Apparel Industry,Setor de vestuário,Industria de la indumentaria,Business and Finance > Industries > Apparel Industry,Negócios e finanças > Setores > Setor de vestuário,Negocios y finanzas > Industrias > Industria de la indumentaria
+117,90,3,Automotive Industry,Setor automotivo,Industria automotriz,Business and Finance > Industries > Automotive Industry,Negócios e finanças > Setores > Setor automotivo,Negocios y finanzas > Industrias > Industria automotriz
+118,90,3,Aviation Industry,Setor de aviação,Industria de la aviación,Business and Finance > Industries > Aviation Industry,Negócios e finanças > Setores > Setor de aviação,Negocios y finanzas > Industrias > Industria de la aviación
+119,90,3,Biotech and Biomedical Industry,Setor de biotecnologia e biomedicina,Industria biotecnológica y biomédica,Business and Finance > Industries > Biotech and Biomedical Industry,Negócios e finanças > Setores > Setor de biotecnologia e biomedicina,Negocios y finanzas > Industrias > Industria biotecnológica y biomédica
+120,90,3,Civil Engineering Industry,Setor de engenharia civil,Industria de la ingeniería civil,Business and Finance > Industries > Civil Engineering Industry,Negócios e finanças > Setores > Setor de engenharia civil,Negocios y finanzas > Industrias > Industria de la ingeniería civil
+121,90,3,Construction Industry,Setor de construção,Industria de la construcción,Business and Finance > Industries > Construction Industry,Negócios e finanças > Setores > Setor de construção,Negocios y finanzas > Industrias > Industria de la construcción
+122,90,3,Defense Industry,Setor de defesa,Industria de defensa,Business and Finance > Industries > Defense Industry,Negócios e finanças > Setores > Setor de defesa,Negocios y finanzas > Industrias > Industria de defensa
+92,90,3,Education industry,Setor de educação,Industria educativa,Business and Finance > Industries > Education industry,Negócios e finanças > Setores > Setor de educação,Negocios y finanzas > Industrias > Industria educativa
+93,90,3,Entertainment Industry,Setor de entretenimento,Industria del entretenimiento,Business and Finance > Industries > Entertainment Industry,Negócios e finanças > Setores > Setor de entretenimento,Negocios y finanzas > Industrias > Industria del entretenimiento
+94,90,3,Environmental Services Industry,Setor de serviços ambientais,Industria de servicios ambientales,Business and Finance > Industries > Environmental Services Industry,Negócios e finanças > Setores > Setor de serviços ambientais,Negocios y finanzas > Industrias > Industria de servicios ambientales
+95,90,3,Financial Industry,Setor financeiro,Sector financiero,Business and Finance > Industries > Financial Industry,Negócios e finanças > Setores > Setor financeiro,Negocios y finanzas > Industrias > Sector financiero
+96,90,3,Food Industry,Setor de alimentos,Industria alimentaria,Business and Finance > Industries > Food Industry,Negócios e finanças > Setores > Setor de alimentos,Negocios y finanzas > Industrias > Industria alimentaria
+97,90,3,Healthcare Industry,Setor de saúde,Sector salud,Business and Finance > Industries > Healthcare Industry,Negócios e finanças > Setores > Setor de saúde,Negocios y finanzas > Industrias > Sector salud
+98,90,3,Hospitality Industry,Setor de hotelaria,Industria hotelera,Business and Finance > Industries > Hospitality Industry,Negócios e finanças > Setores > Setor de hotelaria,Negocios y finanzas > Industrias > Industria hotelera
+99,90,3,Information Services Industry,Setor de serviços de informação,Industria de servicios de información,Business and Finance > Industries > Information Services Industry,Negócios e finanças > Setores > Setor de serviços de informação,Negocios y finanzas > Industrias > Industria de servicios de información
+100,90,3,Legal Services Industry,Setor de serviços jurídicos,Sector de servicios legales,Business and Finance > Industries > Legal Services Industry,Negócios e finanças > Setores > Setor de serviços jurídicos,Negocios y finanzas > Industrias > Sector de servicios legales
+101,90,3,Logistics and Transportation Industry,Setor de logística e transporte,Industria de logística y transporte,Business and Finance > Industries > Logistics and Transportation Industry,Negócios e finanças > Setores > Setor de logística e transporte,Negocios y finanzas > Industrias > Industria de logística y transporte
+103,90,3,Management Consulting Industry,Setor de consultoria de gestão,Industria de consultoría de gestión,Business and Finance > Industries > Management Consulting Industry,Negócios e finanças > Setores > Setor de consultoria de gestão,Negocios y finanzas > Industrias > Industria de consultoría de gestión
+104,90,3,Manufacturing Industry,Setor de manufatura,Industria manufacturera,Business and Finance > Industries > Manufacturing Industry,Negócios e finanças > Setores > Setor de manufatura,Negocios y finanzas > Industrias > Industria manufacturera
+105,90,3,Mechanical and Industrial Engineering Industry,Setor de engenharia mecânica e industrial,Industria de la ingeniería mecánica e industrial,Business and Finance > Industries > Mechanical and Industrial Engineering Industry,Negócios e finanças > Setores > Setor de engenharia mecânica e industrial,Negocios y finanzas > Industrias > Industria de la ingeniería mecánica e industrial
+106,90,3,Media Industry,Setor de mídia,Industria de los medios,Business and Finance > Industries > Media Industry,Negócios e finanças > Setores > Setor de mídia,Negocios y finanzas > Industrias > Industria de los medios
+107,90,3,Metals Industry,Setor de metais,Industria metalúrgica,Business and Finance > Industries > Metals Industry,Negócios e finanças > Setores > Setor de metais,Negocios y finanzas > Industrias > Industria metalúrgica
+108,90,3,Non-Profit Organizations,Organizações sem fins lucrativos,Organizaciones sin fines de lucro,Business and Finance > Industries > Non-Profit Organizations,Negócios e finanças > Setores > Organizações sem fins lucrativos,Negocios y finanzas > Industrias > Organizaciones sin fines de lucro
+109,90,3,Pharmaceutical Industry,Setor farmacêutico,Industria farmacéutica,Business and Finance > Industries > Pharmaceutical Industry,Negócios e finanças > Setores > Setor farmacêutico,Negocios y finanzas > Industrias > Industria farmacéutica
+110,90,3,Power and Energy Industry,Setor de energia,Industria energética,Business and Finance > Industries > Power and Energy Industry,Negócios e finanças > Setores > Setor de energia,Negocios y finanzas > Industrias > Industria energética
+111,90,3,Publishing Industry,Setor editorial,Industria editorial,Business and Finance > Industries > Publishing Industry,Negócios e finanças > Setores > Setor editorial,Negocios y finanzas > Industrias > Industria editorial
+112,90,3,Real Estate Industry,Setor imobiliário,Sector inmobiliario,Business and Finance > Industries > Real Estate Industry,Negócios e finanças > Setores > Setor imobiliário,Negocios y finanzas > Industrias > Sector inmobiliario
+114,90,3,Retail Industry,Varejo,Comercio minorista,Business and Finance > Industries > Retail Industry,Negócios e finanças > Setores > Varejo,Negocios y finanzas > Industrias > Comercio minorista
+115,90,3,Technology Industry,Setor de tecnologia,Industria tecnológica,Business and Finance > Industries > Technology Industry,Negócios e finanças > Setores > Setor de tecnologia,Negocios y finanzas > Industrias > Industria tecnológica
+116,90,3,Telecommunications Industry,Setor de telecomunicações,Industria de las telecomunicaciones,Business and Finance > Industries > Telecommunications Industry,Negócios e finanças > Setores > Setor de telecomunicações,Negocios y finanzas > Industrias > Industria de las telecomunicaciones
+123,,1,Careers,Carreiras,Carreras profesionales,Careers,Carreiras,Carreras profesionales
+124,123,2,Apprenticeships,Programas de aprendiz,Programas de aprendices,Careers > Apprenticeships,Carreiras > Programas de aprendiz,Carreras profesionales > Programas de aprendices
+125,123,2,Career Advice,Dicas de carreira,Consejos de carrera,Careers > Career Advice,Carreiras > Dicas de carreira,Carreras profesionales > Consejos de carrera
+126,123,2,Career Planning,Planejamento de carreira,Planificación de carrera,Careers > Career Planning,Carreiras > Planejamento de carreira,Carreras profesionales > Planificación de carrera
+127,123,2,Job Search,Busca de emprego,Búsqueda de empleo,Careers > Job Search,Carreiras > Busca de emprego,Carreras profesionales > Búsqueda de empleo
+128,127,3,Job Fairs,Feiras de emprego,Ferias de empleo,Careers > Job Search > Job Fairs,Carreiras > Busca de emprego > Feiras de emprego,Carreras profesionales > Búsqueda de empleo > Ferias de empleo
+129,127,3,Resume Writing and Advice,Como fazer currículo,Cómo redactar el currículum,Careers > Job Search > Resume Writing and Advice,Carreiras > Busca de emprego > Como fazer currículo,Carreras profesionales > Búsqueda de empleo > Cómo redactar el currículum
+130,123,2,Remote Working,Trabalho remoto,Trabajo remoto,Careers > Remote Working,Carreiras > Trabalho remoto,Carreras profesionales > Trabajo remoto
+131,123,2,Vocational Training,Ensino profissionalizante,Formación profesional,Careers > Vocational Training,Carreiras > Ensino profissionalizante,Carreras profesionales > Formación profesional
+80DV8O,,1,Communication,Comunicação,Comunicación,Communication,Comunicação,Comunicación
+380,,1,Crime,Crimes,Delincuencia,Crime,Crimes,Delincuencia
+381,,1,Disasters,Desastres,Desastres,Disasters,Desastres,Desastres
+132,,1,Education,Educação,Educación,Education,Educação,Educación
+133,132,2,Adult Education,Educação de adultos,Educación para adultos,Education > Adult Education,Educação > Educação de adultos,Educación > Educación para adultos
+137,132,2,College Education,Ensino superior,Educación universitaria,Education > College Education,Educação > Ensino superior,Educación > Educación universitaria
+138,137,3,College Planning,Planejamento para a faculdade,Planificación universitaria,Education > College Education > College Planning,Educação > Ensino superior > Planejamento para a faculdade,Educación > Educación universitaria > Planificación universitaria
+139,137,3,Postgraduate Education,Pós-graduação,Posgrado,Education > College Education > Postgraduate Education,Educação > Ensino superior > Pós-graduação,Educación > Educación universitaria > Posgrado
+140,139,4,Professional School,Escolas profissionais de pós-graduação,Escuelas profesionales de posgrado,Education > College Education > Postgraduate Education > Professional School,Educação > Ensino superior > Pós-graduação > Escolas profissionais de pós-graduação,Educación > Educación universitaria > Posgrado > Escuelas profesionales de posgrado
+141,137,3,Undergraduate Education,Graduação,Grado universitario,Education > College Education > Undergraduate Education,Educação > Ensino superior > Graduação,Educación > Educación universitaria > Grado universitario
+142,132,2,Early Childhood Education,Educação infantil,Educación inicial,Education > Early Childhood Education,Educação > Educação infantil,Educación > Educación inicial
+143,132,2,Educational Assessment,Avaliação educacional,Evaluación educativa,Education > Educational Assessment,Educação > Avaliação educacional,Educación > Evaluación educativa
+144,143,3,Standardized Testing,Provas padronizadas,Exámenes estandarizados,Education > Educational Assessment > Standardized Testing,Educação > Avaliação educacional > Provas padronizadas,Educación > Evaluación educativa > Exámenes estandarizados
+145,132,2,Homeschooling,Educação domiciliar,Educación en casa,Education > Homeschooling,Educação > Educação domiciliar,Educación > Educación en casa
+146,132,2,Homework and Study,Lição de casa e estudos,Tareas y estudio,Education > Homework and Study,Educação > Lição de casa e estudos,Educación > Tareas y estudio
+147,132,2,Language Learning,Aprendizado de idiomas,Aprendizaje de idiomas,Education > Language Learning,Educação > Aprendizado de idiomas,Educación > Aprendizaje de idiomas
+148,132,2,Online Education,Educação a distância,Educación en línea,Education > Online Education,Educação > Educação a distância,Educación > Educación en línea
+149,132,2,Primary Education,Ensino fundamental,Educación primaria,Education > Primary Education,Educação > Ensino fundamental,Educación > Educación primaria
+134,132,2,Private School,Escolas particulares,Escuelas privadas,Education > Private School,Educação > Escolas particulares,Educación > Escuelas privadas
+135,132,2,Secondary Education,Ensino médio,Educación secundaria,Education > Secondary Education,Educação > Ensino médio,Educación > Educación secundaria
+136,132,2,Special Education,Educação especial,Educación especial,Education > Special Education,Educação > Educação especial,Educación > Educación especial
+JLBCU7,,1,Entertainment,Entretenimento,Entretenimiento,Entertainment,Entretenimento,Entretenimiento
+324,JLBCU7,2,Movies,Filmes,Cine,Entertainment > Movies,Entretenimento > Filmes,Entretenimiento > Cine
+338,JLBCU7,2,Music,Música,Música,Entertainment > Music,Entretenimento > Música,Entretenimiento > Música
+640,JLBCU7,2,Television,Televisão,Televisión,Entertainment > Television,Entretenimento > Televisão,Entretenimiento > Televisión
+8VZQHL,,1,Events,Eventos,Eventos,Events,Eventos,Eventos
+162,8VZQHL,2,Awards Shows,Cerimônias de premiação,Entregas de premios,Events > Awards Shows,Eventos > Cerimônias de premiação,Eventos > Entregas de premios
+180,8VZQHL,2,Business Expos & Conferences,Feiras e conferências de negócios,Ferias y conferencias de negocios,Events > Business Expos & Conferences,Eventos > Feiras e conferências de negócios,Eventos > Ferias y conferencias de negocios
+185,8VZQHL,2,Fan Conventions,Convenções de fãs,Convenciones de fans,Events > Fan Conventions,Eventos > Convenções de fãs,Eventos > Convenciones de fans
+186,,1,Family and Relationships,Família e relacionamentos,Familia y relaciones,Family and Relationships,Família e relacionamentos,Familia y relaciones
+187,186,2,Bereavement,Luto,Duelo,Family and Relationships > Bereavement,Família e relacionamentos > Luto,Familia y relaciones > Duelo
+188,186,2,Dating,Namoro,Citas,Family and Relationships > Dating,Família e relacionamentos > Namoro,Familia y relaciones > Citas
+189,186,2,Divorce,Divórcio,Divorcio,Family and Relationships > Divorce,Família e relacionamentos > Divórcio,Familia y relaciones > Divorcio
+190,186,2,Eldercare,Cuidado de idosos,Cuidado de adultos mayores,Family and Relationships > Eldercare,Família e relacionamentos > Cuidado de idosos,Familia y relaciones > Cuidado de adultos mayores
+191,186,2,Marriage and Civil Unions,Casamento e união civil,Matrimonio y unión civil,Family and Relationships > Marriage and Civil Unions,Família e relacionamentos > Casamento e união civil,Familia y relaciones > Matrimonio y unión civil
+192,186,2,Parenting,Criação de filhos,Crianza,Family and Relationships > Parenting,Família e relacionamentos > Criação de filhos,Familia y relaciones > Crianza
+193,192,3,Adoption and Fostering,Adoção e acolhimento familiar,Adopción y acogimiento familiar,Family and Relationships > Parenting > Adoption and Fostering,Família e relacionamentos > Criação de filhos > Adoção e acolhimento familiar,Familia y relaciones > Crianza > Adopción y acogimiento familiar
+194,192,3,Daycare and Pre-School,Creche e pré-escola,Guardería y preescolar,Family and Relationships > Parenting > Daycare and Pre-School,Família e relacionamentos > Criação de filhos > Creche e pré-escola,Familia y relaciones > Crianza > Guardería y preescolar
+195,192,3,Internet Safety,Segurança na internet,Seguridad en internet,Family and Relationships > Parenting > Internet Safety,Família e relacionamentos > Criação de filhos > Segurança na internet,Familia y relaciones > Crianza > Seguridad en internet
+196,192,3,Parenting Babies and Toddlers,Criação de bebês e crianças pequenas,Crianza de bebés y niños pequeños,Family and Relationships > Parenting > Parenting Babies and Toddlers,Família e relacionamentos > Criação de filhos > Criação de bebês e crianças pequenas,Familia y relaciones > Crianza > Crianza de bebés y niños pequeños
+197,192,3,Parenting Children Aged 4-11,Criação de crianças de 4 a 11 anos,Crianza de niños de 4 a 11 años,Family and Relationships > Parenting > Parenting Children Aged 4-11,Família e relacionamentos > Criação de filhos > Criação de crianças de 4 a 11 anos,Familia y relaciones > Crianza > Crianza de niños de 4 a 11 años
+198,192,3,Parenting Teens,Criação de adolescentes,Crianza de adolescentes,Family and Relationships > Parenting > Parenting Teens,Família e relacionamentos > Criação de filhos > Criação de adolescentes,Familia y relaciones > Crianza > Crianza de adolescentes
+199,192,3,Special Needs Kids,Crianças com necessidades especiais,Niños con necesidades especiales,Family and Relationships > Parenting > Special Needs Kids,Família e relacionamentos > Criação de filhos > Crianças com necessidades especiais,Familia y relaciones > Crianza > Niños con necesidades especiales
+200,186,2,Single Life,Vida de solteiro,Vida de soltero,Family and Relationships > Single Life,Família e relacionamentos > Vida de solteiro,Familia y relaciones > Vida de soltero
+201,,1,Fine Art,Belas-artes,Bellas artes,Fine Art,Belas-artes,Bellas artes
+202,201,2,Costume,Figurino,Vestuario escénico,Fine Art > Costume,Belas-artes > Figurino,Bellas artes > Vestuario escénico
+203,201,2,Dance,Dança,Danza,Fine Art > Dance,Belas-artes > Dança,Bellas artes > Danza
+204,201,2,Design,Design,Diseño,Fine Art > Design,Belas-artes > Design,Bellas artes > Diseño
+205,201,2,Digital Arts,Arte digital,Arte digital,Fine Art > Digital Arts,Belas-artes > Arte digital,Bellas artes > Arte digital
+206,201,2,Fine Art Photography,Fotografia artística,Fotografía artística,Fine Art > Fine Art Photography,Belas-artes > Fotografia artística,Bellas artes > Fotografía artística
+207,201,2,Modern Art,Arte moderna,Arte moderno,Fine Art > Modern Art,Belas-artes > Arte moderna,Bellas artes > Arte moderno
+208,201,2,Opera,Ópera,Ópera,Fine Art > Opera,Belas-artes > Ópera,Bellas artes > Ópera
+209,201,2,Theater,Teatro,Teatro,Fine Art > Theater,Belas-artes > Teatro,Bellas artes > Teatro
+210,,1,Food & Drink,Comida e bebida,Comida y bebida,Food & Drink,Comida e bebida,Comida y bebida
+211,210,2,Alcoholic Beverages,Bebidas alcoólicas,Bebidas alcohólicas,Food & Drink > Alcoholic Beverages,Comida e bebida > Bebidas alcoólicas,Comida y bebida > Bebidas alcohólicas
+215,210,2,Barbecues and Grilling,Churrasco e grelhados,Parrilladas y asados,Food & Drink > Barbecues and Grilling,Comida e bebida > Churrasco e grelhados,Comida y bebida > Parrilladas y asados
+216,210,2,Cooking,Culinária,Cocina,Food & Drink > Cooking,Comida e bebida > Culinária,Comida y bebida > Cocina
+217,210,2,Desserts and Baking,Sobremesas e confeitaria,Postres y repostería,Food & Drink > Desserts and Baking,Comida e bebida > Sobremesas e confeitaria,Comida y bebida > Postres y repostería
+218,210,2,Dining Out,Comer fora,Comer fuera,Food & Drink > Dining Out,Comida e bebida > Comer fora,Comida y bebida > Comer fuera
+219,210,2,Food Allergies,Alergias alimentares,Alergias alimentarias,Food & Drink > Food Allergies,Comida e bebida > Alergias alimentares,Comida y bebida > Alergias alimentarias
+220,210,2,Food Movements,Movimentos alimentares,Movimientos alimentarios,Food & Drink > Food Movements,Comida e bebida > Movimentos alimentares,Comida y bebida > Movimientos alimentarios
+221,210,2,Healthy Cooking and Eating,Alimentação e culinária saudável,Cocina y alimentación saludable,Food & Drink > Healthy Cooking and Eating,Comida e bebida > Alimentação e culinária saudável,Comida y bebida > Cocina y alimentación saludable
+222,210,2,Non-Alcoholic Beverages,Bebidas não alcoólicas,Bebidas sin alcohol,Food & Drink > Non-Alcoholic Beverages,Comida e bebida > Bebidas não alcoólicas,Comida y bebida > Bebidas sin alcohol
+212,210,2,Vegan Diets,Dieta vegana,Dieta vegana,Food & Drink > Vegan Diets,Comida e bebida > Dieta vegana,Comida y bebida > Dieta vegana
+213,210,2,Vegetarian Diets,Dieta vegetariana,Dieta vegetariana,Food & Drink > Vegetarian Diets,Comida e bebida > Dieta vegetariana,Comida y bebida > Dieta vegetariana
+214,210,2,World Cuisines,Culinária internacional,Cocina internacional,Food & Drink > World Cuisines,Comida e bebida > Culinária internacional,Comida y bebida > Cocina internacional
+SPSHQ5,,1,Genres,Gêneros,Géneros,Genres,Gêneros,Géneros
+VKIV56,SPSHQ5,2,Nature,Natureza,Naturaleza,Genres > Nature,Gêneros > Natureza,Géneros > Naturaleza
+325,SPSHQ5,2,Action/Adventure,Ação e aventura,Acción y aventura,Genres > Action/Adventure,Gêneros > Ação e aventura,Géneros > Acción y aventura
+641,SPSHQ5,2,Animation & Anime,Animação e anime,Animación y anime,Genres > Animation & Anime,Gêneros > Animação e anime,Géneros > Animación y anime
+44,SPSHQ5,2,Biographies,Biografias,Biografías,Genres > Biographies,Gêneros > Biografias,Géneros > Biografías
+646,SPSHQ5,2,Comedy,Comédia,Comedia,Genres > Comedy,Gêneros > Comédia,Géneros > Comedia
+332,SPSHQ5,2,Documentary,Documentário,Documental,Genres > Documentary,Gêneros > Documentário,Géneros > Documental
+647,SPSHQ5,2,Drama,Drama,Drama,Genres > Drama,Gêneros > Drama,Géneros > Drama
+648,SPSHQ5,2,Factual,Factual,Factual,Genres > Factual,Gêneros > Factual,Géneros > Factual
+645,SPSHQ5,2,Family/Children,Família e infantil,Familiar e infantil,Genres > Family/Children,Gêneros > Família e infantil,Géneros > Familiar e infantil
+335,SPSHQ5,2,Fantasy,Fantasia,Fantasía,Genres > Fantasy,Gêneros > Fantasia,Géneros > Fantasía
+EZWB7V,SPSHQ5,2,History,História,Historia,Genres > History,Gêneros > História,Géneros > Historia
+649,SPSHQ5,2,Holiday,Datas comemorativas,Festividades,Genres > Holiday,Gêneros > Datas comemorativas,Géneros > Festividades
+336,SPSHQ5,2,Horror,Terror,Terror,Genres > Horror,Gêneros > Terror,Géneros > Terror
+TIFQA5,SPSHQ5,2,Lifestyle,Estilo de vida,Estilo de vida,Genres > Lifestyle,Gêneros > Estilo de vida,Géneros > Estilo de vida
+650,SPSHQ5,2,Music Video,Videoclipes,Videoclips,Genres > Music Video,Gêneros > Videoclipes,Géneros > Videoclips
+156,SPSHQ5,2,Musical,Musical,Musical,Genres > Musical,Gêneros > Musical,Géneros > Musical
+331,SPSHQ5,2,Mystery,Mistério,Misterio,Genres > Mystery,Gêneros > Mistério,Géneros > Misterio
+651,SPSHQ5,2,Reality TV,Reality show,Telerrealidad,Genres > Reality TV,Gêneros > Reality show,Géneros > Telerrealidad
+326,SPSHQ5,2,Romance,Romance,Romance,Genres > Romance,Gêneros > Romance,Géneros > Romance
+652,SPSHQ5,2,Science Fiction,Ficção científica,Ciencia ficción,Genres > Science Fiction,Gêneros > Ficção científica,Géneros > Ciencia ficción
+642,SPSHQ5,2,Soap Opera,Novela,Telenovela,Genres > Soap Opera,Gêneros > Novela,Géneros > Telenovela
+643,SPSHQ5,2,Special Interest (Indie/Art House),Cinema independente e de arte,Cine independiente y de autor,Genres > Special Interest (Indie/Art House),Gêneros > Cinema independente e de arte,Géneros > Cine independiente y de autor
+370,SPSHQ5,2,Sports Radio,Rádio esportiva,Radio deportiva,Genres > Sports Radio,Gêneros > Rádio esportiva,Géneros > Radio deportiva
+371,SPSHQ5,2,Talk Radio,Rádio de entrevistas e debates,Radio hablada,Genres > Talk Radio,Gêneros > Rádio de entrevistas e debates,Géneros > Radio hablada
+376,SPSHQ5,2,Public Radio,Rádio pública,Radio pública,Genres > Public Radio,Gêneros > Rádio pública,Géneros > Radio pública
+A0AH3G,SPSHQ5,2,Talk Show,Talk show,Programa de entrevistas,Genres > Talk Show,Gêneros > Talk show,Géneros > Programa de entrevistas
+KHPC5A,SPSHQ5,2,True Crime,Crimes reais,Crímenes reales,Genres > True Crime,Gêneros > Crimes reais,Géneros > Crímenes reales
+KHPC6A,SPSHQ5,2,Western,Faroeste,Western,Genres > Western,Gêneros > Faroeste,Géneros > Western
+51,SPSHQ5,2,Young Adult,Jovem adulto,Juvenil,Genres > Young Adult,Gêneros > Jovem adulto,Géneros > Juvenil
+700,SPSHQ5,2,Thriller,Suspense,Suspenso,Genres > Thriller,Gêneros > Suspense,Géneros > Suspenso
+223,,1,Healthy Living,Vida saudável,Vida saludable,Healthy Living,Vida saudável,Vida saludable
+224,223,2,Children's Health,Saúde infantil,Salud infantil,Healthy Living > Children's Health,Vida saudável > Saúde infantil,Vida saludable > Salud infantil
+225,223,2,Fitness and Exercise,Fitness e exercícios,Ejercicio y fitness,Healthy Living > Fitness and Exercise,Vida saudável > Fitness e exercícios,Vida saludable > Ejercicio y fitness
+226,225,3,Participant Sports,Esportes de participação,Deportes recreativos,Healthy Living > Fitness and Exercise > Participant Sports,Vida saudável > Fitness e exercícios > Esportes de participação,Vida saludable > Ejercicio y fitness > Deportes recreativos
+227,225,3,Running and Jogging,Corrida,Running,Healthy Living > Fitness and Exercise > Running and Jogging,Vida saudável > Fitness e exercícios > Corrida,Vida saludable > Ejercicio y fitness > Running
+228,223,2,Men's Health,Saúde do homem,Salud masculina,Healthy Living > Men's Health,Vida saudável > Saúde do homem,Vida saludable > Salud masculina
+229,223,2,Nutrition,Nutrição,Nutrición,Healthy Living > Nutrition,Vida saudável > Nutrição,Vida saludable > Nutrición
+230,223,2,Senior Health,Saúde do idoso,Salud del adulto mayor,Healthy Living > Senior Health,Vida saudável > Saúde do idoso,Vida saludable > Salud del adulto mayor
+231,223,2,Weight Loss,Emagrecimento,Pérdida de peso,Healthy Living > Weight Loss,Vida saudável > Emagrecimento,Vida saludable > Pérdida de peso
+232,223,2,Wellness,Bem-estar,Bienestar,Healthy Living > Wellness,Vida saudável > Bem-estar,Vida saludable > Bienestar
+233,232,3,Alternative Medicine,Medicina alternativa,Medicina alternativa,Healthy Living > Wellness > Alternative Medicine,Vida saudável > Bem-estar > Medicina alternativa,Vida saludable > Bienestar > Medicina alternativa
+234,233,4,Herbs and Supplements,Ervas e suplementos,Hierbas y suplementos,Healthy Living > Wellness > Alternative Medicine > Herbs and Supplements,Vida saudável > Bem-estar > Medicina alternativa > Ervas e suplementos,Vida saludable > Bienestar > Medicina alternativa > Hierbas y suplementos
+235,233,4,Holistic Health,Saúde holística,Salud holística,Healthy Living > Wellness > Alternative Medicine > Holistic Health,Vida saudável > Bem-estar > Medicina alternativa > Saúde holística,Vida saludable > Bienestar > Medicina alternativa > Salud holística
+236,232,3,Physical Therapy,Fisioterapia,Fisioterapia,Healthy Living > Wellness > Physical Therapy,Vida saudável > Bem-estar > Fisioterapia,Vida saludable > Bienestar > Fisioterapia
+237,232,3,Smoking Cessation,Parar de fumar,Dejar de fumar,Healthy Living > Wellness > Smoking Cessation,Vida saudável > Bem-estar > Parar de fumar,Vida saludable > Bienestar > Dejar de fumar
+238,223,2,Women's Health,Saúde da mulher,Salud femenina,Healthy Living > Women's Health,Vida saudável > Saúde da mulher,Vida saludable > Salud femenina
+239,,1,Hobbies & Interests,Hobbies e interesses,Pasatiempos e intereses,Hobbies & Interests,Hobbies e interesses,Pasatiempos e intereses
+240,239,2,Antiquing and Antiques,Antiguidades,Antigüedades,Hobbies & Interests > Antiquing and Antiques,Hobbies e interesses > Antiguidades,Pasatiempos e intereses > Antigüedades
+248,239,2,Arts and Crafts,Artesanato,Manualidades,Hobbies & Interests > Arts and Crafts,Hobbies e interesses > Artesanato,Pasatiempos e intereses > Manualidades
+249,248,3,Beadwork,Bijuteria com miçangas,Abalorios,Hobbies & Interests > Arts and Crafts > Beadwork,Hobbies e interesses > Artesanato > Bijuteria com miçangas,Pasatiempos e intereses > Manualidades > Abalorios
+250,248,3,Candle and Soap Making,Velas e sabonetes artesanais,Velas y jabones artesanales,Hobbies & Interests > Arts and Crafts > Candle and Soap Making,Hobbies e interesses > Artesanato > Velas e sabonetes artesanais,Pasatiempos e intereses > Manualidades > Velas y jabones artesanales
+251,248,3,Drawing and Sketching,Desenho e esboço,Dibujo y bocetos,Hobbies & Interests > Arts and Crafts > Drawing and Sketching,Hobbies e interesses > Artesanato > Desenho e esboço,Pasatiempos e intereses > Manualidades > Dibujo y bocetos
+252,248,3,Jewelry Making,Confecção de joias,Joyería artesanal,Hobbies & Interests > Arts and Crafts > Jewelry Making,Hobbies e interesses > Artesanato > Confecção de joias,Pasatiempos e intereses > Manualidades > Joyería artesanal
+253,248,3,Needlework,Bordado e costura,Costura y bordado,Hobbies & Interests > Arts and Crafts > Needlework,Hobbies e interesses > Artesanato > Bordado e costura,Pasatiempos e intereses > Manualidades > Costura y bordado
+254,248,3,Painting,Pintura,Pintura,Hobbies & Interests > Arts and Crafts > Painting,Hobbies e interesses > Artesanato > Pintura,Pasatiempos e intereses > Manualidades > Pintura
+255,248,3,Photography,Fotografia,Fotografía,Hobbies & Interests > Arts and Crafts > Photography,Hobbies e interesses > Artesanato > Fotografia,Pasatiempos e intereses > Manualidades > Fotografía
+256,248,3,Scrapbooking,Scrapbooking,Scrapbooking,Hobbies & Interests > Arts and Crafts > Scrapbooking,Hobbies e interesses > Artesanato > Scrapbooking,Pasatiempos e intereses > Manualidades > Scrapbooking
+257,248,3,Woodworking,Marcenaria,Carpintería,Hobbies & Interests > Arts and Crafts > Woodworking,Hobbies e interesses > Artesanato > Marcenaria,Pasatiempos e intereses > Manualidades > Carpintería
+258,239,2,Beekeeping,Apicultura,Apicultura,Hobbies & Interests > Beekeeping,Hobbies e interesses > Apicultura,Pasatiempos e intereses > Apicultura
+259,239,2,Birdwatching,Observação de aves,Observación de aves,Hobbies & Interests > Birdwatching,Hobbies e interesses > Observação de aves,Pasatiempos e intereses > Observación de aves
+260,239,2,Cigars,Charutos,Puros,Hobbies & Interests > Cigars,Hobbies e interesses > Charutos,Pasatiempos e intereses > Puros
+261,239,2,Collecting,Colecionismo,Coleccionismo,Hobbies & Interests > Collecting,Hobbies e interesses > Colecionismo,Pasatiempos e intereses > Coleccionismo
+262,261,3,Comic Books,Histórias em quadrinhos,Cómics,Hobbies & Interests > Collecting > Comic Books,Hobbies e interesses > Colecionismo > Histórias em quadrinhos,Pasatiempos e intereses > Coleccionismo > Cómics
+263,261,3,Stamps and Coins,Selos e moedas,Sellos y monedas,Hobbies & Interests > Collecting > Stamps and Coins,Hobbies e interesses > Colecionismo > Selos e moedas,Pasatiempos e intereses > Coleccionismo > Sellos y monedas
+264,239,2,Content Production,Produção de conteúdo,Producción de contenido,Hobbies & Interests > Content Production,Hobbies e interesses > Produção de conteúdo,Pasatiempos e intereses > Producción de contenido
+265,264,3,Audio Production,Produção de áudio,Producción de audio,Hobbies & Interests > Content Production > Audio Production,Hobbies e interesses > Produção de conteúdo > Produção de áudio,Pasatiempos e intereses > Producción de contenido > Producción de audio
+266,264,3,Freelance Writing,Redação freelance,Redacción freelance,Hobbies & Interests > Content Production > Freelance Writing,Hobbies e interesses > Produção de conteúdo > Redação freelance,Pasatiempos e intereses > Producción de contenido > Redacción freelance
+267,264,3,Screenwriting,Roteiro,Guion,Hobbies & Interests > Content Production > Screenwriting,Hobbies e interesses > Produção de conteúdo > Roteiro,Pasatiempos e intereses > Producción de contenido > Guion
+268,264,3,Video Production,Produção de vídeo,Producción de video,Hobbies & Interests > Content Production > Video Production,Hobbies e interesses > Produção de conteúdo > Produção de vídeo,Pasatiempos e intereses > Producción de contenido > Producción de video
+269,239,2,Games and Puzzles,Jogos e quebra-cabeças,Juegos y rompecabezas,Hobbies & Interests > Games and Puzzles,Hobbies e interesses > Jogos e quebra-cabeças,Pasatiempos e intereses > Juegos y rompecabezas
+270,269,3,Board Games and Puzzles,Jogos de tabuleiro e quebra-cabeças,Juegos de mesa y rompecabezas,Hobbies & Interests > Games and Puzzles > Board Games and Puzzles,Hobbies e interesses > Jogos e quebra-cabeças > Jogos de tabuleiro e quebra-cabeças,Pasatiempos e intereses > Juegos y rompecabezas > Juegos de mesa y rompecabezas
+271,269,3,Card Games,Jogos de cartas,Juegos de cartas,Hobbies & Interests > Games and Puzzles > Card Games,Hobbies e interesses > Jogos e quebra-cabeças > Jogos de cartas,Pasatiempos e intereses > Juegos y rompecabezas > Juegos de cartas
+272,269,3,Roleplaying Games,RPG,Juegos de rol,Hobbies & Interests > Games and Puzzles > Roleplaying Games,Hobbies e interesses > Jogos e quebra-cabeças > RPG,Pasatiempos e intereses > Juegos y rompecabezas > Juegos de rol
+273,239,2,Genealogy and Ancestry,Genealogia e ancestralidade,Genealogía y ancestros,Hobbies & Interests > Genealogy and Ancestry,Hobbies e interesses > Genealogia e ancestralidade,Pasatiempos e intereses > Genealogía y ancestros
+241,239,2,Magic and Illusion,Mágica e ilusionismo,Magia e ilusionismo,Hobbies & Interests > Magic and Illusion,Hobbies e interesses > Mágica e ilusionismo,Pasatiempos e intereses > Magia e ilusionismo
+242,239,2,Model Toys,Modelismo,Modelismo,Hobbies & Interests > Model Toys,Hobbies e interesses > Modelismo,Pasatiempos e intereses > Modelismo
+243,239,2,Musical Instruments,Instrumentos musicais,Instrumentos musicales,Hobbies & Interests > Musical Instruments,Hobbies e interesses > Instrumentos musicais,Pasatiempos e intereses > Instrumentos musicales
+244,239,2,Paranormal Phenomena,Fenômenos paranormais,Fenómenos paranormales,Hobbies & Interests > Paranormal Phenomena,Hobbies e interesses > Fenômenos paranormais,Pasatiempos e intereses > Fenómenos paranormales
+245,239,2,Radio Control,Radiocontrole,Radiocontrol,Hobbies & Interests > Radio Control,Hobbies e interesses > Radiocontrole,Pasatiempos e intereses > Radiocontrol
+246,239,2,Sci-fi and Fantasy,Ficção científica e fantasia,Ciencia ficción y fantasía,Hobbies & Interests > Sci-fi and Fantasy,Hobbies e interesses > Ficção científica e fantasia,Pasatiempos e intereses > Ciencia ficción y fantasía
+247,239,2,Workshops and Classes,Oficinas e cursos,Talleres y clases,Hobbies & Interests > Workshops and Classes,Hobbies e interesses > Oficinas e cursos,Pasatiempos e intereses > Talleres y clases
+1KXCLD,,1,Holidays,Feriados e datas comemorativas,Días festivos,Holidays,Feriados e datas comemorativas,Días festivos
+157,1KXCLD,2,National & Civic Holidays,Feriados nacionais e cívicos,Fiestas nacionales y cívicas,Holidays > National & Civic Holidays,Feriados e datas comemorativas > Feriados nacionais e cívicos,Días festivos > Fiestas nacionales y cívicas
+274,,1,Home & Garden,Casa e jardim,Hogar y jardín,Home & Garden,Casa e jardim,Hogar y jardín
+275,274,2,Gardening,Jardinagem,Jardinería,Home & Garden > Gardening,Casa e jardim > Jardinagem,Hogar y jardín > Jardinería
+278,274,2,Home Appliances,Eletrodomésticos,Electrodomésticos,Home & Garden > Home Appliances,Casa e jardim > Eletrodomésticos,Hogar y jardín > Electrodomésticos
+279,274,2,Home Entertaining,Receber em casa,Recibir en casa,Home & Garden > Home Entertaining,Casa e jardim > Receber em casa,Hogar y jardín > Recibir en casa
+280,274,2,Home Improvement,Reformas e melhorias da casa,Mejoras para el hogar,Home & Garden > Home Improvement,Casa e jardim > Reformas e melhorias da casa,Hogar y jardín > Mejoras para el hogar
+281,274,2,Home Security,Segurança residencial,Seguridad del hogar,Home & Garden > Home Security,Casa e jardim > Segurança residencial,Hogar y jardín > Seguridad del hogar
+282,274,2,Indoor Environmental Quality,Qualidade do ar e do ambiente interno,Calidad del ambiente interior,Home & Garden > Indoor Environmental Quality,Casa e jardim > Qualidade do ar e do ambiente interno,Hogar y jardín > Calidad del ambiente interior
+283,274,2,Interior Decorating,Decoração de interiores,Decoración de interiores,Home & Garden > Interior Decorating,Casa e jardim > Decoração de interiores,Hogar y jardín > Decoración de interiores
+284,274,2,Landscaping,Paisagismo,Paisajismo,Home & Garden > Landscaping,Casa e jardim > Paisagismo,Hogar y jardín > Paisajismo
+285,274,2,Outdoor Decorating,Decoração de áreas externas,Decoración de exteriores,Home & Garden > Outdoor Decorating,Casa e jardim > Decoração de áreas externas,Hogar y jardín > Decoración de exteriores
+276,274,2,Remodeling & Construction,Reforma e construção,Remodelación y construcción,Home & Garden > Remodeling & Construction,Casa e jardim > Reforma e construção,Hogar y jardín > Remodelación y construcción
+277,274,2,Smart Home,Casa inteligente,Hogar inteligente,Home & Garden > Smart Home,Casa e jardim > Casa inteligente,Hogar y jardín > Hogar inteligente
+383,,1,Law,Direito,Derecho,Law,Direito,Derecho
+286,,1,Medical Health,Saúde e medicina,Salud y medicina,Medical Health,Saúde e medicina,Salud y medicina
+323,286,2,Cosmetic Medical Services,Procedimentos estéticos,Procedimientos estéticos,Medical Health > Cosmetic Medical Services,Saúde e medicina > Procedimentos estéticos,Salud y medicina > Procedimientos estéticos
+287,286,2,Diseases and Conditions,Doenças e condições,Enfermedades y afecciones,Medical Health > Diseases and Conditions,Saúde e medicina > Doenças e condições,Salud y medicina > Enfermedades y afecciones
+288,287,3,Allergies,Alergias,Alergias,Medical Health > Diseases and Conditions > Allergies,Saúde e medicina > Doenças e condições > Alergias,Salud y medicina > Enfermedades y afecciones > Alergias
+306,287,3,Blood Disorders,Doenças do sangue,Trastornos de la sangre,Medical Health > Diseases and Conditions > Blood Disorders,Saúde e medicina > Doenças e condições > Doenças do sangue,Salud y medicina > Enfermedades y afecciones > Trastornos de la sangre
+312,287,3,Bone and Joint Conditions,Doenças dos ossos e articulações,Afecciones de huesos y articulaciones,Medical Health > Diseases and Conditions > Bone and Joint Conditions,Saúde e medicina > Doenças e condições > Doenças dos ossos e articulações,Salud y medicina > Enfermedades y afecciones > Afecciones de huesos y articulaciones
+313,287,3,Brain and Nervous System Disorders,Doenças do cérebro e do sistema nervoso,Trastornos del cerebro y el sistema nervioso,Medical Health > Diseases and Conditions > Brain and Nervous System Disorders,Saúde e medicina > Doenças e condições > Doenças do cérebro e do sistema nervoso,Salud y medicina > Enfermedades y afecciones > Trastornos del cerebro y el sistema nervioso
+314,287,3,Cancer,Câncer,Cáncer,Medical Health > Diseases and Conditions > Cancer,Saúde e medicina > Doenças e condições > Câncer,Salud y medicina > Enfermedades y afecciones > Cáncer
+315,287,3,Cold and Flu,Resfriado e gripe,Resfriado y gripe,Medical Health > Diseases and Conditions > Cold and Flu,Saúde e medicina > Doenças e condições > Resfriado e gripe,Salud y medicina > Enfermedades y afecciones > Resfriado y gripe
+316,287,3,Dental Health,Saúde bucal,Salud dental,Medical Health > Diseases and Conditions > Dental Health,Saúde e medicina > Doenças e condições > Saúde bucal,Salud y medicina > Enfermedades y afecciones > Salud dental
+317,287,3,Diabetes,Diabetes,Diabetes,Medical Health > Diseases and Conditions > Diabetes,Saúde e medicina > Doenças e condições > Diabetes,Salud y medicina > Enfermedades y afecciones > Diabetes
+318,287,3,Digestive Disorders,Distúrbios digestivos,Trastornos digestivos,Medical Health > Diseases and Conditions > Digestive Disorders,Saúde e medicina > Doenças e condições > Distúrbios digestivos,Salud y medicina > Enfermedades y afecciones > Trastornos digestivos
+289,287,3,"Ear, Nose and Throat Conditions",Otorrinolaringologia,"Afecciones de oído, nariz y garganta","Medical Health > Diseases and Conditions > Ear, Nose and Throat Conditions",Saúde e medicina > Doenças e condições > Otorrinolaringologia,"Salud y medicina > Enfermedades y afecciones > Afecciones de oído, nariz y garganta"
+290,287,3,Endocrine and Metabolic Diseases,Doenças endócrinas e metabólicas,Enfermedades endocrinas y metabólicas,Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases,Saúde e medicina > Doenças e condições > Doenças endócrinas e metabólicas,Salud y medicina > Enfermedades y afecciones > Enfermedades endocrinas y metabólicas
+291,290,4,Hormonal Disorders,Distúrbios hormonais,Trastornos hormonales,Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases > Hormonal Disorders,Saúde e medicina > Doenças e condições > Doenças endócrinas e metabólicas > Distúrbios hormonais,Salud y medicina > Enfermedades y afecciones > Enfermedades endocrinas y metabólicas > Trastornos hormonales
+292,290,4,Menopause,Menopausa,Menopausia,Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases > Menopause,Saúde e medicina > Doenças e condições > Doenças endócrinas e metabólicas > Menopausa,Salud y medicina > Enfermedades y afecciones > Enfermedades endocrinas y metabólicas > Menopausia
+293,290,4,Thyroid Disorders,Doenças da tireoide,Trastornos de la tiroides,Medical Health > Diseases and Conditions > Endocrine and Metabolic Diseases > Thyroid Disorders,Saúde e medicina > Doenças e condições > Doenças endócrinas e metabólicas > Doenças da tireoide,Salud y medicina > Enfermedades y afecciones > Enfermedades endocrinas y metabólicas > Trastornos de la tiroides
+294,287,3,Eye and Vision Conditions,Doenças dos olhos e da visão,Afecciones de los ojos y la visión,Medical Health > Diseases and Conditions > Eye and Vision Conditions,Saúde e medicina > Doenças e condições > Doenças dos olhos e da visão,Salud y medicina > Enfermedades y afecciones > Afecciones de los ojos y la visión
+295,287,3,Foot Health,Saúde dos pés,Salud de los pies,Medical Health > Diseases and Conditions > Foot Health,Saúde e medicina > Doenças e condições > Saúde dos pés,Salud y medicina > Enfermedades y afecciones > Salud de los pies
+296,287,3,Heart and Cardiovascular Diseases,Doenças cardíacas e cardiovasculares,Enfermedades cardíacas y cardiovasculares,Medical Health > Diseases and Conditions > Heart and Cardiovascular Diseases,Saúde e medicina > Doenças e condições > Doenças cardíacas e cardiovasculares,Salud y medicina > Enfermedades y afecciones > Enfermedades cardíacas y cardiovasculares
+297,287,3,Infectious Diseases,Doenças infecciosas,Enfermedades infecciosas,Medical Health > Diseases and Conditions > Infectious Diseases,Saúde e medicina > Doenças e condições > Doenças infecciosas,Salud y medicina > Enfermedades y afecciones > Enfermedades infecciosas
+298,287,3,Injuries,Lesões,Lesiones,Medical Health > Diseases and Conditions > Injuries,Saúde e medicina > Doenças e condições > Lesões,Salud y medicina > Enfermedades y afecciones > Lesiones
+299,298,4,First Aid,Primeiros socorros,Primeros auxilios,Medical Health > Diseases and Conditions > Injuries > First Aid,Saúde e medicina > Doenças e condições > Lesões > Primeiros socorros,Salud y medicina > Enfermedades y afecciones > Lesiones > Primeros auxilios
+300,287,3,Lung and Respiratory Health,Saúde pulmonar e respiratória,Salud pulmonar y respiratoria,Medical Health > Diseases and Conditions > Lung and Respiratory Health,Saúde e medicina > Doenças e condições > Saúde pulmonar e respiratória,Salud y medicina > Enfermedades y afecciones > Salud pulmonar y respiratoria
+301,287,3,Mental Health,Saúde mental,Salud mental,Medical Health > Diseases and Conditions > Mental Health,Saúde e medicina > Doenças e condições > Saúde mental,Salud y medicina > Enfermedades y afecciones > Salud mental
+302,287,3,Reproductive Health,Saúde reprodutiva,Salud reproductiva,Medical Health > Diseases and Conditions > Reproductive Health,Saúde e medicina > Doenças e condições > Saúde reprodutiva,Salud y medicina > Enfermedades y afecciones > Salud reproductiva
+303,302,4,Birth Control,Métodos contraceptivos,Anticoncepción,Medical Health > Diseases and Conditions > Reproductive Health > Birth Control,Saúde e medicina > Doenças e condições > Saúde reprodutiva > Métodos contraceptivos,Salud y medicina > Enfermedades y afecciones > Salud reproductiva > Anticoncepción
+304,302,4,Infertility,Infertilidade,Infertilidad,Medical Health > Diseases and Conditions > Reproductive Health > Infertility,Saúde e medicina > Doenças e condições > Saúde reprodutiva > Infertilidade,Salud y medicina > Enfermedades y afecciones > Salud reproductiva > Infertilidad
+305,302,4,Pregnancy,Gravidez,Embarazo,Medical Health > Diseases and Conditions > Reproductive Health > Pregnancy,Saúde e medicina > Doenças e condições > Saúde reprodutiva > Gravidez,Salud y medicina > Enfermedades y afecciones > Salud reproductiva > Embarazo
+307,287,3,Sexual Health,Saúde sexual,Salud sexual,Medical Health > Diseases and Conditions > Sexual Health,Saúde e medicina > Doenças e condições > Saúde sexual,Salud y medicina > Enfermedades y afecciones > Salud sexual
+308,307,4,Sexual Conditions,Disfunções sexuais,Trastornos sexuales,Medical Health > Diseases and Conditions > Sexual Health > Sexual Conditions,Saúde e medicina > Doenças e condições > Saúde sexual > Disfunções sexuais,Salud y medicina > Enfermedades y afecciones > Salud sexual > Trastornos sexuales
+309,287,3,Skin and Dermatology,Pele e dermatologia,Piel y dermatología,Medical Health > Diseases and Conditions > Skin and Dermatology,Saúde e medicina > Doenças e condições > Pele e dermatologia,Salud y medicina > Enfermedades y afecciones > Piel y dermatología
+310,287,3,Sleep Disorders,Distúrbios do sono,Trastornos del sueño,Medical Health > Diseases and Conditions > Sleep Disorders,Saúde e medicina > Doenças e condições > Distúrbios do sono,Salud y medicina > Enfermedades y afecciones > Trastornos del sueño
+311,287,3,Substance Abuse,Dependência química,Abuso de sustancias,Medical Health > Diseases and Conditions > Substance Abuse,Saúde e medicina > Doenças e condições > Dependência química,Salud y medicina > Enfermedades y afecciones > Abuso de sustancias
+319,286,2,Medical Tests,Exames médicos,Pruebas médicas,Medical Health > Medical Tests,Saúde e medicina > Exames médicos,Salud y medicina > Pruebas médicas
+320,286,2,Pharmaceutical Drugs,Medicamentos,Medicamentos,Medical Health > Pharmaceutical Drugs,Saúde e medicina > Medicamentos,Salud y medicina > Medicamentos
+321,286,2,Surgery,Cirurgia,Cirugía,Medical Health > Surgery,Saúde e medicina > Cirurgia,Salud y medicina > Cirugía
+322,286,2,Vaccines,Vacinas,Vacunas,Medical Health > Vaccines,Saúde e medicina > Vacinas,Salud y medicina > Vacunas
+342,338,3,Adult Album Alternative,Alternativo adulto (AAA),Alternativa para adultos (AAA),Entertainment > Music > Adult Album Alternative,Entretenimento > Música > Alternativo adulto (AAA),Entretenimiento > Música > Alternativa para adultos (AAA)
+339,338,3,Adult Contemporary Music,Adulto contemporâneo,Adulto contemporáneo,Entertainment > Music > Adult Contemporary Music,Entretenimento > Música > Adulto contemporâneo,Entretenimiento > Música > Adulto contemporáneo
+340,339,4,Soft AC Music,Adulto contemporâneo suave,Adulto contemporáneo suave,Entertainment > Music > Adult Contemporary Music > Soft AC Music,Entretenimento > Música > Adulto contemporâneo > Adulto contemporâneo suave,Entretenimiento > Música > Adulto contemporáneo > Adulto contemporáneo suave
+341,339,4,Urban AC Music,Adulto contemporâneo urbano,Adulto contemporáneo urbano,Entertainment > Music > Adult Contemporary Music > Urban AC Music,Entretenimento > Música > Adulto contemporâneo > Adulto contemporâneo urbano,Entretenimiento > Música > Adulto contemporáneo > Adulto contemporáneo urbano
+343,338,3,Alternative Music,Música alternativa,Música alternativa,Entertainment > Music > Alternative Music,Entretenimento > Música > Música alternativa,Entretenimiento > Música > Música alternativa
+360,338,3,Blues,Blues,Blues,Entertainment > Music > Blues,Entretenimento > Música > Blues,Entretenimiento > Música > Blues
+344,338,3,Children's Music,Música infantil,Música infantil,Entertainment > Music > Children's Music,Entretenimento > Música > Música infantil,Entretenimiento > Música > Música infantil
+345,338,3,Classic Hits,Grandes sucessos,Grandes éxitos,Entertainment > Music > Classic Hits,Entretenimento > Música > Grandes sucessos,Entretenimiento > Música > Grandes éxitos
+346,338,3,Classical Music,Música clássica,Música clásica,Entertainment > Music > Classical Music,Entretenimento > Música > Música clássica,Entretenimiento > Música > Música clásica
+347,338,3,College Radio,Rádio universitária,Radio universitaria,Entertainment > Music > College Radio,Entretenimento > Música > Rádio universitária,Entretenimiento > Música > Radio universitaria
+348,338,3,Comedy (Music and Audio),Humor em áudio,Humor en audio,Entertainment > Music > Comedy (Music and Audio),Entretenimento > Música > Humor em áudio,Entretenimiento > Música > Humor en audio
+349,338,3,Contemporary Hits/Pop/Top 40,Pop e paradas de sucesso,Pop y éxitos del momento,Entertainment > Music > Contemporary Hits/Pop/Top 40,Entretenimento > Música > Pop e paradas de sucesso,Entretenimiento > Música > Pop y éxitos del momento
+350,338,3,Country Music,Música country,Música country,Entertainment > Music > Country Music,Entretenimento > Música > Música country,Entretenimiento > Música > Música country
+351,338,3,Dance and Electronic Music,Dance e música eletrônica,Dance y música electrónica,Entertainment > Music > Dance and Electronic Music,Entretenimento > Música > Dance e música eletrônica,Entretenimiento > Música > Dance y música electrónica
+354,338,3,Gospel Music,Música gospel,Música gospel,Entertainment > Music > Gospel Music,Entretenimento > Música > Música gospel,Entretenimiento > Música > Música gospel
+355,338,3,Hip Hop Music,Hip-hop,Hip hop,Entertainment > Music > Hip Hop Music,Entretenimento > Música > Hip-hop,Entretenimiento > Música > Hip hop
+356,338,3,Inspirational/New Age Music,Música inspiracional e new age,Música inspiracional y new age,Entertainment > Music > Inspirational/New Age Music,Entretenimento > Música > Música inspiracional e new age,Entretenimiento > Música > Música inspiracional y new age
+357,338,3,Jazz,Jazz,Jazz,Entertainment > Music > Jazz,Entretenimento > Música > Jazz,Entretenimiento > Música > Jazz
+358,338,3,Oldies/Adult Standards,Clássicos e flashback,Clásicos y éxitos de siempre,Entertainment > Music > Oldies/Adult Standards,Entretenimento > Música > Clássicos e flashback,Entretenimiento > Música > Clásicos y éxitos de siempre
+362,338,3,R&B/Soul/Funk,"R&B, soul e funk","R&B, soul y funk",Entertainment > Music > R&B/Soul/Funk,"Entretenimento > Música > R&B, soul e funk","Entretenimiento > Música > R&B, soul y funk"
+359,338,3,Reggae,Reggae,Reggae,Entertainment > Music > Reggae,Entretenimento > Música > Reggae,Entretenimiento > Música > Reggae
+361,338,3,Religious (Music and Audio),Música e áudio religiosos,Música y audio religiosos,Entertainment > Music > Religious (Music and Audio),Entretenimento > Música > Música e áudio religiosos,Entretenimiento > Música > Música y audio religiosos
+363,338,3,Rock Music,Rock,Rock,Entertainment > Music > Rock Music,Entretenimento > Música > Rock,Entretenimiento > Música > Rock
+364,363,4,Album-oriented Rock,Rock de álbum,Rock de álbum,Entertainment > Music > Rock Music > Album-oriented Rock,Entretenimento > Música > Rock > Rock de álbum,Entretenimiento > Música > Rock > Rock de álbum
+365,363,4,Alternative Rock,Rock alternativo,Rock alternativo,Entertainment > Music > Rock Music > Alternative Rock,Entretenimento > Música > Rock > Rock alternativo,Entretenimiento > Música > Rock > Rock alternativo
+366,363,4,Classic Rock,Rock clássico,Rock clásico,Entertainment > Music > Rock Music > Classic Rock,Entretenimento > Música > Rock > Rock clássico,Entretenimiento > Música > Rock > Rock clásico
+367,363,4,Hard Rock,Hard rock,Hard rock,Entertainment > Music > Rock Music > Hard Rock,Entretenimento > Música > Rock > Hard rock,Entretenimiento > Música > Rock > Hard rock
+368,363,4,Soft Rock,Soft rock,Soft rock,Entertainment > Music > Rock Music > Soft Rock,Entretenimento > Música > Rock > Soft rock,Entretenimiento > Música > Rock > Soft rock
+353,338,3,Songwriters/Folk,Folk e cantautores,Folk y cantautores,Entertainment > Music > Songwriters/Folk,Entretenimento > Música > Folk e cantautores,Entretenimiento > Música > Folk y cantautores
+369,338,3,"Soundtracks, TV and Showtunes","Trilhas sonoras, TV e musicais","Bandas sonoras, TV y musicales","Entertainment > Music > Soundtracks, TV and Showtunes","Entretenimento > Música > Trilhas sonoras, TV e musicais","Entretenimiento > Música > Bandas sonoras, TV y musicales"
+352,338,3,World/International Music,World music,Música del mundo,Entertainment > Music > World/International Music,Entretenimento > Música > World music,Entretenimiento > Música > Música del mundo
+377,338,3,Urban Contemporary Music,Música urbana contemporânea,Música urbana contemporánea,Entertainment > Music > Urban Contemporary Music,Entretenimento > Música > Música urbana contemporânea,Entretenimiento > Música > Música urbana contemporánea
+378,338,3,Variety (Music and Audio),Variedades (música e áudio),Variedades (música y audio),Entertainment > Music > Variety (Music and Audio),Entretenimento > Música > Variedades (música e áudio),Entretenimiento > Música > Variedades (música y audio)
+163,,1,Personal Celebrations & Life Events,Celebrações e momentos da vida,Celebraciones y acontecimientos personales,Personal Celebrations & Life Events,Celebrações e momentos da vida,Celebraciones y acontecimientos personales
+164,163,2,Anniversary,Aniversário de casamento,Aniversario,Personal Celebrations & Life Events > Anniversary,Celebrações e momentos da vida > Aniversário de casamento,Celebraciones y acontecimientos personales > Aniversario
+166,163,2,Baby Shower,Chá de bebê,Baby shower,Personal Celebrations & Life Events > Baby Shower,Celebrações e momentos da vida > Chá de bebê,Celebraciones y acontecimientos personales > Baby shower
+167,163,2,Bachelor Party,Despedida de solteiro,Despedida de soltero,Personal Celebrations & Life Events > Bachelor Party,Celebrações e momentos da vida > Despedida de solteiro,Celebraciones y acontecimientos personales > Despedida de soltero
+168,163,2,Bachelorette Party,Despedida de solteira,Despedida de soltera,Personal Celebrations & Life Events > Bachelorette Party,Celebrações e momentos da vida > Despedida de solteira,Celebraciones y acontecimientos personales > Despedida de soltera
+169,163,2,Birth,Nascimento,Nacimiento,Personal Celebrations & Life Events > Birth,Celebrações e momentos da vida > Nascimento,Celebraciones y acontecimientos personales > Nacimiento
+170,163,2,Birthday,Aniversário,Cumpleaños,Personal Celebrations & Life Events > Birthday,Celebrações e momentos da vida > Aniversário,Celebraciones y acontecimientos personales > Cumpleaños
+171,163,2,Funeral,Funeral,Funeral,Personal Celebrations & Life Events > Funeral,Celebrações e momentos da vida > Funeral,Celebraciones y acontecimientos personales > Funeral
+172,163,2,Graduation,Formatura,Graduación,Personal Celebrations & Life Events > Graduation,Celebrações e momentos da vida > Formatura,Celebraciones y acontecimientos personales > Graduación
+173,163,2,Prom,Baile de formatura,Baile de graduación,Personal Celebrations & Life Events > Prom,Celebrações e momentos da vida > Baile de formatura,Celebraciones y acontecimientos personales > Baile de graduación
+165,163,2,Wedding,Casamento,Boda,Personal Celebrations & Life Events > Wedding,Celebrações e momentos da vida > Casamento,Celebraciones y acontecimientos personales > Boda
+391,,1,Personal Finance,Finanças pessoais,Finanzas personales,Personal Finance,Finanças pessoais,Finanzas personales
+392,391,2,Consumer Banking,Bancos para pessoa física,Banca personal,Personal Finance > Consumer Banking,Finanças pessoais > Bancos para pessoa física,Finanzas personales > Banca personal
+393,391,2,Financial Assistance,Assistência financeira,Asistencia financiera,Personal Finance > Financial Assistance,Finanças pessoais > Assistência financeira,Finanzas personales > Asistencia financiera
+394,393,3,Government Support and Welfare,Benefícios e assistência social do governo,Apoyos gubernamentales y asistencia social,Personal Finance > Financial Assistance > Government Support and Welfare,Finanças pessoais > Assistência financeira > Benefícios e assistência social do governo,Finanzas personales > Asistencia financiera > Apoyos gubernamentales y asistencia social
+395,393,3,Student Financial Aid,Crédito e bolsas estudantis,Ayudas económicas para estudiantes,Personal Finance > Financial Assistance > Student Financial Aid,Finanças pessoais > Assistência financeira > Crédito e bolsas estudantis,Finanzas personales > Asistencia financiera > Ayudas económicas para estudiantes
+396,391,2,Financial Planning,Planejamento financeiro,Planificación financiera,Personal Finance > Financial Planning,Finanças pessoais > Planejamento financeiro,Finanzas personales > Planificación financiera
+397,391,2,Frugal Living,Vida econômica,Vida austera,Personal Finance > Frugal Living,Finanças pessoais > Vida econômica,Finanzas personales > Vida austera
+417,391,2,Home Utilities,Contas da casa,Servicios del hogar,Personal Finance > Home Utilities,Finanças pessoais > Contas da casa,Finanzas personales > Servicios del hogar
+418,417,3,Gas and Electric,Gás e energia elétrica,Gas y electricidad,Personal Finance > Home Utilities > Gas and Electric,Finanças pessoais > Contas da casa > Gás e energia elétrica,Finanzas personales > Servicios del hogar > Gas y electricidad
+419,417,3,Internet Service Providers,Provedores de internet,Proveedores de internet,Personal Finance > Home Utilities > Internet Service Providers,Finanças pessoais > Contas da casa > Provedores de internet,Finanzas personales > Servicios del hogar > Proveedores de internet
+420,417,3,Phone Services,Serviços de telefonia,Servicios de telefonía,Personal Finance > Home Utilities > Phone Services,Finanças pessoais > Contas da casa > Serviços de telefonia,Finanzas personales > Servicios del hogar > Servicios de telefonía
+421,417,3,Water Services,Serviços de água,Servicios de agua,Personal Finance > Home Utilities > Water Services,Finanças pessoais > Contas da casa > Serviços de água,Finanzas personales > Servicios del hogar > Servicios de agua
+398,391,2,Insurance,Seguros,Seguros,Personal Finance > Insurance,Finanças pessoais > Seguros,Finanzas personales > Seguros
+399,398,3,Health Insurance,Plano de saúde,Seguro médico,Personal Finance > Insurance > Health Insurance,Finanças pessoais > Seguros > Plano de saúde,Finanzas personales > Seguros > Seguro médico
+400,398,3,Home Insurance,Seguro residencial,Seguro de hogar,Personal Finance > Insurance > Home Insurance,Finanças pessoais > Seguros > Seguro residencial,Finanzas personales > Seguros > Seguro de hogar
+401,398,3,Life Insurance,Seguro de vida,Seguro de vida,Personal Finance > Insurance > Life Insurance,Finanças pessoais > Seguros > Seguro de vida,Finanzas personales > Seguros > Seguro de vida
+402,398,3,Motor Insurance,Seguro de veículos,Seguro de vehículos,Personal Finance > Insurance > Motor Insurance,Finanças pessoais > Seguros > Seguro de veículos,Finanzas personales > Seguros > Seguro de vehículos
+403,398,3,Pet Insurance,Seguro para pets,Seguro para mascotas,Personal Finance > Insurance > Pet Insurance,Finanças pessoais > Seguros > Seguro para pets,Finanzas personales > Seguros > Seguro para mascotas
+404,398,3,Travel Insurance,Seguro-viagem,Seguro de viaje,Personal Finance > Insurance > Travel Insurance,Finanças pessoais > Seguros > Seguro-viagem,Finanzas personales > Seguros > Seguro de viaje
+405,391,2,Personal Debt,Dívidas pessoais,Deudas personales,Personal Finance > Personal Debt,Finanças pessoais > Dívidas pessoais,Finanzas personales > Deudas personales
+406,405,3,Credit Cards,Cartões de crédito,Tarjetas de crédito,Personal Finance > Personal Debt > Credit Cards,Finanças pessoais > Dívidas pessoais > Cartões de crédito,Finanzas personales > Deudas personales > Tarjetas de crédito
+407,405,3,Home Financing,Financiamento imobiliário,Crédito hipotecario,Personal Finance > Personal Debt > Home Financing,Finanças pessoais > Dívidas pessoais > Financiamento imobiliário,Finanzas personales > Deudas personales > Crédito hipotecario
+408,405,3,Personal Loans,Empréstimo pessoal,Préstamos personales,Personal Finance > Personal Debt > Personal Loans,Finanças pessoais > Dívidas pessoais > Empréstimo pessoal,Finanzas personales > Deudas personales > Préstamos personales
+409,405,3,Student Loans,Financiamento estudantil,Préstamos estudiantiles,Personal Finance > Personal Debt > Student Loans,Finanças pessoais > Dívidas pessoais > Financiamento estudantil,Finanzas personales > Deudas personales > Préstamos estudiantiles
+410,391,2,Personal Investing,Investimentos pessoais,Inversiones personales,Personal Finance > Personal Investing,Finanças pessoais > Investimentos pessoais,Finanzas personales > Inversiones personales
+411,410,3,Hedge Funds,Fundos multimercado,Fondos de cobertura,Personal Finance > Personal Investing > Hedge Funds,Finanças pessoais > Investimentos pessoais > Fundos multimercado,Finanzas personales > Inversiones personales > Fondos de cobertura
+412,410,3,Mutual Funds,Fundos de investimento,Fondos de inversión,Personal Finance > Personal Investing > Mutual Funds,Finanças pessoais > Investimentos pessoais > Fundos de investimento,Finanzas personales > Inversiones personales > Fondos de inversión
+413,410,3,Options,Opções,Opciones,Personal Finance > Personal Investing > Options,Finanças pessoais > Investimentos pessoais > Opções,Finanzas personales > Inversiones personales > Opciones
+414,410,3,Stocks and Bonds,Ações e títulos,Acciones y bonos,Personal Finance > Personal Investing > Stocks and Bonds,Finanças pessoais > Investimentos pessoais > Ações e títulos,Finanzas personales > Inversiones personales > Acciones y bonos
+415,391,2,Personal Taxes,Impostos pessoais,Impuestos personales,Personal Finance > Personal Taxes,Finanças pessoais > Impostos pessoais,Finanzas personales > Impuestos personales
+416,391,2,Retirement Planning,Planejamento da aposentadoria,Planificación de la jubilación,Personal Finance > Retirement Planning,Finanças pessoais > Planejamento da aposentadoria,Finanzas personales > Planificación de la jubilación
+422,,1,Pets,Animais de estimação,Mascotas,Pets,Animais de estimação,Mascotas
+423,422,2,Birds,Aves,Aves,Pets > Birds,Animais de estimação > Aves,Mascotas > Aves
+424,422,2,Cats,Gatos,Gatos,Pets > Cats,Animais de estimação > Gatos,Mascotas > Gatos
+425,422,2,Dogs,Cães,Perros,Pets > Dogs,Animais de estimação > Cães,Mascotas > Perros
+426,422,2,Fish and Aquariums,Peixes e aquários,Peces y acuarios,Pets > Fish and Aquariums,Animais de estimação > Peixes e aquários,Mascotas > Peces y acuarios
+427,422,2,Large Animals,Animais de grande porte,Animales grandes,Pets > Large Animals,Animais de estimação > Animais de grande porte,Mascotas > Animales grandes
+428,422,2,Pet Adoptions,Adoção de animais,Adopción de mascotas,Pets > Pet Adoptions,Animais de estimação > Adoção de animais,Mascotas > Adopción de mascotas
+431,422,2,Pet Supplies,Produtos para pets,Productos para mascotas,Pets > Pet Supplies,Animais de estimação > Produtos para pets,Mascotas > Productos para mascotas
+429,422,2,Reptiles,Répteis,Reptiles,Pets > Reptiles,Animais de estimação > Répteis,Mascotas > Reptiles
+430,422,2,Veterinary Medicine,Medicina veterinária,Medicina veterinaria,Pets > Veterinary Medicine,Animais de estimação > Medicina veterinária,Mascotas > Medicina veterinaria
+386,,1,Politics,Política,Política,Politics,Política,Política
+8YPBBL,386,2,Civic affairs,Assuntos cívicos,Asuntos cívicos,Politics > Civic affairs,Política > Assuntos cívicos,Política > Asuntos cívicos
+387,386,2,Elections,Eleições,Elecciones,Politics > Elections,Política > Eleições,Política > Elecciones
+388,386,2,Political Issues & Policy,Questões e políticas públicas,Temas políticos y políticas públicas,Politics > Political Issues & Policy,Política > Questões e políticas públicas,Política > Temas políticos y políticas públicas
+432,,1,Pop Culture,Cultura pop,Cultura pop,Pop Culture,Cultura pop,Cultura pop
+433,432,2,Celebrity Deaths,Mortes de celebridades,Muertes de celebridades,Pop Culture > Celebrity Deaths,Cultura pop > Mortes de celebridades,Cultura pop > Muertes de celebridades
+434,432,2,Celebrity Families,Famílias de celebridades,Familias de celebridades,Pop Culture > Celebrity Families,Cultura pop > Famílias de celebridades,Cultura pop > Familias de celebridades
+435,432,2,Celebrity Homes,Casas de celebridades,Casas de celebridades,Pop Culture > Celebrity Homes,Cultura pop > Casas de celebridades,Cultura pop > Casas de celebridades
+436,432,2,Celebrity Pregnancy,Gravidez de celebridades,Embarazos de celebridades,Pop Culture > Celebrity Pregnancy,Cultura pop > Gravidez de celebridades,Cultura pop > Embarazos de celebridades
+437,432,2,Celebrity Relationships,Relacionamentos de celebridades,Relaciones de celebridades,Pop Culture > Celebrity Relationships,Cultura pop > Relacionamentos de celebridades,Cultura pop > Relaciones de celebridades
+438,432,2,Celebrity Scandal,Escândalos de celebridades,Escándalos de celebridades,Pop Culture > Celebrity Scandal,Cultura pop > Escândalos de celebridades,Cultura pop > Escándalos de celebridades
+439,432,2,Celebrity Style,Estilo das celebridades,Estilo de las celebridades,Pop Culture > Celebrity Style,Cultura pop > Estilo das celebridades,Cultura pop > Estilo de las celebridades
+440,432,2,Humor and Satire,Humor e sátira,Humor y sátira,Pop Culture > Humor and Satire,Cultura pop > Humor e sátira,Cultura pop > Humor y sátira
+W3CW2J,602,4,Productivity,Produtividade,Productividad,Technology & Computing > Computing > Computer Software and Applications > Productivity,Tecnologia e informática > Informática > Softwares e aplicativos > Produtividade,Tecnología e informática > Informática > Software y aplicaciones > Productividad
+441,,1,Real Estate,Imóveis,Bienes raíces,Real Estate,Imóveis,Bienes raíces
+442,441,2,Apartments,Apartamentos,Departamentos,Real Estate > Apartments,Imóveis > Apartamentos,Bienes raíces > Departamentos
+445,441,2,Developmental Sites,Terrenos para incorporação,Terrenos para desarrollo,Real Estate > Developmental Sites,Imóveis > Terrenos para incorporação,Bienes raíces > Terrenos para desarrollo
+446,441,2,Hotel Properties,Imóveis hoteleiros,Propiedades hoteleras,Real Estate > Hotel Properties,Imóveis > Imóveis hoteleiros,Bienes raíces > Propiedades hoteleras
+447,441,2,Houses,Casas,Casas,Real Estate > Houses,Imóveis > Casas,Bienes raíces > Casas
+448,441,2,Industrial Property,Imóveis industriais,Propiedades industriales,Real Estate > Industrial Property,Imóveis > Imóveis industriais,Bienes raíces > Propiedades industriales
+449,441,2,Land and Farms,Terrenos e fazendas,Terrenos y fincas,Real Estate > Land and Farms,Imóveis > Terrenos e fazendas,Bienes raíces > Terrenos y fincas
+450,441,2,Office Property,Imóveis comerciais para escritórios,Oficinas,Real Estate > Office Property,Imóveis > Imóveis comerciais para escritórios,Bienes raíces > Oficinas
+451,441,2,Real Estate Buying and Selling,Compra e venda de imóveis,Compra y venta de inmuebles,Real Estate > Real Estate Buying and Selling,Imóveis > Compra e venda de imóveis,Bienes raíces > Compra y venta de inmuebles
+452,441,2,Real Estate Renting and Leasing,Aluguel e locação de imóveis,Alquiler y arrendamiento de inmuebles,Real Estate > Real Estate Renting and Leasing,Imóveis > Aluguel e locação de imóveis,Bienes raíces > Alquiler y arrendamiento de inmuebles
+443,441,2,Retail Property,Imóveis comerciais para varejo,Locales comerciales,Real Estate > Retail Property,Imóveis > Imóveis comerciais para varejo,Bienes raíces > Locales comerciales
+444,441,2,Vacation Properties,Imóveis de temporada,Propiedades vacacionales,Real Estate > Vacation Properties,Imóveis > Imóveis de temporada,Bienes raíces > Propiedades vacacionales
+453,,1,Religion & Spirituality,Religião e espiritualidade,Religión y espiritualidad,Religion & Spirituality,Religião e espiritualidade,Religión y espiritualidad
+454,453,2,Agnosticism,Agnosticismo,Agnosticismo,Religion & Spirituality > Agnosticism,Religião e espiritualidade > Agnosticismo,Religión y espiritualidad > Agnosticismo
+456,453,2,Astrology,Astrologia,Astrología,Religion & Spirituality > Astrology,Religião e espiritualidade > Astrologia,Religión y espiritualidad > Astrología
+457,453,2,Atheism,Ateísmo,Ateísmo,Religion & Spirituality > Atheism,Religião e espiritualidade > Ateísmo,Religión y espiritualidad > Ateísmo
+458,453,2,Buddhism,Budismo,Budismo,Religion & Spirituality > Buddhism,Religião e espiritualidade > Budismo,Religión y espiritualidad > Budismo
+459,453,2,Christianity,Cristianismo,Cristianismo,Religion & Spirituality > Christianity,Religião e espiritualidade > Cristianismo,Religión y espiritualidad > Cristianismo
+460,453,2,Hinduism,Hinduísmo,Hinduismo,Religion & Spirituality > Hinduism,Religião e espiritualidade > Hinduísmo,Religión y espiritualidad > Hinduismo
+461,453,2,Islam,Islamismo,Islam,Religion & Spirituality > Islam,Religião e espiritualidade > Islamismo,Religión y espiritualidad > Islam
+462,453,2,Judaism,Judaísmo,Judaísmo,Religion & Spirituality > Judaism,Religião e espiritualidade > Judaísmo,Religión y espiritualidad > Judaísmo
+463,453,2,Sikhism,Siquismo,Sijismo,Religion & Spirituality > Sikhism,Religião e espiritualidade > Siquismo,Religión y espiritualidad > Sijismo
+455,453,2,Spirituality,Espiritualidade,Espiritualidad,Religion & Spirituality > Spirituality,Religião e espiritualidade > Espiritualidade,Religión y espiritualidad > Espiritualidad
+464,,1,Science,Ciência,Ciencia,Science,Ciência,Ciencia
+465,464,2,Biological Sciences,Ciências biológicas,Ciencias biológicas,Science > Biological Sciences,Ciência > Ciências biológicas,Ciencia > Ciencias biológicas
+466,464,2,Chemistry,Química,Química,Science > Chemistry,Ciência > Química,Ciencia > Química
+467,464,2,Environment,Meio ambiente,Medio ambiente,Science > Environment,Ciência > Meio ambiente,Ciencia > Medio ambiente
+468,464,2,Genetics,Genética,Genética,Science > Genetics,Ciência > Genética,Ciencia > Genética
+469,464,2,Geography,Geografia,Geografía,Science > Geography,Ciência > Geografia,Ciencia > Geografía
+470,464,2,Geology,Geologia,Geología,Science > Geology,Ciência > Geologia,Ciencia > Geología
+471,464,2,Physics,Física,Física,Science > Physics,Ciência > Física,Ciencia > Física
+472,464,2,Space and Astronomy,Espaço e astronomia,Espacio y astronomía,Science > Space and Astronomy,Ciência > Espaço e astronomia,Ciencia > Espacio y astronomía
+390,464,2,Weather,Clima e meteorologia,Clima y meteorología,Science > Weather,Ciência > Clima e meteorologia,Ciencia > Clima y meteorología
+v9i3On,,1,Sensitive Topics,Temas sensíveis,Temas sensibles,Sensitive Topics,Temas sensíveis,Temas sensibles
+Rm3SiT,v9i3On,2,Adult & Explicit Sexual Content,Conteúdo adulto e sexualmente explícito,Contenido para adultos y sexual explícito,Sensitive Topics > Adult & Explicit Sexual Content,Temas sensíveis > Conteúdo adulto e sexualmente explícito,Temas sensibles > Contenido para adultos y sexual explícito
+avbNf2,v9i3On,2,Arms & Ammunition,Armas e munições,Armas y municiones,Sensitive Topics > Arms & Ammunition,Temas sensíveis > Armas e munições,Temas sensibles > Armas y municiones
+XtODT3,v9i3On,2,"Crime & Harmful Acts to Individuals, Society & Human Right Violations","Crimes, atos nocivos a indivíduos e à sociedade e violações de direitos humanos","Delitos, actos dañinos contra personas y la sociedad y violaciones de derechos humanos","Sensitive Topics > Crime & Harmful Acts to Individuals, Society & Human Right Violations","Temas sensíveis > Crimes, atos nocivos a indivíduos e à sociedade e violações de direitos humanos","Temas sensibles > Delitos, actos dañinos contra personas y la sociedad y violaciones de derechos humanos"
+I4GWl6,v9i3On,2,"Death, Injury, or Military Conflict","Morte, lesões ou conflito militar","Muerte, lesiones o conflicto militar","Sensitive Topics > Death, Injury, or Military Conflict","Temas sensíveis > Morte, lesões ou conflito militar","Temas sensibles > Muerte, lesiones o conflicto militar"
+Z7rJBM,v9i3On,2,Debated Sensitive Social Issues,Questões sociais sensíveis e controversas,Temas sociales sensibles y controvertidos,Sensitive Topics > Debated Sensitive Social Issues,Temas sensíveis > Questões sociais sensíveis e controversas,Temas sensibles > Temas sociales sensibles y controvertidos
+HxqYV1,v9i3On,2,Hate Speech and Acts of Aggression,Discurso de ódio e atos de agressão,Discurso de odio y actos de agresión,Sensitive Topics > Hate Speech and Acts of Aggression,Temas sensíveis > Discurso de ódio e atos de agressão,Temas sensibles > Discurso de odio y actos de agresión
+pg0WhF,v9i3On,2,"Illegal Drugs, Tobacco, eCigarettes, Vaping, Alcohol","Drogas ilícitas, tabaco, cigarros eletrônicos, vape e álcool","Drogas ilícitas, tabaco, cigarrillos electrónicos, vapeo y alcohol","Sensitive Topics > Illegal Drugs, Tobacco, eCigarettes, Vaping, Alcohol","Temas sensíveis > Drogas ilícitas, tabaco, cigarros eletrônicos, vape e álcool","Temas sensibles > Drogas ilícitas, tabaco, cigarrillos electrónicos, vapeo y alcohol"
+j9PaO9,v9i3On,2,Obscenity and Profanity,Obscenidade e palavrões,Obscenidad y lenguaje soez,Sensitive Topics > Obscenity and Profanity,Temas sensíveis > Obscenidade e palavrões,Temas sensibles > Obscenidad y lenguaje soez
+mm3UXx,v9i3On,2,Online Piracy,Pirataria online,Piratería en línea,Sensitive Topics > Online Piracy,Temas sensíveis > Pirataria online,Temas sensibles > Piratería en línea
+6i4dB6,v9i3On,2,Spam or Harmful Content,Spam ou conteúdo nocivo,Spam o contenido dañino,Sensitive Topics > Spam or Harmful Content,Temas sensíveis > Spam ou conteúdo nocivo,Temas sensibles > Spam o contenido dañino
+8FD8nI,v9i3On,2,Terrorism,Terrorismo,Terrorismo,Sensitive Topics > Terrorism,Temas sensíveis > Terrorismo,Temas sensibles > Terrorismo
+473,,1,Shopping,Compras,Compras,Shopping,Compras,Compras
+482,473,2,Children's Games and Toys,Jogos e brinquedos infantis,Juegos y juguetes infantiles,Shopping > Children's Games and Toys,Compras > Jogos e brinquedos infantis,Compras > Juegos y juguetes infantiles
+474,473,2,Coupons and Discounts,Cupons e descontos,Cupones y descuentos,Shopping > Coupons and Discounts,Compras > Cupons e descontos,Compras > Cupones y descuentos
+475,473,2,Flower Shopping,Floriculturas,Florerías,Shopping > Flower Shopping,Compras > Floriculturas,Compras > Florerías
+476,473,2,Gifts and Greetings Cards,Presentes e cartões comemorativos,Regalos y tarjetas de felicitación,Shopping > Gifts and Greetings Cards,Compras > Presentes e cartões comemorativos,Compras > Regalos y tarjetas de felicitación
+477,473,2,Grocery Shopping,Compras de supermercado,Compras de supermercado,Shopping > Grocery Shopping,Compras > Compras de supermercado,Compras > Compras de supermercado
+478,473,2,Holiday Shopping,Compras de fim de ano,Compras de temporada navideña,Shopping > Holiday Shopping,Compras > Compras de fim de ano,Compras > Compras de temporada navideña
+479,473,2,Household Supplies,Produtos para o lar,Artículos para el hogar,Shopping > Household Supplies,Compras > Produtos para o lar,Compras > Artículos para el hogar
+480,473,2,Lotteries and Scratchcards,Loterias e raspadinhas,Loterías y raspaditas,Shopping > Lotteries and Scratchcards,Compras > Loterias e raspadinhas,Compras > Loterías y raspaditas
+161,473,2,Party Supplies and Decorations,Artigos e decoração para festas,Artículos y decoración para fiestas,Shopping > Party Supplies and Decorations,Compras > Artigos e decoração para festas,Compras > Artículos y decoración para fiestas
+481,473,2,Sales and Promotions,Liquidações e promoções,Ofertas y promociones,Shopping > Sales and Promotions,Compras > Liquidações e promoções,Compras > Ofertas y promociones
+483,,1,Sports,Esportes,Deportes,Sports,Esportes,Deportes
+484,483,2,American Football,Futebol americano,Fútbol americano,Sports > American Football,Esportes > Futebol americano,Deportes > Fútbol americano
+507,483,2,Australian Rules Football,Futebol australiano,Fútbol australiano,Sports > Australian Rules Football,Esportes > Futebol australiano,Deportes > Fútbol australiano
+518,483,2,Auto Racing,Automobilismo,Automovilismo,Sports > Auto Racing,Esportes > Automobilismo,Deportes > Automovilismo
+519,518,3,Motorcycle Sports,Motociclismo,Motociclismo,Sports > Auto Racing > Motorcycle Sports,Esportes > Automobilismo > Motociclismo,Deportes > Automovilismo > Motociclismo
+534,483,2,Badminton,Badminton,Bádminton,Sports > Badminton,Esportes > Badminton,Deportes > Bádminton
+545,483,2,Baseball,Beisebol,Béisbol,Sports > Baseball,Esportes > Beisebol,Deportes > Béisbol
+547,483,2,Basketball,Basquete,Baloncesto,Sports > Basketball,Esportes > Basquete,Deportes > Baloncesto
+548,483,2,Beach Volleyball,Vôlei de praia,Vóleibol de playa,Sports > Beach Volleyball,Esportes > Vôlei de praia,Deportes > Vóleibol de playa
+549,483,2,Bodybuilding,Fisiculturismo,Fisicoculturismo,Sports > Bodybuilding,Esportes > Fisiculturismo,Deportes > Fisicoculturismo
+550,483,2,Bowling,Boliche,Bolos,Sports > Bowling,Esportes > Boliche,Deportes > Bolos
+485,483,2,Boxing,Boxe,Boxeo,Sports > Boxing,Esportes > Boxe,Deportes > Boxeo
+486,483,2,Cheerleading,Cheerleading,Animación deportiva,Sports > Cheerleading,Esportes > Cheerleading,Deportes > Animación deportiva
+487,483,2,College Sports,Esportes universitários,Deportes universitarios,Sports > College Sports,Esportes > Esportes universitários,Deportes > Deportes universitarios
+490,487,3,College Baseball,Beisebol universitário,Béisbol universitario,Sports > College Sports > College Baseball,Esportes > Esportes universitários > Beisebol universitário,Deportes > Deportes universitarios > Béisbol universitario
+489,487,3,College Basketball,Basquete universitário,Baloncesto universitario,Sports > College Sports > College Basketball,Esportes > Esportes universitários > Basquete universitário,Deportes > Deportes universitarios > Baloncesto universitario
+488,487,3,College Football,Futebol americano universitário,Fútbol americano universitario,Sports > College Sports > College Football,Esportes > Esportes universitários > Futebol americano universitário,Deportes > Deportes universitarios > Fútbol americano universitario
+491,483,2,Cricket,Críquete,Críquet,Sports > Cricket,Esportes > Críquete,Deportes > Críquet
+492,483,2,Cycling,Ciclismo,Ciclismo,Sports > Cycling,Esportes > Ciclismo,Deportes > Ciclismo
+493,483,2,Darts,Dardos,Dardos,Sports > Darts,Esportes > Dardos,Deportes > Dardos
+494,483,2,Disabled Sports,Esportes paralímpicos,Deportes adaptados,Sports > Disabled Sports,Esportes > Esportes paralímpicos,Deportes > Deportes adaptados
+495,483,2,Diving,Saltos ornamentais,Clavados,Sports > Diving,Esportes > Saltos ornamentais,Deportes > Clavados
+496,483,2,Equine Sports,Hipismo,Deportes ecuestres,Sports > Equine Sports,Esportes > Hipismo,Deportes > Deportes ecuestres
+497,483,2,Horse Racing,Turfe,Carreras de caballos,Sports > Horse Racing,Esportes > Turfe,Deportes > Carreras de caballos
+498,483,2,Extreme Sports,Esportes radicais,Deportes extremos,Sports > Extreme Sports,Esportes > Esportes radicais,Deportes > Deportes extremos
+499,498,3,Canoeing and Kayaking,Canoagem e caiaque,Canotaje y kayak,Sports > Extreme Sports > Canoeing and Kayaking,Esportes > Esportes radicais > Canoagem e caiaque,Deportes > Deportes extremos > Canotaje y kayak
+500,498,3,Climbing,Escalada,Escalada,Sports > Extreme Sports > Climbing,Esportes > Esportes radicais > Escalada,Deportes > Deportes extremos > Escalada
+501,498,3,Paintball,Paintball,Paintball,Sports > Extreme Sports > Paintball,Esportes > Esportes radicais > Paintball,Deportes > Deportes extremos > Paintball
+502,498,3,Scuba Diving,Mergulho autônomo,Buceo,Sports > Extreme Sports > Scuba Diving,Esportes > Esportes radicais > Mergulho autônomo,Deportes > Deportes extremos > Buceo
+503,498,3,Skateboarding,Skate,Skateboarding,Sports > Extreme Sports > Skateboarding,Esportes > Esportes radicais > Skate,Deportes > Deportes extremos > Skateboarding
+504,498,3,Snowboarding,Snowboard,Snowboard,Sports > Extreme Sports > Snowboarding,Esportes > Esportes radicais > Snowboard,Deportes > Deportes extremos > Snowboard
+505,498,3,Surfing and Bodyboarding,Surfe e bodyboard,Surf y bodyboard,Sports > Extreme Sports > Surfing and Bodyboarding,Esportes > Esportes radicais > Surfe e bodyboard,Deportes > Deportes extremos > Surf y bodyboard
+506,498,3,Waterskiing and Wakeboarding,Esqui aquático e wakeboard,Esquí acuático y wakeboard,Sports > Extreme Sports > Waterskiing and Wakeboarding,Esportes > Esportes radicais > Esqui aquático e wakeboard,Deportes > Deportes extremos > Esquí acuático y wakeboard
+508,483,2,Fantasy Sports,Fantasy games esportivos,Deportes de fantasía,Sports > Fantasy Sports,Esportes > Fantasy games esportivos,Deportes > Deportes de fantasía
+509,483,2,Field Hockey,Hóquei sobre grama,Hockey sobre césped,Sports > Field Hockey,Esportes > Hóquei sobre grama,Deportes > Hockey sobre césped
+510,483,2,Figure Skating,Patinação artística,Patinaje artístico,Sports > Figure Skating,Esportes > Patinação artística,Deportes > Patinaje artístico
+511,483,2,Fishing Sports,Pesca esportiva,Pesca deportiva,Sports > Fishing Sports,Esportes > Pesca esportiva,Deportes > Pesca deportiva
+512,483,2,Golf,Golfe,Golf,Sports > Golf,Esportes > Golfe,Deportes > Golf
+513,483,2,Gymnastics,Ginástica,Gimnasia,Sports > Gymnastics,Esportes > Ginástica,Deportes > Gimnasia
+514,483,2,Hunting and Shooting,Caça e tiro,Caza y tiro,Sports > Hunting and Shooting,Esportes > Caça e tiro,Deportes > Caza y tiro
+515,483,2,Ice Hockey,Hóquei no gelo,Hockey sobre hielo,Sports > Ice Hockey,Esportes > Hóquei no gelo,Deportes > Hockey sobre hielo
+516,483,2,Inline Skating,Patinação inline,Patinaje en línea,Sports > Inline Skating,Esportes > Patinação inline,Deportes > Patinaje en línea
+517,483,2,Lacrosse,Lacrosse,Lacrosse,Sports > Lacrosse,Esportes > Lacrosse,Deportes > Lacrosse
+520,483,2,Martial Arts,Artes marciais,Artes marciales,Sports > Martial Arts,Esportes > Artes marciais,Deportes > Artes marciales
+521,483,2,Olympic Sports,Esportes olímpicos,Deportes olímpicos,Sports > Olympic Sports,Esportes > Esportes olímpicos,Deportes > Deportes olímpicos
+522,521,3,Summer Olympic Sports,Esportes olímpicos de verão,Deportes olímpicos de verano,Sports > Olympic Sports > Summer Olympic Sports,Esportes > Esportes olímpicos > Esportes olímpicos de verão,Deportes > Deportes olímpicos > Deportes olímpicos de verano
+523,521,3,Winter Olympic Sports,Esportes olímpicos de inverno,Deportes olímpicos de invierno,Sports > Olympic Sports > Winter Olympic Sports,Esportes > Esportes olímpicos > Esportes olímpicos de inverno,Deportes > Deportes olímpicos > Deportes olímpicos de invierno
+524,483,2,Poker and Professional Gambling,Pôquer e apostas profissionais,Póquer y apuestas profesionales,Sports > Poker and Professional Gambling,Esportes > Pôquer e apostas profissionais,Deportes > Póquer y apuestas profesionales
+525,483,2,Rodeo,Rodeio,Rodeo,Sports > Rodeo,Esportes > Rodeio,Deportes > Rodeo
+526,483,2,Rowing,Remo,Remo,Sports > Rowing,Esportes > Remo,Deportes > Remo
+527,483,2,Rugby,Rúgbi,Rugby,Sports > Rugby,Esportes > Rúgbi,Deportes > Rugby
+528,527,3,Rugby League,Rúgbi league,Rugby league,Sports > Rugby > Rugby League,Esportes > Rúgbi > Rúgbi league,Deportes > Rugby > Rugby league
+529,527,3,Rugby Union,Rúgbi union,Rugby union,Sports > Rugby > Rugby Union,Esportes > Rúgbi > Rúgbi union,Deportes > Rugby > Rugby union
+530,483,2,Sailing,Vela,Vela,Sports > Sailing,Esportes > Vela,Deportes > Vela
+531,483,2,Skiing,Esqui,Esquí,Sports > Skiing,Esportes > Esqui,Deportes > Esquí
+532,483,2,Snooker/Pool/Billiards,Sinuca e bilhar,Billar,Sports > Snooker/Pool/Billiards,Esportes > Sinuca e bilhar,Deportes > Billar
+533,483,2,Soccer,Futebol,Fútbol,Sports > Soccer,Esportes > Futebol,Deportes > Fútbol
+535,483,2,Softball,Softbol,Sóftbol,Sports > Softball,Esportes > Softbol,Deportes > Sóftbol
+551,483,2,Sports Equipment,Equipamentos esportivos,Equipamiento deportivo,Sports > Sports Equipment,Esportes > Equipamentos esportivos,Deportes > Equipamiento deportivo
+536,483,2,Squash,Squash,Squash,Sports > Squash,Esportes > Squash,Deportes > Squash
+537,483,2,Swimming,Natação,Natación,Sports > Swimming,Esportes > Natação,Deportes > Natación
+538,483,2,Table Tennis,Tênis de mesa,Tenis de mesa,Sports > Table Tennis,Esportes > Tênis de mesa,Deportes > Tenis de mesa
+539,483,2,Tennis,Tênis,Tenis,Sports > Tennis,Esportes > Tênis,Deportes > Tenis
+540,483,2,Track and Field,Atletismo,Atletismo,Sports > Track and Field,Esportes > Atletismo,Deportes > Atletismo
+541,483,2,Volleyball,Vôlei,Vóleibol,Sports > Volleyball,Esportes > Vôlei,Deportes > Vóleibol
+542,483,2,Walking,Caminhada,Caminata,Sports > Walking,Esportes > Caminhada,Deportes > Caminata
+543,483,2,Water Polo,Polo aquático,Waterpolo,Sports > Water Polo,Esportes > Polo aquático,Deportes > Waterpolo
+544,483,2,Weightlifting,Levantamento de peso,Halterofilia,Sports > Weightlifting,Esportes > Levantamento de peso,Deportes > Halterofilia
+546,483,2,Wrestling,Luta livre,Lucha libre,Sports > Wrestling,Esportes > Luta livre,Deportes > Lucha libre
+552,,1,Style & Fashion,Estilo e moda,Estilo y moda,Style & Fashion,Estilo e moda,Estilo y moda
+553,552,2,Beauty,Beleza,Belleza,Style & Fashion > Beauty,Estilo e moda > Beleza,Estilo y moda > Belleza
+554,553,3,Hair Care,Cuidados com os cabelos,Cuidado del cabello,Style & Fashion > Beauty > Hair Care,Estilo e moda > Beleza > Cuidados com os cabelos,Estilo y moda > Belleza > Cuidado del cabello
+555,553,3,Makeup and Accessories,Maquiagem e acessórios,Maquillaje y accesorios,Style & Fashion > Beauty > Makeup and Accessories,Estilo e moda > Beleza > Maquiagem e acessórios,Estilo y moda > Belleza > Maquillaje y accesorios
+556,553,3,Nail Care,Cuidados com as unhas,Cuidado de uñas,Style & Fashion > Beauty > Nail Care,Estilo e moda > Beleza > Cuidados com as unhas,Estilo y moda > Belleza > Cuidado de uñas
+557,553,3,Natural and Organic Beauty,Beleza natural e orgânica,Belleza natural y orgánica,Style & Fashion > Beauty > Natural and Organic Beauty,Estilo e moda > Beleza > Beleza natural e orgânica,Estilo y moda > Belleza > Belleza natural y orgánica
+558,553,3,Perfume and Fragrance,Perfumes e fragrâncias,Perfumes y fragancias,Style & Fashion > Beauty > Perfume and Fragrance,Estilo e moda > Beleza > Perfumes e fragrâncias,Estilo y moda > Belleza > Perfumes y fragancias
+559,553,3,Skin Care,Cuidados com a pele,Cuidado de la piel,Style & Fashion > Beauty > Skin Care,Estilo e moda > Beleza > Cuidados com a pele,Estilo y moda > Belleza > Cuidado de la piel
+574,552,2,Body Art,Arte corporal,Arte corporal,Style & Fashion > Body Art,Estilo e moda > Arte corporal,Estilo y moda > Arte corporal
+575,552,2,Children's Clothing,Moda infantil,Ropa infantil,Style & Fashion > Children's Clothing,Estilo e moda > Moda infantil,Estilo y moda > Ropa infantil
+576,552,2,Designer Clothing,Roupas de grife,Ropa de diseñador,Style & Fashion > Designer Clothing,Estilo e moda > Roupas de grife,Estilo y moda > Ropa de diseñador
+577,552,2,Fashion Trends,Tendências de moda,Tendencias de moda,Style & Fashion > Fashion Trends,Estilo e moda > Tendências de moda,Estilo y moda > Tendencias de moda
+578,552,2,High Fashion,Alta-costura,Alta costura,Style & Fashion > High Fashion,Estilo e moda > Alta-costura,Estilo y moda > Alta costura
+579,552,2,Men's Fashion,Moda masculina,Moda masculina,Style & Fashion > Men's Fashion,Estilo e moda > Moda masculina,Estilo y moda > Moda masculina
+580,579,3,Men's Accessories,Acessórios masculinos,Accesorios masculinos,Style & Fashion > Men's Fashion > Men's Accessories,Estilo e moda > Moda masculina > Acessórios masculinos,Estilo y moda > Moda masculina > Accesorios masculinos
+581,580,4,Men's Jewelry and Watches,Joias e relógios masculinos,Joyería y relojes para hombre,Style & Fashion > Men's Fashion > Men's Accessories > Men's Jewelry and Watches,Estilo e moda > Moda masculina > Acessórios masculinos > Joias e relógios masculinos,Estilo y moda > Moda masculina > Accesorios masculinos > Joyería y relojes para hombre
+582,579,3,Men's Clothing,Roupas masculinas,Ropa masculina,Style & Fashion > Men's Fashion > Men's Clothing,Estilo e moda > Moda masculina > Roupas masculinas,Estilo y moda > Moda masculina > Ropa masculina
+583,582,4,Men's Business Wear,Roupa social masculina para o trabalho,Ropa de oficina para hombre,Style & Fashion > Men's Fashion > Men's Clothing > Men's Business Wear,Estilo e moda > Moda masculina > Roupas masculinas > Roupa social masculina para o trabalho,Estilo y moda > Moda masculina > Ropa masculina > Ropa de oficina para hombre
+584,582,4,Men's Casual Wear,Roupa casual masculina,Ropa casual para hombre,Style & Fashion > Men's Fashion > Men's Clothing > Men's Casual Wear,Estilo e moda > Moda masculina > Roupas masculinas > Roupa casual masculina,Estilo y moda > Moda masculina > Ropa masculina > Ropa casual para hombre
+585,582,4,Men's Formal Wear,Traje de gala masculino,Ropa formal para hombre,Style & Fashion > Men's Fashion > Men's Clothing > Men's Formal Wear,Estilo e moda > Moda masculina > Roupas masculinas > Traje de gala masculino,Estilo y moda > Moda masculina > Ropa masculina > Ropa formal para hombre
+586,582,4,Men's Outerwear,Agasalhos e casacos masculinos,Abrigos para hombre,Style & Fashion > Men's Fashion > Men's Clothing > Men's Outerwear,Estilo e moda > Moda masculina > Roupas masculinas > Agasalhos e casacos masculinos,Estilo y moda > Moda masculina > Ropa masculina > Abrigos para hombre
+587,582,4,Men's Sportswear,Roupa esportiva masculina,Ropa deportiva para hombre,Style & Fashion > Men's Fashion > Men's Clothing > Men's Sportswear,Estilo e moda > Moda masculina > Roupas masculinas > Roupa esportiva masculina,Estilo y moda > Moda masculina > Ropa masculina > Ropa deportiva para hombre
+588,582,4,Men's Underwear and Sleepwear,Cuecas e pijamas masculinos,Ropa interior y pijamas para hombre,Style & Fashion > Men's Fashion > Men's Clothing > Men's Underwear and Sleepwear,Estilo e moda > Moda masculina > Roupas masculinas > Cuecas e pijamas masculinos,Estilo y moda > Moda masculina > Ropa masculina > Ropa interior y pijamas para hombre
+589,579,3,Men's Shoes and Footwear,Calçados masculinos,Calzado para hombre,Style & Fashion > Men's Fashion > Men's Shoes and Footwear,Estilo e moda > Moda masculina > Calçados masculinos,Estilo y moda > Moda masculina > Calzado para hombre
+590,552,2,Personal Care,Cuidados pessoais,Cuidado personal,Style & Fashion > Personal Care,Estilo e moda > Cuidados pessoais,Estilo y moda > Cuidado personal
+591,590,3,Bath and Shower,Banho,Baño y ducha,Style & Fashion > Personal Care > Bath and Shower,Estilo e moda > Cuidados pessoais > Banho,Estilo y moda > Cuidado personal > Baño y ducha
+592,590,3,Deodorant and Antiperspirant,Desodorantes e antitranspirantes,Desodorantes y antitranspirantes,Style & Fashion > Personal Care > Deodorant and Antiperspirant,Estilo e moda > Cuidados pessoais > Desodorantes e antitranspirantes,Estilo y moda > Cuidado personal > Desodorantes y antitranspirantes
+593,590,3,Oral care,Higiene bucal,Higiene bucal,Style & Fashion > Personal Care > Oral care,Estilo e moda > Cuidados pessoais > Higiene bucal,Estilo y moda > Cuidado personal > Higiene bucal
+594,590,3,Shaving,Barbear,Afeitado,Style & Fashion > Personal Care > Shaving,Estilo e moda > Cuidados pessoais > Barbear,Estilo y moda > Cuidado personal > Afeitado
+595,552,2,Street Style,Moda de rua,Moda urbana,Style & Fashion > Street Style,Estilo e moda > Moda de rua,Estilo y moda > Moda urbana
+560,552,2,Women's Fashion,Moda feminina,Moda femenina,Style & Fashion > Women's Fashion,Estilo e moda > Moda feminina,Estilo y moda > Moda femenina
+561,560,3,Women's Accessories,Acessórios femininos,Accesorios femeninos,Style & Fashion > Women's Fashion > Women's Accessories,Estilo e moda > Moda feminina > Acessórios femininos,Estilo y moda > Moda femenina > Accesorios femeninos
+562,561,4,Women's Glasses,Óculos femininos,Lentes para mujer,Style & Fashion > Women's Fashion > Women's Accessories > Women's Glasses,Estilo e moda > Moda feminina > Acessórios femininos > Óculos femininos,Estilo y moda > Moda femenina > Accesorios femeninos > Lentes para mujer
+563,561,4,Women's Handbags and Wallets,Bolsas e carteiras femininas,Bolsos y carteras para mujer,Style & Fashion > Women's Fashion > Women's Accessories > Women's Handbags and Wallets,Estilo e moda > Moda feminina > Acessórios femininos > Bolsas e carteiras femininas,Estilo y moda > Moda femenina > Accesorios femeninos > Bolsos y carteras para mujer
+564,561,4,Women's Hats and Scarves,Chapéus e lenços femininos,Sombreros y bufandas para mujer,Style & Fashion > Women's Fashion > Women's Accessories > Women's Hats and Scarves,Estilo e moda > Moda feminina > Acessórios femininos > Chapéus e lenços femininos,Estilo y moda > Moda femenina > Accesorios femeninos > Sombreros y bufandas para mujer
+565,561,4,Women's Jewelry and Watches,Joias e relógios femininos,Joyería y relojes para mujer,Style & Fashion > Women's Fashion > Women's Accessories > Women's Jewelry and Watches,Estilo e moda > Moda feminina > Acessórios femininos > Joias e relógios femininos,Estilo y moda > Moda femenina > Accesorios femeninos > Joyería y relojes para mujer
+566,560,3,Women's Clothing,Roupas femininas,Ropa femenina,Style & Fashion > Women's Fashion > Women's Clothing,Estilo e moda > Moda feminina > Roupas femininas,Estilo y moda > Moda femenina > Ropa femenina
+567,566,4,Women's Business Wear,Roupa social feminina para o trabalho,Ropa de oficina para mujer,Style & Fashion > Women's Fashion > Women's Clothing > Women's Business Wear,Estilo e moda > Moda feminina > Roupas femininas > Roupa social feminina para o trabalho,Estilo y moda > Moda femenina > Ropa femenina > Ropa de oficina para mujer
+568,566,4,Women's Casual Wear,Roupa casual feminina,Ropa casual para mujer,Style & Fashion > Women's Fashion > Women's Clothing > Women's Casual Wear,Estilo e moda > Moda feminina > Roupas femininas > Roupa casual feminina,Estilo y moda > Moda femenina > Ropa femenina > Ropa casual para mujer
+569,566,4,Women's Formal Wear,Traje de gala feminino,Ropa formal para mujer,Style & Fashion > Women's Fashion > Women's Clothing > Women's Formal Wear,Estilo e moda > Moda feminina > Roupas femininas > Traje de gala feminino,Estilo y moda > Moda femenina > Ropa femenina > Ropa formal para mujer
+570,566,4,Women's Intimates and Sleepwear,Lingerie e pijamas femininos,Lencería y pijamas para mujer,Style & Fashion > Women's Fashion > Women's Clothing > Women's Intimates and Sleepwear,Estilo e moda > Moda feminina > Roupas femininas > Lingerie e pijamas femininos,Estilo y moda > Moda femenina > Ropa femenina > Lencería y pijamas para mujer
+571,566,4,Women's Outerwear,Agasalhos e casacos femininos,Abrigos para mujer,Style & Fashion > Women's Fashion > Women's Clothing > Women's Outerwear,Estilo e moda > Moda feminina > Roupas femininas > Agasalhos e casacos femininos,Estilo y moda > Moda femenina > Ropa femenina > Abrigos para mujer
+572,566,4,Women's Sportswear,Roupa esportiva feminina,Ropa deportiva para mujer,Style & Fashion > Women's Fashion > Women's Clothing > Women's Sportswear,Estilo e moda > Moda feminina > Roupas femininas > Roupa esportiva feminina,Estilo y moda > Moda femenina > Ropa femenina > Ropa deportiva para mujer
+573,560,3,Women's Shoes and Footwear,Calçados femininos,Calzado para mujer,Style & Fashion > Women's Fashion > Women's Shoes and Footwear,Estilo e moda > Moda feminina > Calçados femininos,Estilo y moda > Moda femenina > Calzado para mujer
+596,,1,Technology & Computing,Tecnologia e informática,Tecnología e informática,Technology & Computing,Tecnologia e informática,Tecnología e informática
+597,596,2,Artificial Intelligence,Inteligência artificial,Inteligencia artificial,Technology & Computing > Artificial Intelligence,Tecnologia e informática > Inteligência artificial,Tecnología e informática > Inteligencia artificial
+598,596,2,Augmented Reality,Realidade aumentada,Realidad aumentada,Technology & Computing > Augmented Reality,Tecnologia e informática > Realidade aumentada,Tecnología e informática > Realidad aumentada
+599,596,2,Computing,Informática,Informática,Technology & Computing > Computing,Tecnologia e informática > Informática,Tecnología e informática > Informática
+600,599,3,Computer Networking,Redes de computadores,Redes informáticas,Technology & Computing > Computing > Computer Networking,Tecnologia e informática > Informática > Redes de computadores,Tecnología e informática > Informática > Redes informáticas
+601,599,3,Computer Peripherals,Periféricos,Periféricos,Technology & Computing > Computing > Computer Peripherals,Tecnologia e informática > Informática > Periféricos,Tecnología e informática > Informática > Periféricos
+602,599,3,Computer Software and Applications,Softwares e aplicativos,Software y aplicaciones,Technology & Computing > Computing > Computer Software and Applications,Tecnologia e informática > Informática > Softwares e aplicativos,Tecnología e informática > Informática > Software y aplicaciones
+603,602,4,3-D Graphics,Gráficos 3D,Gráficos 3D,Technology & Computing > Computing > Computer Software and Applications > 3-D Graphics,Tecnologia e informática > Informática > Softwares e aplicativos > Gráficos 3D,Tecnología e informática > Informática > Software y aplicaciones > Gráficos 3D
+608,602,4,Antivirus Software,Antivírus,Antivirus,Technology & Computing > Computing > Computer Software and Applications > Antivirus Software,Tecnologia e informática > Informática > Softwares e aplicativos > Antivírus,Tecnología e informática > Informática > Software y aplicaciones > Antivirus
+609,602,4,Browsers,Navegadores,Navegadores,Technology & Computing > Computing > Computer Software and Applications > Browsers,Tecnologia e informática > Informática > Softwares e aplicativos > Navegadores,Tecnología e informática > Informática > Software y aplicaciones > Navegadores
+610,602,4,Computer Animation,Animação por computador,Animación por computadora,Technology & Computing > Computing > Computer Software and Applications > Computer Animation,Tecnologia e informática > Informática > Softwares e aplicativos > Animação por computador,Tecnología e informática > Informática > Software y aplicaciones > Animación por computadora
+611,602,4,Databases,Bancos de dados,Bases de datos,Technology & Computing > Computing > Computer Software and Applications > Databases,Tecnologia e informática > Informática > Softwares e aplicativos > Bancos de dados,Tecnología e informática > Informática > Software y aplicaciones > Bases de datos
+612,602,4,Desktop Publishing,Editoração eletrônica,Autoedición,Technology & Computing > Computing > Computer Software and Applications > Desktop Publishing,Tecnologia e informática > Informática > Softwares e aplicativos > Editoração eletrônica,Tecnología e informática > Informática > Software y aplicaciones > Autoedición
+613,602,4,Digital Audio,Áudio digital,Audio digital,Technology & Computing > Computing > Computer Software and Applications > Digital Audio,Tecnologia e informática > Informática > Softwares e aplicativos > Áudio digital,Tecnología e informática > Informática > Software y aplicaciones > Audio digital
+WQC6HR,602,4,Maps & Navigation,Mapas e navegação,Mapas y navegación,Technology & Computing > Computing > Computer Software and Applications > Maps & Navigation,Tecnologia e informática > Informática > Softwares e aplicativos > Mapas e navegação,Tecnología e informática > Informática > Software y aplicaciones > Mapas y navegación
+614,602,4,Graphics Software,Softwares gráficos,Software de gráficos,Technology & Computing > Computing > Computer Software and Applications > Graphics Software,Tecnologia e informática > Informática > Softwares e aplicativos > Softwares gráficos,Tecnología e informática > Informática > Software y aplicaciones > Software de gráficos
+615,602,4,Operating Systems,Sistemas operacionais,Sistemas operativos,Technology & Computing > Computing > Computer Software and Applications > Operating Systems,Tecnologia e informática > Informática > Softwares e aplicativos > Sistemas operacionais,Tecnología e informática > Informática > Software y aplicaciones > Sistemas operativos
+604,602,4,Photo Editing Software,Editores de fotos,Software de edición de fotos,Technology & Computing > Computing > Computer Software and Applications > Photo Editing Software,Tecnologia e informática > Informática > Softwares e aplicativos > Editores de fotos,Tecnología e informática > Informática > Software y aplicaciones > Software de edición de fotos
+605,602,4,Shareware and Freeware,Shareware e freeware,Shareware y freeware,Technology & Computing > Computing > Computer Software and Applications > Shareware and Freeware,Tecnologia e informática > Informática > Softwares e aplicativos > Shareware e freeware,Tecnología e informática > Informática > Software y aplicaciones > Shareware y freeware
+606,602,4,Video Software,Softwares de vídeo,Software de video,Technology & Computing > Computing > Computer Software and Applications > Video Software,Tecnologia e informática > Informática > Softwares e aplicativos > Softwares de vídeo,Tecnología e informática > Informática > Software y aplicaciones > Software de video
+607,602,4,Web Conferencing,Videoconferência,Videoconferencias,Technology & Computing > Computing > Computer Software and Applications > Web Conferencing,Tecnologia e informática > Informática > Softwares e aplicativos > Videoconferência,Tecnología e informática > Informática > Software y aplicaciones > Videoconferencias
+616,599,3,Data Storage and Warehousing,Armazenamento de dados e data warehouse,Almacenamiento de datos y data warehouse,Technology & Computing > Computing > Data Storage and Warehousing,Tecnologia e informática > Informática > Armazenamento de dados e data warehouse,Tecnología e informática > Informática > Almacenamiento de datos y data warehouse
+617,599,3,Desktops,Computadores de mesa,Computadoras de escritorio,Technology & Computing > Computing > Desktops,Tecnologia e informática > Informática > Computadores de mesa,Tecnología e informática > Informática > Computadoras de escritorio
+618,599,3,Information and Network Security,Segurança da informação e de redes,Seguridad informática y de redes,Technology & Computing > Computing > Information and Network Security,Tecnologia e informática > Informática > Segurança da informação e de redes,Tecnología e informática > Informática > Seguridad informática y de redes
+619,599,3,Internet,Internet,Internet,Technology & Computing > Computing > Internet,Tecnologia e informática > Informática > Internet,Tecnología e informática > Informática > Internet
+620,619,4,Cloud Computing,Computação em nuvem,Computación en la nube,Technology & Computing > Computing > Internet > Cloud Computing,Tecnologia e informática > Informática > Internet > Computação em nuvem,Tecnología e informática > Informática > Internet > Computación en la nube
+623,619,4,Email,E-mail,Correo electrónico,Technology & Computing > Computing > Internet > Email,Tecnologia e informática > Informática > Internet > E-mail,Tecnología e informática > Informática > Internet > Correo electrónico
+624,619,4,Internet for Beginners,Internet para iniciantes,Internet para principiantes,Technology & Computing > Computing > Internet > Internet for Beginners,Tecnologia e informática > Informática > Internet > Internet para iniciantes,Tecnología e informática > Informática > Internet > Internet para principiantes
+625,619,4,Internet of Things,Internet das coisas,Internet de las cosas,Technology & Computing > Computing > Internet > Internet of Things,Tecnologia e informática > Informática > Internet > Internet das coisas,Tecnología e informática > Informática > Internet > Internet de las cosas
+626,619,4,IT and Internet Support,Suporte de TI e internet,Soporte de TI e internet,Technology & Computing > Computing > Internet > IT and Internet Support,Tecnologia e informática > Informática > Internet > Suporte de TI e internet,Tecnología e informática > Informática > Internet > Soporte de TI e internet
+627,619,4,Search,Busca,Búsqueda,Technology & Computing > Computing > Internet > Search,Tecnologia e informática > Informática > Internet > Busca,Tecnología e informática > Informática > Internet > Búsqueda
+628,619,4,Social Networking,Redes sociais,Redes sociales,Technology & Computing > Computing > Internet > Social Networking,Tecnologia e informática > Informática > Internet > Redes sociais,Tecnología e informática > Informática > Internet > Redes sociales
+629,619,4,Web Design and HTML,Web design e HTML,Diseño web y HTML,Technology & Computing > Computing > Internet > Web Design and HTML,Tecnologia e informática > Informática > Internet > Web design e HTML,Tecnología e informática > Informática > Internet > Diseño web y HTML
+621,619,4,Web Development,Desenvolvimento web,Desarrollo web,Technology & Computing > Computing > Internet > Web Development,Tecnologia e informática > Informática > Internet > Desenvolvimento web,Tecnología e informática > Informática > Internet > Desarrollo web
+622,619,4,Web Hosting,Hospedagem de sites,Alojamiento web,Technology & Computing > Computing > Internet > Web Hosting,Tecnologia e informática > Informática > Internet > Hospedagem de sites,Tecnología e informática > Informática > Internet > Alojamiento web
+630,599,3,Laptops,Notebooks,Laptops,Technology & Computing > Computing > Laptops,Tecnologia e informática > Informática > Notebooks,Tecnología e informática > Informática > Laptops
+631,599,3,Programming Languages,Linguagens de programação,Lenguajes de programación,Technology & Computing > Computing > Programming Languages,Tecnologia e informática > Informática > Linguagens de programação,Tecnología e informática > Informática > Lenguajes de programación
+632,596,2,Consumer Electronics,Eletrônicos,Electrónica de consumo,Technology & Computing > Consumer Electronics,Tecnologia e informática > Eletrônicos,Tecnología e informática > Electrónica de consumo
+633,632,3,Cameras and Camcorders,Câmeras e filmadoras,Cámaras y videocámaras,Technology & Computing > Consumer Electronics > Cameras and Camcorders,Tecnologia e informática > Eletrônicos > Câmeras e filmadoras,Tecnología e informática > Electrónica de consumo > Cámaras y videocámaras
+634,632,3,Home Entertainment Systems,Home theater e entretenimento doméstico,Sistemas de entretenimiento en casa,Technology & Computing > Consumer Electronics > Home Entertainment Systems,Tecnologia e informática > Eletrônicos > Home theater e entretenimento doméstico,Tecnología e informática > Electrónica de consumo > Sistemas de entretenimiento en casa
+635,632,3,Smartphones,Smartphones,Teléfonos inteligentes,Technology & Computing > Consumer Electronics > Smartphones,Tecnologia e informática > Eletrônicos > Smartphones,Tecnología e informática > Electrónica de consumo > Teléfonos inteligentes
+636,632,3,Tablets and E-readers,Tablets e leitores digitais,Tabletas y lectores electrónicos,Technology & Computing > Consumer Electronics > Tablets and E-readers,Tecnologia e informática > Eletrônicos > Tablets e leitores digitais,Tecnología e informática > Electrónica de consumo > Tabletas y lectores electrónicos
+637,632,3,Wearable Technology,Tecnologia vestível,Tecnología vestible,Technology & Computing > Consumer Electronics > Wearable Technology,Tecnologia e informática > Eletrônicos > Tecnologia vestível,Tecnología e informática > Electrónica de consumo > Tecnología vestible
+638,596,2,Robotics,Robótica,Robótica,Technology & Computing > Robotics,Tecnologia e informática > Robótica,Tecnología e informática > Robótica
+639,596,2,Virtual Reality,Realidade virtual,Realidad virtual,Technology & Computing > Virtual Reality,Tecnologia e informática > Realidade virtual,Tecnología e informática > Realidad virtual
+653,,1,Travel,Viagem,Viajes,Travel,Viagem,Viajes
+654,653,2,Travel Accessories,Acessórios de viagem,Accesorios de viaje,Travel > Travel Accessories,Viagem > Acessórios de viagem,Viajes > Accesorios de viaje
+655,653,2,Travel Locations,Destinos,Destinos,Travel > Travel Locations,Viagem > Destinos,Viajes > Destinos
+656,655,3,Africa Travel,Viagens para a África,Viajes a África,Travel > Travel Locations > Africa Travel,Viagem > Destinos > Viagens para a África,Viajes > Destinos > Viajes a África
+657,655,3,Asia Travel,Viagens para a Ásia,Viajes a Asia,Travel > Travel Locations > Asia Travel,Viagem > Destinos > Viagens para a Ásia,Viajes > Destinos > Viajes a Asia
+658,655,3,Australia and Oceania Travel,Viagens para a Austrália e a Oceania,Viajes a Australia y Oceanía,Travel > Travel Locations > Australia and Oceania Travel,Viagem > Destinos > Viagens para a Austrália e a Oceania,Viajes > Destinos > Viajes a Australia y Oceanía
+659,655,3,Europe Travel,Viagens para a Europa,Viajes a Europa,Travel > Travel Locations > Europe Travel,Viagem > Destinos > Viagens para a Europa,Viajes > Destinos > Viajes a Europa
+660,655,3,North America Travel,Viagens para a América do Norte,Viajes a Norteamérica,Travel > Travel Locations > North America Travel,Viagem > Destinos > Viagens para a América do Norte,Viajes > Destinos > Viajes a Norteamérica
+661,655,3,Polar Travel,Viagens polares,Viajes polares,Travel > Travel Locations > Polar Travel,Viagem > Destinos > Viagens polares,Viajes > Destinos > Viajes polares
+662,655,3,South America Travel,Viagens para a América do Sul,Viajes a Sudamérica,Travel > Travel Locations > South America Travel,Viagem > Destinos > Viagens para a América do Sul,Viajes > Destinos > Viajes a Sudamérica
+663,653,2,Travel Preparation and Advice,Preparação e dicas de viagem,Preparación y consejos de viaje,Travel > Travel Preparation and Advice,Viagem > Preparação e dicas de viagem,Viajes > Preparación y consejos de viaje
+664,653,2,Travel Type,Tipos de viagem,Tipos de viaje,Travel > Travel Type,Viagem > Tipos de viagem,Viajes > Tipos de viaje
+665,664,3,Adventure Travel,Turismo de aventura,Turismo de aventura,Travel > Travel Type > Adventure Travel,Viagem > Tipos de viagem > Turismo de aventura,Viajes > Tipos de viaje > Turismo de aventura
+672,664,3,Air Travel,Viagens aéreas,Viajes en avión,Travel > Travel Type > Air Travel,Viagem > Tipos de viagem > Viagens aéreas,Viajes > Tipos de viaje > Viajes en avión
+673,664,3,Beach Travel,Viagens de praia,Viajes de playa,Travel > Travel Type > Beach Travel,Viagem > Tipos de viagem > Viagens de praia,Viajes > Tipos de viaje > Viajes de playa
+674,664,3,Bed & Breakfasts,Pousadas,Hostales con desayuno,Travel > Travel Type > Bed & Breakfasts,Viagem > Tipos de viagem > Pousadas,Viajes > Tipos de viaje > Hostales con desayuno
+675,664,3,Budget Travel,Viagens econômicas,Viajes económicos,Travel > Travel Type > Budget Travel,Viagem > Tipos de viagem > Viagens econômicas,Viajes > Tipos de viaje > Viajes económicos
+676,664,3,Business Travel,Viagens de negócios,Viajes de negocios,Travel > Travel Type > Business Travel,Viagem > Tipos de viagem > Viagens de negócios,Viajes > Tipos de viaje > Viajes de negocios
+677,664,3,Camping,Camping,Campamento,Travel > Travel Type > Camping,Viagem > Tipos de viagem > Camping,Viajes > Tipos de viaje > Campamento
+678,664,3,Cruises,Cruzeiros,Cruceros,Travel > Travel Type > Cruises,Viagem > Tipos de viagem > Cruzeiros,Viajes > Tipos de viaje > Cruceros
+679,664,3,Day Trips,Bate e volta,Excursiones de un día,Travel > Travel Type > Day Trips,Viagem > Tipos de viagem > Bate e volta,Viajes > Tipos de viaje > Excursiones de un día
+666,664,3,Family Travel,Viagens em família,Viajes en familia,Travel > Travel Type > Family Travel,Viagem > Tipos de viagem > Viagens em família,Viajes > Tipos de viaje > Viajes en familia
+667,664,3,Honeymoons and Getaways,Lua de mel e escapadas,Lunas de miel y escapadas,Travel > Travel Type > Honeymoons and Getaways,Viagem > Tipos de viagem > Lua de mel e escapadas,Viajes > Tipos de viaje > Lunas de miel y escapadas
+668,664,3,Hotels and Motels,Hotéis e motéis,Hoteles y moteles,Travel > Travel Type > Hotels and Motels,Viagem > Tipos de viagem > Hotéis e motéis,Viajes > Tipos de viaje > Hoteles y moteles
+669,664,3,Rail Travel,Viagens de trem,Viajes en tren,Travel > Travel Type > Rail Travel,Viagem > Tipos de viagem > Viagens de trem,Viajes > Tipos de viaje > Viajes en tren
+670,664,3,Road Trips,Viagens de carro,Viajes por carretera,Travel > Travel Type > Road Trips,Viagem > Tipos de viagem > Viagens de carro,Viajes > Tipos de viaje > Viajes por carretera
+671,664,3,Spas,Spas,Spas,Travel > Travel Type > Spas,Viagem > Tipos de viagem > Spas,Viajes > Tipos de viaje > Spas
+680,,1,Video Gaming,Videogames,Videojuegos,Video Gaming,Videogames,Videojuegos
+681,680,2,Console Games,Jogos de console,Juegos de consola,Video Gaming > Console Games,Videogames > Jogos de console,Videojuegos > Juegos de consola
+682,680,2,eSports,eSports,eSports,Video Gaming > eSports,Videogames > eSports,Videojuegos > eSports
+683,680,2,Mobile Games,Jogos para celular,Juegos para celular,Video Gaming > Mobile Games,Videogames > Jogos para celular,Videojuegos > Juegos para celular
+684,680,2,PC Games,Jogos para PC,Juegos para PC,Video Gaming > PC Games,Videogames > Jogos para PC,Videojuegos > Juegos para PC
+685,680,2,Video Game Genres,Gêneros de videogame,Géneros de videojuegos,Video Gaming > Video Game Genres,Videogames > Gêneros de videogame,Videojuegos > Géneros de videojuegos
+686,685,3,Action Video Games,Jogos de ação,Videojuegos de acción,Video Gaming > Video Game Genres > Action Video Games,Videogames > Gêneros de videogame > Jogos de ação,Videojuegos > Géneros de videojuegos > Videojuegos de acción
+691,685,3,Action-Adventure Video Games,Jogos de ação e aventura,Videojuegos de acción y aventura,Video Gaming > Video Game Genres > Action-Adventure Video Games,Videogames > Gêneros de videogame > Jogos de ação e aventura,Videojuegos > Géneros de videojuegos > Videojuegos de acción y aventura
+MQ2XML,685,3,Adult Video Games,Jogos adultos,Videojuegos para adultos,Video Gaming > Video Game Genres > Adult Video Games,Videogames > Gêneros de videogame > Jogos adultos,Videojuegos > Géneros de videojuegos > Videojuegos para adultos
+692,685,3,Adventure Video Games,Jogos de aventura,Videojuegos de aventura,Video Gaming > Video Game Genres > Adventure Video Games,Videogames > Gêneros de videogame > Jogos de aventura,Videojuegos > Géneros de videojuegos > Videojuegos de aventura
+ZJG29S,685,3,Casino and Gambling Video Games,Jogos de cassino e apostas,Videojuegos de casino y apuestas,Video Gaming > Video Game Genres > Casino and Gambling Video Games,Videogames > Gêneros de videogame > Jogos de cassino e apostas,Videojuegos > Géneros de videojuegos > Videojuegos de casino y apuestas
+693,685,3,Casual Games,Jogos casuais,Juegos casuales,Video Gaming > Video Game Genres > Casual Games,Videogames > Gêneros de videogame > Jogos casuais,Videojuegos > Géneros de videojuegos > Juegos casuales
+694,685,3,Educational Video Games,Jogos educativos,Videojuegos educativos,Video Gaming > Video Game Genres > Educational Video Games,Videogames > Gêneros de videogame > Jogos educativos,Videojuegos > Géneros de videojuegos > Videojuegos educativos
+695,685,3,Exercise and Fitness Video Games,Jogos de exercício e fitness,Videojuegos de ejercicio y fitness,Video Gaming > Video Game Genres > Exercise and Fitness Video Games,Videogames > Gêneros de videogame > Jogos de exercício e fitness,Videojuegos > Géneros de videojuegos > Videojuegos de ejercicio y fitness
+VWGKS7,685,3,Family Video Games,Jogos para a família,Videojuegos familiares,Video Gaming > Video Game Genres > Family Video Games,Videogames > Gêneros de videogame > Jogos para a família,Videojuegos > Géneros de videojuegos > Videojuegos familiares
+II436J,685,3,Horror Video Games,Jogos de terror,Videojuegos de terror,Video Gaming > Video Game Genres > Horror Video Games,Videogames > Gêneros de videogame > Jogos de terror,Videojuegos > Géneros de videojuegos > Videojuegos de terror
+696,685,3,MMOs,MMOs,MMO,Video Gaming > Video Game Genres > MMOs,Videogames > Gêneros de videogame > MMOs,Videojuegos > Géneros de videojuegos > MMO
+697,685,3,Music and Party Video Games,Jogos musicais e de festa,Videojuegos musicales y de fiesta,Video Gaming > Video Game Genres > Music and Party Video Games,Videogames > Gêneros de videogame > Jogos musicais e de festa,Videojuegos > Géneros de videojuegos > Videojuegos musicales y de fiesta
+698,685,3,Puzzle Video Games,Jogos de quebra-cabeça,Videojuegos de rompecabezas,Video Gaming > Video Game Genres > Puzzle Video Games,Videogames > Gêneros de videogame > Jogos de quebra-cabeça,Videojuegos > Géneros de videojuegos > Videojuegos de rompecabezas
+VK7KD0,685,3,Racing Video Games,Jogos de corrida,Videojuegos de carreras,Video Gaming > Video Game Genres > Racing Video Games,Videogames > Gêneros de videogame > Jogos de corrida,Videojuegos > Géneros de videojuegos > Videojuegos de carreras
+687,685,3,Role-Playing Video Games,Jogos de RPG,Videojuegos de rol,Video Gaming > Video Game Genres > Role-Playing Video Games,Videogames > Gêneros de videogame > Jogos de RPG,Videojuegos > Géneros de videojuegos > Videojuegos de rol
+688,685,3,Simulation Video Games,Jogos de simulação,Videojuegos de simulación,Video Gaming > Video Game Genres > Simulation Video Games,Videogames > Gêneros de videogame > Jogos de simulação,Videojuegos > Géneros de videojuegos > Videojuegos de simulación
+689,685,3,Sports Video Games,Jogos de esporte,Videojuegos deportivos,Video Gaming > Video Game Genres > Sports Video Games,Videogames > Gêneros de videogame > Jogos de esporte,Videojuegos > Géneros de videojuegos > Videojuegos deportivos
+690,685,3,Strategy Video Games,Jogos de estratégia,Videojuegos de estrategia,Video Gaming > Video Game Genres > Strategy Video Games,Videogames > Gêneros de videogame > Jogos de estratégia,Videojuegos > Géneros de videojuegos > Videojuegos de estrategia
+389,,1,War and Conflicts,Guerras e conflitos,Guerras y conflictos,War and Conflicts,Guerras e conflitos,Guerras y conflictos
