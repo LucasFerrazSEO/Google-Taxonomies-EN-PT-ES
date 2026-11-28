@@ -1,0 +1,52 @@
+Apps
+Jogos
+Apps > Arte e design
+Apps > Automóveis e veículos
+Apps > Beleza
+Apps > Livros e referências
+Apps > Negócios
+Apps > Histórias em quadrinhos
+Apps > Comunicação
+Apps > Encontros
+Apps > Educação
+Apps > Entretenimento
+Apps > Eventos
+Apps > Finanças
+Apps > Alimentos e bebidas
+Apps > Saúde e fitness
+Apps > Casa e lar
+Apps > Bibliotecas e demonstrações
+Apps > Estilo de vida
+Apps > Mapas e navegação
+Apps > Saúde
+Apps > Música e áudio
+Apps > Notícias e revistas
+Apps > Importante: é necessário informar se o app é de Notícias usando a declaração de apps de notícias. Saiba mais sobre os requisitos para apps de notícias e relacionados.
+Apps > Gravidez, monitoramento e cuidado infantil e cuidados com o bebê
+Apps > Planos de fundo, planos de fundo interativos, tela inicial, tela de bloqueio, toques
+Apps > Câmeras, ferramentas de edição de fotos, gerenciamento e compartilhamento de fotos
+Apps > Bloco de notas, lista de tarefas, teclado, impressão, calendário, backup, calculadora e conversão
+Apps > Compras on-line, leilões, cupons, comparação de preços, listas de compras, avaliações de produtos
+Apps > Redes sociais e check-in
+Apps > Notícias e comentários esportivos, acompanhamento de placares, gerenciamento de equipe de fantasy game e cobertura de jogos
+Apps > Ferramentas para dispositivos Android
+Apps > Ferramentas para reservas de viagem, transporte compartilhado, chamada de táxis, guias de cidades, informações sobre empresas locais, ferramentas para organização de viagens e reservas de excursões
+Apps > Players de vídeo, editores de vídeo e armazenamento de mídia
+Apps > Informações meteorológicas
+Jogos > Ação
+Jogos > Aventura
+Jogos > Arcade
+Jogos > Tabuleiro
+Jogos > Cartas
+Jogos > Cassino
+Jogos > Casual
+Jogos > Educacional
+Jogos > Música
+Jogos > Quebra-cabeça
+Jogos > Corrida
+Jogos > RPG
+Jogos > Simulação
+Jogos > Esportes
+Jogos > Estratégia
+Jogos > Perguntas e respostas
+Jogos > Jogos de palavras

@@ -1,0 +1,2095 @@
+{
+  "version": "1.1.0",
+  "segments": [
+    {
+      "id": "health-clinic",
+      "name_en": "Health clinic",
+      "name_pt_br": "Clínica médica",
+      "name_es": "Clínica médica",
+      "categories": [
+        {
+          "slug": "when-to-see-a-doctor",
+          "name_en": "When to seek care",
+          "name_pt_br": "Quando procurar atendimento",
+          "name_es": "Cuándo ir al médico",
+          "iab_id": "286",
+          "iab_path_en": "Medical Health",
+          "iptc_id": "20000486",
+          "iptc_path_en": "health > medical profession > medical service"
+        },
+        {
+          "slug": "symptoms-and-conditions",
+          "name_en": "Symptoms and conditions",
+          "name_pt_br": "Sintomas e doenças",
+          "name_es": "Síntomas y enfermedades",
+          "iab_id": "287",
+          "iab_path_en": "Medical Health > Diseases and Conditions",
+          "iptc_id": "20000446",
+          "iptc_path_en": "health > disease and condition"
+        },
+        {
+          "slug": "medical-tests",
+          "name_en": "Medical tests",
+          "name_pt_br": "Exames médicos",
+          "name_es": "Exámenes médicos",
+          "iab_id": "319",
+          "iab_path_en": "Medical Health > Medical Tests",
+          "iptc_id": "20000469",
+          "iptc_path_en": "health > health treatment and procedure > medical test"
+        },
+        {
+          "slug": "preventive-checkups",
+          "name_en": "Preventive checkups",
+          "name_pt_br": "Check-up e prevenção",
+          "name_es": "Chequeos y prevención",
+          "iab_id": "232",
+          "iab_path_en": "Healthy Living > Wellness",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "heart-health",
+          "name_en": "Heart health",
+          "name_pt_br": "Saúde do coração",
+          "name_es": "Salud del corazón",
+          "iab_id": "296",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Heart and Cardiovascular Diseases",
+          "iptc_id": "20000454",
+          "iptc_path_en": "health > disease and condition > heart disease"
+        },
+        {
+          "slug": "diabetes-and-metabolism",
+          "name_en": "Diabetes and metabolism",
+          "name_pt_br": "Diabetes e metabolismo",
+          "name_es": "Diabetes y metabolismo",
+          "iab_id": "317",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Diabetes",
+          "iptc_id": "20000457",
+          "iptc_path_en": "health > disease and condition > medical condition"
+        },
+        {
+          "slug": "mental-health",
+          "name_en": "Mental health",
+          "name_pt_br": "Saúde mental",
+          "name_es": "Salud mental",
+          "iab_id": "301",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Mental Health",
+          "iptc_id": "20000458",
+          "iptc_path_en": "health > disease and condition > mental health"
+        },
+        {
+          "slug": "womens-health",
+          "name_en": "Women's health",
+          "name_pt_br": "Saúde da mulher",
+          "name_es": "Salud de la mujer",
+          "iab_id": "238",
+          "iab_path_en": "Healthy Living > Women's Health",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "childrens-health",
+          "name_en": "Children's health",
+          "name_pt_br": "Saúde infantil",
+          "name_es": "Salud infantil",
+          "iab_id": "224",
+          "iab_path_en": "Healthy Living > Children's Health",
+          "iptc_id": "20000490",
+          "iptc_path_en": "health > medical profession > medical specialization > pediatrics"
+        },
+        {
+          "slug": "senior-health",
+          "name_en": "Senior health",
+          "name_pt_br": "Saúde do idoso",
+          "name_es": "Salud del adulto mayor",
+          "iab_id": "230",
+          "iab_path_en": "Healthy Living > Senior Health",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "vaccines",
+          "name_en": "Vaccines and immunization",
+          "name_pt_br": "Vacinas e imunização",
+          "name_es": "Vacunas e inmunización",
+          "iab_id": "322",
+          "iab_path_en": "Medical Health > Vaccines",
+          "iptc_id": "20000477",
+          "iptc_path_en": "health > health treatment and procedure > vaccine"
+        },
+        {
+          "slug": "medications-and-treatment",
+          "name_en": "Medications and treatment",
+          "name_pt_br": "Medicamentos e tratamentos",
+          "name_es": "Medicamentos y tratamientos",
+          "iab_id": "320",
+          "iab_path_en": "Medical Health > Pharmaceutical Drugs",
+          "iptc_id": "20000468",
+          "iptc_path_en": "health > health treatment and procedure > prescription drugs"
+        },
+        {
+          "slug": "health-plans-and-costs",
+          "name_en": "Health plans and costs",
+          "name_pt_br": "Convênios e custos",
+          "name_es": "Seguros médicos y costos",
+          "iab_id": "399",
+          "iab_path_en": "Personal Finance > Insurance > Health Insurance",
+          "iptc_id": "20000483",
+          "iptc_path_en": "health > health insurance"
+        },
+        {
+          "slug": "medical-specialties",
+          "name_en": "Medical specialties",
+          "name_pt_br": "Especialidades médicas",
+          "name_es": "Especialidades médicas",
+          "iab_id": "286",
+          "iab_path_en": "Medical Health",
+          "iptc_id": "20000487",
+          "iptc_path_en": "health > medical profession > medical specialization"
+        }
+      ]
+    },
+    {
+      "id": "dental-clinic",
+      "name_en": "Dental clinic",
+      "name_pt_br": "Clínica odontológica",
+      "name_es": "Clínica dental",
+      "categories": [
+        {
+          "slug": "oral-hygiene",
+          "name_en": "Oral hygiene",
+          "name_pt_br": "Higiene bucal",
+          "name_es": "Higiene bucal",
+          "iab_id": "593",
+          "iab_path_en": "Style & Fashion > Personal Care > Oral care",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "tooth-problems",
+          "name_en": "Tooth problems",
+          "name_pt_br": "Problemas dentários",
+          "name_es": "Problemas dentales",
+          "iab_id": "316",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Dental Health",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "orthodontics-and-braces",
+          "name_en": "Orthodontics and braces",
+          "name_pt_br": "Ortodontia e aparelhos",
+          "name_es": "Ortodoncia y brackets",
+          "iab_id": "316",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Dental Health",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "dental-implants",
+          "name_en": "Dental implants",
+          "name_pt_br": "Implantes dentários",
+          "name_es": "Implantes dentales",
+          "iab_id": "316",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Dental Health",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "teeth-whitening",
+          "name_en": "Teeth whitening",
+          "name_pt_br": "Clareamento dental",
+          "name_es": "Blanqueamiento dental",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "smile-makeover",
+          "name_en": "Smile makeover",
+          "name_pt_br": "Estética do sorriso",
+          "name_es": "Estética dental",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "childrens-dentistry",
+          "name_en": "Children's dentistry",
+          "name_pt_br": "Odontologia infantil",
+          "name_es": "Odontología infantil",
+          "iab_id": "224",
+          "iab_path_en": "Healthy Living > Children's Health",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "gum-health",
+          "name_en": "Gum health",
+          "name_pt_br": "Saúde da gengiva",
+          "name_es": "Salud de las encías",
+          "iab_id": "316",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Dental Health",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "root-canal-treatment",
+          "name_en": "Root canal treatment",
+          "name_pt_br": "Tratamento de canal",
+          "name_es": "Tratamiento de conducto",
+          "iab_id": "316",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Dental Health",
+          "iptc_id": "20000712",
+          "iptc_path_en": "health > medical profession > medical specialization > dentistry"
+        },
+        {
+          "slug": "oral-surgery",
+          "name_en": "Oral surgery",
+          "name_pt_br": "Cirurgia oral",
+          "name_es": "Cirugía oral",
+          "iab_id": "321",
+          "iab_path_en": "Medical Health > Surgery",
+          "iptc_id": "20001228",
+          "iptc_path_en": "health > health treatment and procedure > surgery"
+        },
+        {
+          "slug": "treatment-costs",
+          "name_en": "Treatment costs",
+          "name_pt_br": "Preço dos tratamentos",
+          "name_es": "Costos de los tratamientos",
+          "iab_id": "316",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Dental Health",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "dental-plans",
+          "name_en": "Dental plans",
+          "name_pt_br": "Planos odontológicos",
+          "name_es": "Seguros dentales",
+          "iab_id": "399",
+          "iab_path_en": "Personal Finance > Insurance > Health Insurance",
+          "iptc_id": "20000483",
+          "iptc_path_en": "health > health insurance"
+        }
+      ]
+    },
+    {
+      "id": "law-firm",
+      "name_en": "Law firm",
+      "name_pt_br": "Escritório de advocacia",
+      "name_es": "Despacho de abogados",
+      "categories": [
+        {
+          "slug": "know-your-rights",
+          "name_en": "Know your rights",
+          "name_pt_br": "Conheça seus direitos",
+          "name_es": "Conozca sus derechos",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000121",
+          "iptc_path_en": "crime, law and justice > law"
+        },
+        {
+          "slug": "divorce-and-custody",
+          "name_en": "Divorce and custody",
+          "name_pt_br": "Divórcio e guarda",
+          "name_es": "Divorcio y custodia",
+          "iab_id": "189",
+          "iab_path_en": "Family and Relationships > Divorce",
+          "iptc_id": "20000783",
+          "iptc_path_en": "society > family > divorce"
+        },
+        {
+          "slug": "inheritance-and-probate",
+          "name_en": "Inheritance and probate",
+          "name_pt_br": "Herança e inventário",
+          "name_es": "Herencia y sucesión",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000122",
+          "iptc_path_en": "crime, law and justice > law > civil law"
+        },
+        {
+          "slug": "employment-law",
+          "name_en": "Employment law",
+          "name_pt_br": "Direito trabalhista",
+          "name_es": "Derecho laboral",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000521",
+          "iptc_path_en": "labor > employment legislation"
+        },
+        {
+          "slug": "consumer-rights",
+          "name_en": "Consumer rights",
+          "name_pt_br": "Direito do consumidor",
+          "name_es": "Derechos del consumidor",
+          "iab_id": "74",
+          "iab_path_en": "Business and Finance > Business > Consumer Issues",
+          "iptc_id": "20000122",
+          "iptc_path_en": "crime, law and justice > law > civil law"
+        },
+        {
+          "slug": "social-security-and-pensions",
+          "name_en": "Social security and pensions",
+          "name_pt_br": "Previdência e aposentadoria",
+          "name_es": "Seguridad social y pensiones",
+          "iab_id": "416",
+          "iab_path_en": "Personal Finance > Retirement Planning",
+          "iptc_id": "20000520",
+          "iptc_path_en": "labor > employment > wages and benefits > social security"
+        },
+        {
+          "slug": "criminal-law",
+          "name_en": "Criminal law",
+          "name_pt_br": "Direito penal",
+          "name_es": "Derecho penal",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000125",
+          "iptc_path_en": "crime, law and justice > law > criminal law"
+        },
+        {
+          "slug": "contracts",
+          "name_en": "Contracts and agreements",
+          "name_pt_br": "Contratos e acordos",
+          "name_es": "Contratos y acuerdos",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000196",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing > commercial contract"
+        },
+        {
+          "slug": "tax-law",
+          "name_en": "Tax law",
+          "name_pt_br": "Direito tributário",
+          "name_es": "Derecho tributario",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000620",
+          "iptc_path_en": "politics and government > government policy > taxation policy"
+        },
+        {
+          "slug": "property-law",
+          "name_en": "Property law",
+          "name_pt_br": "Direito imobiliário",
+          "name_es": "Derecho inmobiliario",
+          "iab_id": "451",
+          "iab_path_en": "Real Estate > Real Estate Buying and Selling",
+          "iptc_id": "20001368",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > residential real estate"
+        },
+        {
+          "slug": "lawsuits-and-courts",
+          "name_en": "Lawsuits and courts",
+          "name_pt_br": "Processos e audiências",
+          "name_es": "Juicios y audiencias",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000107",
+          "iptc_path_en": "crime, law and justice > judiciary > court"
+        },
+        {
+          "slug": "mediation-and-settlements",
+          "name_en": "Mediation and settlements",
+          "name_pt_br": "Mediação e conciliação",
+          "name_es": "Mediación y conciliación",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000117",
+          "iptc_path_en": "crime, law and justice > judiciary > out of court procedures > arbitration and mediation"
+        },
+        {
+          "slug": "data-protection-law",
+          "name_en": "Data protection law",
+          "name_pt_br": "Proteção de dados",
+          "name_es": "Protección de datos",
+          "iab_id": "383",
+          "iab_path_en": "Law",
+          "iptc_id": "20000627",
+          "iptc_path_en": "politics and government > government policy > data protection policy"
+        },
+        {
+          "slug": "legal-fees",
+          "name_en": "Legal fees",
+          "name_pt_br": "Honorários advocatícios",
+          "name_es": "Honorarios legales",
+          "iab_id": "100",
+          "iab_path_en": "Business and Finance > Industries > Legal Services Industry",
+          "iptc_id": "20000282",
+          "iptc_path_en": "economy, business and finance > products and services > business service > legal service"
+        }
+      ]
+    },
+    {
+      "id": "accounting-firm",
+      "name_en": "Accounting firm",
+      "name_pt_br": "Escritório de contabilidade",
+      "name_es": "Despacho contable",
+      "categories": [
+        {
+          "slug": "business-taxes",
+          "name_en": "Business taxes",
+          "name_pt_br": "Impostos para empresas",
+          "name_es": "Impuestos empresariales",
+          "iab_id": "54",
+          "iab_path_en": "Business and Finance > Business > Business Accounting & Finance",
+          "iptc_id": "20000620",
+          "iptc_path_en": "politics and government > government policy > taxation policy"
+        },
+        {
+          "slug": "income-tax-return",
+          "name_en": "Income tax return",
+          "name_pt_br": "Imposto de renda",
+          "name_es": "Declaración de la renta",
+          "iab_id": "415",
+          "iab_path_en": "Personal Finance > Personal Taxes",
+          "iptc_id": "20000620",
+          "iptc_path_en": "politics and government > government policy > taxation policy"
+        },
+        {
+          "slug": "opening-a-company",
+          "name_en": "Opening a company",
+          "name_pt_br": "Abertura de empresa",
+          "name_es": "Apertura de empresa",
+          "iab_id": "61",
+          "iab_path_en": "Business and Finance > Business > Startups",
+          "iptc_id": "20001158",
+          "iptc_path_en": "economy, business and finance > business enterprise > start-up and entrepreneurial business"
+        },
+        {
+          "slug": "small-business",
+          "name_en": "Small business",
+          "name_pt_br": "Pequenas empresas",
+          "name_es": "Pequeñas empresas",
+          "iab_id": "60",
+          "iab_path_en": "Business and Finance > Business > Small and Medium-sized Business",
+          "iptc_id": "20001172",
+          "iptc_path_en": "economy, business and finance > business enterprise > small and medium enterprise"
+        },
+        {
+          "slug": "self-employed",
+          "name_en": "Self-employed and freelancers",
+          "name_pt_br": "Autônomos e freelancers",
+          "name_es": "Autónomos y freelancers",
+          "iab_id": "60",
+          "iab_path_en": "Business and Finance > Business > Small and Medium-sized Business",
+          "iptc_id": "20001206",
+          "iptc_path_en": "labor > employment > self-employment"
+        },
+        {
+          "slug": "payroll",
+          "name_en": "Payroll and benefits",
+          "name_pt_br": "Folha de pagamento",
+          "name_es": "Nómina y prestaciones",
+          "iab_id": "55",
+          "iab_path_en": "Business and Finance > Business > Human Resources",
+          "iptc_id": "20000518",
+          "iptc_path_en": "labor > employment > wages and benefits"
+        },
+        {
+          "slug": "bookkeeping",
+          "name_en": "Bookkeeping basics",
+          "name_pt_br": "Escrituração contábil",
+          "name_es": "Registros contables",
+          "iab_id": "54",
+          "iab_path_en": "Business and Finance > Business > Business Accounting & Finance",
+          "iptc_id": "20000272",
+          "iptc_path_en": "economy, business and finance > products and services > financial service > accountancy and auditing"
+        },
+        {
+          "slug": "financial-statements",
+          "name_en": "Financial statements",
+          "name_pt_br": "Demonstrações financeiras",
+          "name_es": "Estados financieros",
+          "iab_id": "54",
+          "iab_path_en": "Business and Finance > Business > Business Accounting & Finance",
+          "iptc_id": "20000180",
+          "iptc_path_en": "economy, business and finance > business information > business reporting and performance > financial statement"
+        },
+        {
+          "slug": "cash-flow",
+          "name_en": "Cash flow management",
+          "name_pt_br": "Fluxo de caixa",
+          "name_es": "Flujo de caja",
+          "iab_id": "54",
+          "iab_path_en": "Business and Finance > Business > Business Accounting & Finance",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "business-credit",
+          "name_en": "Business credit",
+          "name_pt_br": "Crédito para empresas",
+          "name_es": "Crédito empresarial",
+          "iab_id": "66",
+          "iab_path_en": "Business and Finance > Business > Business Banking & Finance > Business Loans",
+          "iptc_id": "20000393",
+          "iptc_path_en": "economy, business and finance > products and services > financial service > loans and lending"
+        },
+        {
+          "slug": "tax-deadlines",
+          "name_en": "Tax deadlines",
+          "name_pt_br": "Prazos e obrigações fiscais",
+          "name_es": "Plazos y obligaciones fiscales",
+          "iab_id": "54",
+          "iab_path_en": "Business and Finance > Business > Business Accounting & Finance",
+          "iptc_id": "20000620",
+          "iptc_path_en": "politics and government > government policy > taxation policy"
+        },
+        {
+          "slug": "accounting-fees",
+          "name_en": "Accounting fees",
+          "name_pt_br": "Honorários contábeis",
+          "name_es": "Honorarios contables",
+          "iab_id": "54",
+          "iab_path_en": "Business and Finance > Business > Business Accounting & Finance",
+          "iptc_id": "20000272",
+          "iptc_path_en": "economy, business and finance > products and services > financial service > accountancy and auditing"
+        },
+        {
+          "slug": "closing-a-company",
+          "name_en": "Closing a company",
+          "name_pt_br": "Encerramento de empresa",
+          "name_es": "Cierre de empresa",
+          "iab_id": "62",
+          "iab_path_en": "Business and Finance > Business > Business Administration",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        }
+      ]
+    },
+    {
+      "id": "online-store",
+      "name_en": "Online store",
+      "name_pt_br": "Loja virtual",
+      "name_es": "Tienda en línea",
+      "categories": [
+        {
+          "slug": "buying-guides",
+          "name_en": "Buying guides",
+          "name_pt_br": "Guias de compra",
+          "name_es": "Guías de compra",
+          "iab_id": "473",
+          "iab_path_en": "Shopping",
+          "iptc_id": "20000243",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods"
+        },
+        {
+          "slug": "product-comparisons",
+          "name_en": "Product comparisons",
+          "name_pt_br": "Comparativos de produtos",
+          "name_es": "Comparativas de productos",
+          "iab_id": "473",
+          "iab_path_en": "Shopping",
+          "iptc_id": "20000243",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods"
+        },
+        {
+          "slug": "how-to-use",
+          "name_en": "How to use",
+          "name_pt_br": "Como usar",
+          "name_es": "Cómo usar",
+          "iab_id": "473",
+          "iab_path_en": "Shopping",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "care-and-maintenance",
+          "name_en": "Care and maintenance",
+          "name_pt_br": "Cuidados e manutenção",
+          "name_es": "Cuidado y mantenimiento",
+          "iab_id": "479",
+          "iab_path_en": "Shopping > Household Supplies",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "gift-ideas",
+          "name_en": "Gift ideas",
+          "name_pt_br": "Ideias de presente",
+          "name_es": "Ideas de regalo",
+          "iab_id": "476",
+          "iab_path_en": "Shopping > Gifts and Greetings Cards",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "deals-and-promotions",
+          "name_en": "Deals and promotions",
+          "name_pt_br": "Ofertas e promoções",
+          "name_es": "Ofertas y promociones",
+          "iab_id": "481",
+          "iab_path_en": "Shopping > Sales and Promotions",
+          "iptc_id": "20000252",
+          "iptc_path_en": "economy, business and finance > products and services > sales channel > retail"
+        },
+        {
+          "slug": "coupons-and-discounts",
+          "name_en": "Coupons and discounts",
+          "name_pt_br": "Cupons e descontos",
+          "name_es": "Cupones y descuentos",
+          "iab_id": "474",
+          "iab_path_en": "Shopping > Coupons and Discounts",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "seasonal-dates",
+          "name_en": "Seasonal shopping dates",
+          "name_pt_br": "Datas comemorativas",
+          "name_es": "Fechas especiales",
+          "iab_id": "478",
+          "iab_path_en": "Shopping > Holiday Shopping",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "shipping-and-returns",
+          "name_en": "Shipping and returns",
+          "name_pt_br": "Entrega e trocas",
+          "name_es": "Envíos y devoluciones",
+          "iab_id": "74",
+          "iab_path_en": "Business and Finance > Business > Consumer Issues",
+          "iptc_id": "20000291",
+          "iptc_path_en": "economy, business and finance > products and services > business service > shipping and postal service"
+        },
+        {
+          "slug": "buyer-rights",
+          "name_en": "Buyer rights",
+          "name_pt_br": "Direitos do comprador",
+          "name_es": "Derechos del comprador",
+          "iab_id": "74",
+          "iab_path_en": "Business and Finance > Business > Consumer Issues",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "new-arrivals-and-trends",
+          "name_en": "New arrivals and trends",
+          "name_pt_br": "Lançamentos e tendências",
+          "name_es": "Novedades y tendencias",
+          "iab_id": "473",
+          "iab_path_en": "Shopping",
+          "iptc_id": "20000205",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing > new product or service"
+        },
+        {
+          "slug": "safe-online-shopping",
+          "name_en": "Safe online shopping",
+          "name_pt_br": "Compra online segura",
+          "name_es": "Compras en línea seguras",
+          "iab_id": "618",
+          "iab_path_en": "Technology & Computing > Computing > Information and Network Security",
+          "iptc_id": "20000097",
+          "iptc_path_en": "crime, law and justice > crime > fraud"
+        }
+      ]
+    },
+    {
+      "id": "marketing-agency",
+      "name_en": "Marketing agency",
+      "name_pt_br": "Agência de marketing",
+      "name_es": "Agencia de marketing",
+      "categories": [
+        {
+          "slug": "seo-and-search",
+          "name_en": "SEO and search",
+          "name_pt_br": "SEO e busca",
+          "name_es": "SEO y búsqueda",
+          "iab_id": "627",
+          "iab_path_en": "Technology & Computing > Computing > Internet > Search",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "paid-ads",
+          "name_en": "Paid ads",
+          "name_pt_br": "Anúncios pagos",
+          "name_es": "Anuncios pagados",
+          "iab_id": "58",
+          "iab_path_en": "Business and Finance > Business > Marketing and Advertising",
+          "iptc_id": "20000305",
+          "iptc_path_en": "economy, business and finance > products and services > media and entertainment industry > advertising"
+        },
+        {
+          "slug": "social-media-marketing",
+          "name_en": "Social media marketing",
+          "name_pt_br": "Marketing nas redes sociais",
+          "name_es": "Marketing en redes sociales",
+          "iab_id": "628",
+          "iab_path_en": "Technology & Computing > Computing > Internet > Social Networking",
+          "iptc_id": "20001182",
+          "iptc_path_en": "arts, culture, entertainment and media > mass media > social media"
+        },
+        {
+          "slug": "content-marketing",
+          "name_en": "Content marketing",
+          "name_pt_br": "Marketing de conteúdo",
+          "name_es": "Marketing de contenidos",
+          "iab_id": "58",
+          "iab_path_en": "Business and Finance > Business > Marketing and Advertising",
+          "iptc_id": "20000192",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing"
+        },
+        {
+          "slug": "email-marketing",
+          "name_en": "Email marketing",
+          "name_pt_br": "E-mail marketing",
+          "name_es": "Email marketing",
+          "iab_id": "623",
+          "iab_path_en": "Technology & Computing > Computing > Internet > Email",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "websites-and-landing-pages",
+          "name_en": "Websites and landing pages",
+          "name_pt_br": "Sites e landing pages",
+          "name_es": "Sitios y landing pages",
+          "iab_id": "629",
+          "iab_path_en": "Technology & Computing > Computing > Internet > Web Design and HTML",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "branding-and-positioning",
+          "name_en": "Branding and positioning",
+          "name_pt_br": "Marca e posicionamento",
+          "name_es": "Marca y posicionamiento",
+          "iab_id": "58",
+          "iab_path_en": "Business and Finance > Business > Marketing and Advertising",
+          "iptc_id": "20000192",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing"
+        },
+        {
+          "slug": "local-marketing",
+          "name_en": "Local marketing",
+          "name_pt_br": "Marketing local",
+          "name_es": "Marketing local",
+          "iab_id": "60",
+          "iab_path_en": "Business and Finance > Business > Small and Medium-sized Business",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "metrics-and-analytics",
+          "name_en": "Metrics and analytics",
+          "name_pt_br": "Métricas e análise",
+          "name_es": "Métricas y análisis",
+          "iab_id": "58",
+          "iab_path_en": "Business and Finance > Business > Marketing and Advertising",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "ai-in-marketing",
+          "name_en": "AI in marketing",
+          "name_pt_br": "IA no marketing",
+          "name_es": "IA en marketing",
+          "iab_id": "597",
+          "iab_path_en": "Technology & Computing > Artificial Intelligence",
+          "iptc_id": "20001298",
+          "iptc_path_en": "science and technology > technology and engineering > information technology and computer science > artificial intelligence"
+        },
+        {
+          "slug": "leads-and-sales",
+          "name_en": "Leads and sales",
+          "name_pt_br": "Leads e vendas",
+          "name_es": "Leads y ventas",
+          "iab_id": "59",
+          "iab_path_en": "Business and Finance > Business > Sales",
+          "iptc_id": "20001163",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing > client relationship management"
+        },
+        {
+          "slug": "marketing-budget",
+          "name_en": "Marketing budget",
+          "name_pt_br": "Investimento em marketing",
+          "name_es": "Inversión en marketing",
+          "iab_id": "58",
+          "iab_path_en": "Business and Finance > Business > Marketing and Advertising",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "marketing-trends",
+          "name_en": "Marketing trends",
+          "name_pt_br": "Tendências de marketing",
+          "name_es": "Tendencias de marketing",
+          "iab_id": "91",
+          "iab_path_en": "Business and Finance > Industries > Advertising Industry",
+          "iptc_id": "20000284",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing > market trend"
+        }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "name_en": "Restaurant",
+      "name_pt_br": "Restaurante",
+      "name_es": "Restaurante",
+      "categories": [
+        {
+          "slug": "menu-and-dishes",
+          "name_en": "Menu and dishes",
+          "name_pt_br": "Cardápio e pratos",
+          "name_es": "Menú y platos",
+          "iab_id": "218",
+          "iab_path_en": "Food & Drink > Dining Out",
+          "iptc_id": "20000558",
+          "iptc_path_en": "lifestyle and leisure > leisure > leisure venue > restaurant"
+        },
+        {
+          "slug": "house-recipes",
+          "name_en": "House recipes",
+          "name_pt_br": "Receitas da casa",
+          "name_es": "Recetas de la casa",
+          "iab_id": "216",
+          "iab_path_en": "Food & Drink > Cooking",
+          "iptc_id": "20001253",
+          "iptc_path_en": "lifestyle and leisure > leisure > hobby > food and drink enthusiasm > cooking and baking"
+        },
+        {
+          "slug": "drinks-and-wine",
+          "name_en": "Drinks and wine",
+          "name_pt_br": "Bebidas e vinhos",
+          "name_es": "Bebidas y vinos",
+          "iab_id": "211",
+          "iab_path_en": "Food & Drink > Alcoholic Beverages",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "cuisine-and-origins",
+          "name_en": "Cuisine and origins",
+          "name_pt_br": "Culinária e origens",
+          "name_es": "Cocina y orígenes",
+          "iab_id": "214",
+          "iab_path_en": "Food & Drink > World Cuisines",
+          "iptc_id": "20000568",
+          "iptc_path_en": "lifestyle and leisure > leisure > hobby > food and drink enthusiasm"
+        },
+        {
+          "slug": "healthy-options",
+          "name_en": "Healthy options",
+          "name_pt_br": "Opções saudáveis",
+          "name_es": "Opciones saludables",
+          "iab_id": "221",
+          "iab_path_en": "Food & Drink > Healthy Cooking and Eating",
+          "iptc_id": "20000465",
+          "iptc_path_en": "health > health treatment and procedure > diet"
+        },
+        {
+          "slug": "vegan-and-vegetarian",
+          "name_en": "Vegan and vegetarian",
+          "name_pt_br": "Vegano e vegetariano",
+          "name_es": "Vegano y vegetariano",
+          "iab_id": "212",
+          "iab_path_en": "Food & Drink > Vegan Diets",
+          "iptc_id": "20001391",
+          "iptc_path_en": "lifestyle and leisure > lifestyle > vegetarianism and veganism"
+        },
+        {
+          "slug": "food-allergies",
+          "name_en": "Food allergies",
+          "name_pt_br": "Alergias alimentares",
+          "name_es": "Alergias alimentarias",
+          "iab_id": "219",
+          "iab_path_en": "Food & Drink > Food Allergies",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "events-and-celebrations",
+          "name_en": "Events and celebrations",
+          "name_pt_br": "Eventos e comemorações",
+          "name_es": "Eventos y celebraciones",
+          "iab_id": "163",
+          "iab_path_en": "Personal Celebrations & Life Events",
+          "iptc_id": "20001143",
+          "iptc_path_en": "lifestyle and leisure > lifestyle > party"
+        },
+        {
+          "slug": "desserts-and-baking",
+          "name_en": "Desserts and baking",
+          "name_pt_br": "Sobremesas e confeitaria",
+          "name_es": "Postres y repostería",
+          "iab_id": "217",
+          "iab_path_en": "Food & Drink > Desserts and Baking",
+          "iptc_id": "20001253",
+          "iptc_path_en": "lifestyle and leisure > leisure > hobby > food and drink enthusiasm > cooking and baking"
+        },
+        {
+          "slug": "delivery-and-takeout",
+          "name_en": "Delivery and takeout",
+          "name_pt_br": "Delivery e retirada",
+          "name_es": "Domicilio y para llevar",
+          "iab_id": "218",
+          "iab_path_en": "Food & Drink > Dining Out",
+          "iptc_id": "20000335",
+          "iptc_path_en": "economy, business and finance > products and services > tourism and leisure industry > restaurant and catering"
+        },
+        {
+          "slug": "where-to-eat",
+          "name_en": "Where to eat",
+          "name_pt_br": "Onde comer",
+          "name_es": "Dónde comer",
+          "iab_id": "218",
+          "iab_path_en": "Food & Drink > Dining Out",
+          "iptc_id": "20000558",
+          "iptc_path_en": "lifestyle and leisure > leisure > leisure venue > restaurant"
+        },
+        {
+          "slug": "seasonal-ingredients",
+          "name_en": "Seasonal ingredients",
+          "name_pt_br": "Ingredientes da estação",
+          "name_es": "Ingredientes de temporada",
+          "iab_id": "216",
+          "iab_path_en": "Food & Drink > Cooking",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        }
+      ]
+    },
+    {
+      "id": "real-estate-agency",
+      "name_en": "Real estate agency",
+      "name_pt_br": "Imobiliária",
+      "name_es": "Inmobiliaria",
+      "categories": [
+        {
+          "slug": "buying-a-home",
+          "name_en": "Buying a home",
+          "name_pt_br": "Comprar imóvel",
+          "name_es": "Comprar vivienda",
+          "iab_id": "451",
+          "iab_path_en": "Real Estate > Real Estate Buying and Selling",
+          "iptc_id": "20001368",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > residential real estate"
+        },
+        {
+          "slug": "selling-a-property",
+          "name_en": "Selling a property",
+          "name_pt_br": "Vender imóvel",
+          "name_es": "Vender un inmueble",
+          "iab_id": "451",
+          "iab_path_en": "Real Estate > Real Estate Buying and Selling",
+          "iptc_id": "20001368",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > residential real estate"
+        },
+        {
+          "slug": "renting",
+          "name_en": "Renting a property",
+          "name_pt_br": "Aluguel de imóveis",
+          "name_es": "Alquiler de inmuebles",
+          "iab_id": "452",
+          "iab_path_en": "Real Estate > Real Estate Renting and Leasing",
+          "iptc_id": "20001368",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > residential real estate"
+        },
+        {
+          "slug": "mortgage-and-financing",
+          "name_en": "Mortgage and financing",
+          "name_pt_br": "Financiamento imobiliário",
+          "name_es": "Crédito hipotecario",
+          "iab_id": "407",
+          "iab_path_en": "Personal Finance > Personal Debt > Home Financing",
+          "iptc_id": "20000380",
+          "iptc_path_en": "economy, business and finance > economy > economic trends and indicators > mortgages"
+        },
+        {
+          "slug": "paperwork-and-contracts",
+          "name_en": "Paperwork and contracts",
+          "name_pt_br": "Documentação e contratos",
+          "name_es": "Documentos y contratos",
+          "iab_id": "451",
+          "iab_path_en": "Real Estate > Real Estate Buying and Selling",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "apartments-and-condos",
+          "name_en": "Apartments and condos",
+          "name_pt_br": "Apartamentos e condomínios",
+          "name_es": "Departamentos y condominios",
+          "iab_id": "442",
+          "iab_path_en": "Real Estate > Apartments",
+          "iptc_id": "20001368",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > residential real estate"
+        },
+        {
+          "slug": "houses-and-lots",
+          "name_en": "Houses and lots",
+          "name_pt_br": "Casas e terrenos",
+          "name_es": "Casas y terrenos",
+          "iab_id": "447",
+          "iab_path_en": "Real Estate > Houses",
+          "iptc_id": "20001368",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > residential real estate"
+        },
+        {
+          "slug": "commercial-property",
+          "name_en": "Commercial property",
+          "name_pt_br": "Imóveis comerciais",
+          "name_es": "Inmuebles comerciales",
+          "iab_id": "450",
+          "iab_path_en": "Real Estate > Office Property",
+          "iptc_id": "20001367",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > commercial real estate:"
+        },
+        {
+          "slug": "vacation-homes",
+          "name_en": "Vacation homes",
+          "name_pt_br": "Imóveis de temporada",
+          "name_es": "Propiedades vacacionales",
+          "iab_id": "444",
+          "iab_path_en": "Real Estate > Vacation Properties",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "housing-market",
+          "name_en": "Housing market",
+          "name_pt_br": "Mercado imobiliário",
+          "name_es": "Mercado inmobiliario",
+          "iab_id": "87",
+          "iab_path_en": "Business and Finance > Economy > Housing Market",
+          "iptc_id": "20000346",
+          "iptc_path_en": "economy, business and finance > economy > economic trends and indicators"
+        },
+        {
+          "slug": "neighborhood-guides",
+          "name_en": "Neighborhood guides",
+          "name_pt_br": "Guia de bairros",
+          "name_es": "Guía de barrios",
+          "iab_id": "441",
+          "iab_path_en": "Real Estate",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "real-estate-investing",
+          "name_en": "Real estate investing",
+          "name_pt_br": "Investimento em imóveis",
+          "name_es": "Inversión inmobiliaria",
+          "iab_id": "410",
+          "iab_path_en": "Personal Finance > Personal Investing",
+          "iptc_id": "20000287",
+          "iptc_path_en": "economy, business and finance > products and services > financial service > personal finance and investment"
+        },
+        {
+          "slug": "property-costs-and-fees",
+          "name_en": "Property costs and fees",
+          "name_pt_br": "Custos do imóvel",
+          "name_es": "Costos del inmueble",
+          "iab_id": "441",
+          "iab_path_en": "Real Estate",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "decorating-tips",
+          "name_en": "Decorating tips",
+          "name_pt_br": "Dicas de decoração",
+          "name_es": "Ideas de decoración",
+          "iab_id": "283",
+          "iab_path_en": "Home & Garden > Interior Decorating",
+          "iptc_id": "20001256",
+          "iptc_path_en": "lifestyle and leisure > lifestyle > house and home > interior decoration"
+        }
+      ]
+    },
+    {
+      "id": "school-and-courses",
+      "name_en": "School and courses",
+      "name_pt_br": "Escola e cursos",
+      "name_es": "Escuela y cursos",
+      "categories": [
+        {
+          "slug": "choosing-a-school",
+          "name_en": "Choosing a school",
+          "name_pt_br": "Como escolher a escola",
+          "name_es": "Cómo elegir la escuela",
+          "iab_id": "134",
+          "iab_path_en": "Education > Private School",
+          "iptc_id": "20001214",
+          "iptc_path_en": "education > school > private school"
+        },
+        {
+          "slug": "early-childhood-education",
+          "name_en": "Early childhood education",
+          "name_pt_br": "Educação infantil",
+          "name_es": "Educación infantil",
+          "iab_id": "142",
+          "iab_path_en": "Education > Early Childhood Education",
+          "iptc_id": "20000409",
+          "iptc_path_en": "education > school > early childhood education"
+        },
+        {
+          "slug": "primary-education",
+          "name_en": "Primary education",
+          "name_pt_br": "Ensino fundamental",
+          "name_es": "Educación primaria",
+          "iab_id": "149",
+          "iab_path_en": "Education > Primary Education",
+          "iptc_id": "20000401",
+          "iptc_path_en": "education > school > primary education"
+        },
+        {
+          "slug": "secondary-education",
+          "name_en": "Secondary education",
+          "name_pt_br": "Ensino médio",
+          "name_es": "Educación secundaria",
+          "iab_id": "135",
+          "iab_path_en": "Education > Secondary Education",
+          "iptc_id": "20000404",
+          "iptc_path_en": "education > school > upper secondary education"
+        },
+        {
+          "slug": "entrance-exams",
+          "name_en": "College entrance exams",
+          "name_pt_br": "Vestibular e Enem",
+          "name_es": "Exámenes de admisión",
+          "iab_id": "144",
+          "iab_path_en": "Education > Educational Assessment > Standardized Testing",
+          "iptc_id": "20000414",
+          "iptc_path_en": "education > entrance examination"
+        },
+        {
+          "slug": "study-tips",
+          "name_en": "Study tips",
+          "name_pt_br": "Dicas de estudo",
+          "name_es": "Consejos de estudio",
+          "iab_id": "146",
+          "iab_path_en": "Education > Homework and Study",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "online-courses",
+          "name_en": "Online courses",
+          "name_pt_br": "Cursos online",
+          "name_es": "Cursos en línea",
+          "iab_id": "148",
+          "iab_path_en": "Education > Online Education",
+          "iptc_id": "20001337",
+          "iptc_path_en": "education > online and remote learning"
+        },
+        {
+          "slug": "language-courses",
+          "name_en": "Language courses",
+          "name_pt_br": "Cursos de idiomas",
+          "name_es": "Cursos de idiomas",
+          "iab_id": "147",
+          "iab_path_en": "Education > Language Learning",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "vocational-courses",
+          "name_en": "Vocational courses",
+          "name_pt_br": "Cursos profissionalizantes",
+          "name_es": "Cursos técnicos",
+          "iab_id": "131",
+          "iab_path_en": "Careers > Vocational Training",
+          "iptc_id": "20001216",
+          "iptc_path_en": "education > vocational education"
+        },
+        {
+          "slug": "career-guidance",
+          "name_en": "Career guidance",
+          "name_pt_br": "Orientação profissional",
+          "name_es": "Orientación vocacional",
+          "iab_id": "126",
+          "iab_path_en": "Careers > Career Planning",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "inclusive-education",
+          "name_en": "Inclusive education",
+          "name_pt_br": "Educação inclusiva",
+          "name_es": "Educación inclusiva",
+          "iab_id": "136",
+          "iab_path_en": "Education > Special Education",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "tuition-and-scholarships",
+          "name_en": "Tuition and scholarships",
+          "name_pt_br": "Mensalidades e bolsas",
+          "name_es": "Colegiaturas y becas",
+          "iab_id": "395",
+          "iab_path_en": "Personal Finance > Financial Assistance > Student Financial Aid",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "family-and-school",
+          "name_en": "Family and school",
+          "name_pt_br": "Família e escola",
+          "name_es": "Familia y escuela",
+          "iab_id": "192",
+          "iab_path_en": "Family and Relationships > Parenting",
+          "iptc_id": "20000398",
+          "iptc_path_en": "education > parents group"
+        }
+      ]
+    },
+    {
+      "id": "gym-and-fitness",
+      "name_en": "Gym and fitness",
+      "name_pt_br": "Academia e fitness",
+      "name_es": "Gimnasio y fitness",
+      "categories": [
+        {
+          "slug": "workout-plans",
+          "name_en": "Workout plans",
+          "name_pt_br": "Treinos e exercícios",
+          "name_es": "Rutinas de ejercicio",
+          "iab_id": "225",
+          "iab_path_en": "Healthy Living > Fitness and Exercise",
+          "iptc_id": "20001239",
+          "iptc_path_en": "lifestyle and leisure > wellness > exercise and fitness"
+        },
+        {
+          "slug": "strength-training",
+          "name_en": "Strength training",
+          "name_pt_br": "Musculação e força",
+          "name_es": "Musculación y fuerza",
+          "iab_id": "544",
+          "iab_path_en": "Sports > Weightlifting",
+          "iptc_id": "20001093",
+          "iptc_path_en": "sport > competitive sport > weightlifting and powerlifting"
+        },
+        {
+          "slug": "weight-loss",
+          "name_en": "Weight loss",
+          "name_pt_br": "Perda de peso",
+          "name_es": "Pérdida de peso",
+          "iab_id": "231",
+          "iab_path_en": "Healthy Living > Weight Loss",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "sports-nutrition",
+          "name_en": "Sports nutrition",
+          "name_pt_br": "Nutrição esportiva",
+          "name_es": "Nutrición deportiva",
+          "iab_id": "229",
+          "iab_path_en": "Healthy Living > Nutrition",
+          "iptc_id": "20000465",
+          "iptc_path_en": "health > health treatment and procedure > diet"
+        },
+        {
+          "slug": "dietary-supplements",
+          "name_en": "Dietary supplements",
+          "name_pt_br": "Suplementos alimentares",
+          "name_es": "Suplementos alimenticios",
+          "iab_id": "234",
+          "iab_path_en": "Healthy Living > Wellness > Alternative Medicine > Herbs and Supplements",
+          "iptc_id": "20000466",
+          "iptc_path_en": "health > health treatment and procedure > diet > dietary supplement"
+        },
+        {
+          "slug": "running-and-cardio",
+          "name_en": "Running and cardio",
+          "name_pt_br": "Corrida e cardio",
+          "name_es": "Carrera y cardio",
+          "iab_id": "227",
+          "iab_path_en": "Healthy Living > Fitness and Exercise > Running and Jogging",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "group-classes",
+          "name_en": "Group classes",
+          "name_pt_br": "Aulas coletivas",
+          "name_es": "Clases grupales",
+          "iab_id": "225",
+          "iab_path_en": "Healthy Living > Fitness and Exercise",
+          "iptc_id": "20001239",
+          "iptc_path_en": "lifestyle and leisure > wellness > exercise and fitness"
+        },
+        {
+          "slug": "functional-training",
+          "name_en": "Functional training",
+          "name_pt_br": "Treino funcional",
+          "name_es": "Entrenamiento funcional",
+          "iab_id": "225",
+          "iab_path_en": "Healthy Living > Fitness and Exercise",
+          "iptc_id": "20001239",
+          "iptc_path_en": "lifestyle and leisure > wellness > exercise and fitness"
+        },
+        {
+          "slug": "martial-arts",
+          "name_en": "Martial arts",
+          "name_pt_br": "Artes marciais",
+          "name_es": "Artes marciales",
+          "iab_id": "520",
+          "iab_path_en": "Sports > Martial Arts",
+          "iptc_id": "20001157",
+          "iptc_path_en": "sport > competitive sport > martial arts"
+        },
+        {
+          "slug": "injury-prevention",
+          "name_en": "Injury prevention",
+          "name_pt_br": "Prevenção de lesões",
+          "name_es": "Prevención de lesiones",
+          "iab_id": "298",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Injuries",
+          "iptc_id": "20000456",
+          "iptc_path_en": "health > disease and condition > injury"
+        },
+        {
+          "slug": "getting-started",
+          "name_en": "Getting started",
+          "name_pt_br": "Para iniciantes",
+          "name_es": "Para principiantes",
+          "iab_id": "225",
+          "iab_path_en": "Healthy Living > Fitness and Exercise",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "gear-and-equipment",
+          "name_en": "Gear and equipment",
+          "name_pt_br": "Equipamentos e acessórios",
+          "name_es": "Equipos y accesorios",
+          "iab_id": "551",
+          "iab_path_en": "Sports > Sports Equipment",
+          "iptc_id": "20000334",
+          "iptc_path_en": "economy, business and finance > products and services > tourism and leisure industry > recreational and sporting goods"
+        },
+        {
+          "slug": "rest-and-recovery",
+          "name_en": "Rest and recovery",
+          "name_pt_br": "Descanso e recuperação",
+          "name_es": "Descanso y recuperación",
+          "iab_id": "232",
+          "iab_path_en": "Healthy Living > Wellness",
+          "iptc_id": "20001339",
+          "iptc_path_en": "lifestyle and leisure > wellness"
+        },
+        {
+          "slug": "plans-and-pricing",
+          "name_en": "Plans and pricing",
+          "name_pt_br": "Planos e preços",
+          "name_es": "Planes y precios",
+          "iab_id": "225",
+          "iab_path_en": "Healthy Living > Fitness and Exercise",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        }
+      ]
+    },
+    {
+      "id": "travel-and-hotel",
+      "name_en": "Travel and hotel",
+      "name_pt_br": "Turismo e hotelaria",
+      "name_es": "Turismo y hotelería",
+      "categories": [
+        {
+          "slug": "destination-guides",
+          "name_en": "Destination guides",
+          "name_pt_br": "Guias de destinos",
+          "name_es": "Guías de destinos",
+          "iab_id": "655",
+          "iab_path_en": "Travel > Travel Locations",
+          "iptc_id": "20000563",
+          "iptc_path_en": "lifestyle and leisure > leisure > travel and tourism"
+        },
+        {
+          "slug": "travel-tips",
+          "name_en": "Travel tips",
+          "name_pt_br": "Dicas de viagem",
+          "name_es": "Consejos de viaje",
+          "iab_id": "663",
+          "iab_path_en": "Travel > Travel Preparation and Advice",
+          "iptc_id": "20000563",
+          "iptc_path_en": "lifestyle and leisure > leisure > travel and tourism"
+        },
+        {
+          "slug": "where-to-stay",
+          "name_en": "Where to stay",
+          "name_pt_br": "Onde se hospedar",
+          "name_es": "Dónde alojarse",
+          "iab_id": "668",
+          "iab_path_en": "Travel > Travel Type > Hotels and Motels",
+          "iptc_id": "20000333",
+          "iptc_path_en": "economy, business and finance > products and services > tourism and leisure industry > hotel and accommodation"
+        },
+        {
+          "slug": "family-travel",
+          "name_en": "Family travel",
+          "name_pt_br": "Viagem em família",
+          "name_es": "Viajes en familia",
+          "iab_id": "666",
+          "iab_path_en": "Travel > Travel Type > Family Travel",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "romantic-getaways",
+          "name_en": "Romantic getaways",
+          "name_pt_br": "Viagens românticas",
+          "name_es": "Escapadas románticas",
+          "iab_id": "667",
+          "iab_path_en": "Travel > Travel Type > Honeymoons and Getaways",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "budget-travel",
+          "name_en": "Budget travel",
+          "name_pt_br": "Viagem econômica",
+          "name_es": "Viajes económicos",
+          "iab_id": "675",
+          "iab_path_en": "Travel > Travel Type > Budget Travel",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "business-travel",
+          "name_en": "Business travel",
+          "name_pt_br": "Viagem a negócios",
+          "name_es": "Viajes de negocios",
+          "iab_id": "676",
+          "iab_path_en": "Travel > Travel Type > Business Travel",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "beach-trips",
+          "name_en": "Beach trips",
+          "name_pt_br": "Viagens de praia",
+          "name_es": "Viajes de playa",
+          "iab_id": "673",
+          "iab_path_en": "Travel > Travel Type > Beach Travel",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "road-trips",
+          "name_en": "Road trips",
+          "name_pt_br": "Viagens de carro",
+          "name_es": "Viajes por carretera",
+          "iab_id": "670",
+          "iab_path_en": "Travel > Travel Type > Road Trips",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "flights-and-airports",
+          "name_en": "Flights and airports",
+          "name_pt_br": "Voos e aeroportos",
+          "name_es": "Vuelos y aeropuertos",
+          "iab_id": "672",
+          "iab_path_en": "Travel > Travel Type > Air Travel",
+          "iptc_id": "20000338",
+          "iptc_path_en": "economy, business and finance > products and services > transport > air transport"
+        },
+        {
+          "slug": "documents-and-insurance",
+          "name_en": "Documents and insurance",
+          "name_pt_br": "Documentos e seguro viagem",
+          "name_es": "Documentos y seguros",
+          "iab_id": "404",
+          "iab_path_en": "Personal Finance > Insurance > Travel Insurance",
+          "iptc_id": "20000279",
+          "iptc_path_en": "economy, business and finance > products and services > financial service > insurance"
+        },
+        {
+          "slug": "events-and-holidays",
+          "name_en": "Events and holidays",
+          "name_pt_br": "Eventos e feriados",
+          "name_es": "Eventos y días festivos",
+          "iab_id": "1KXCLD",
+          "iab_path_en": "Holidays",
+          "iptc_id": "20000552",
+          "iptc_path_en": "lifestyle and leisure > leisure > vacation > public holiday"
+        },
+        {
+          "slug": "local-food",
+          "name_en": "Local food",
+          "name_pt_br": "Gastronomia local",
+          "name_es": "Gastronomía local",
+          "iab_id": "214",
+          "iab_path_en": "Food & Drink > World Cuisines",
+          "iptc_id": "20000568",
+          "iptc_path_en": "lifestyle and leisure > leisure > hobby > food and drink enthusiasm"
+        },
+        {
+          "slug": "spa-and-wellness",
+          "name_en": "Spa and wellness",
+          "name_pt_br": "Spa e bem-estar",
+          "name_es": "Spa y bienestar",
+          "iab_id": "671",
+          "iab_path_en": "Travel > Travel Type > Spas",
+          "iptc_id": "20001339",
+          "iptc_path_en": "lifestyle and leisure > wellness"
+        }
+      ]
+    },
+    {
+      "id": "software-and-saas",
+      "name_en": "Software and SaaS",
+      "name_pt_br": "Software e SaaS",
+      "name_es": "Software y SaaS",
+      "categories": [
+        {
+          "slug": "tutorials-and-guides",
+          "name_en": "Tutorials and guides",
+          "name_pt_br": "Tutoriais e guias",
+          "name_es": "Tutoriales y guías",
+          "iab_id": "602",
+          "iab_path_en": "Technology & Computing > Computing > Computer Software and Applications",
+          "iptc_id": "20000231",
+          "iptc_path_en": "economy, business and finance > products and services > computing and information technology > software and applications"
+        },
+        {
+          "slug": "software-comparisons",
+          "name_en": "Software comparisons",
+          "name_pt_br": "Comparativos de software",
+          "name_es": "Comparativas de software",
+          "iab_id": "602",
+          "iab_path_en": "Technology & Computing > Computing > Computer Software and Applications",
+          "iptc_id": "20000231",
+          "iptc_path_en": "economy, business and finance > products and services > computing and information technology > software and applications"
+        },
+        {
+          "slug": "workplace-productivity",
+          "name_en": "Workplace productivity",
+          "name_pt_br": "Produtividade no trabalho",
+          "name_es": "Productividad laboral",
+          "iab_id": "W3CW2J",
+          "iab_path_en": "Technology & Computing > Computing > Computer Software and Applications > Productivity",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "process-automation",
+          "name_en": "Process automation",
+          "name_pt_br": "Automação de processos",
+          "name_es": "Automatización de procesos",
+          "iab_id": "73",
+          "iab_path_en": "Business and Finance > Business > Business Operations",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "artificial-intelligence",
+          "name_en": "Artificial intelligence",
+          "name_pt_br": "Inteligência artificial",
+          "name_es": "Inteligencia artificial",
+          "iab_id": "597",
+          "iab_path_en": "Technology & Computing > Artificial Intelligence",
+          "iptc_id": "20001298",
+          "iptc_path_en": "science and technology > technology and engineering > information technology and computer science > artificial intelligence"
+        },
+        {
+          "slug": "cloud-computing",
+          "name_en": "Cloud computing",
+          "name_pt_br": "Computação em nuvem",
+          "name_es": "Computación en la nube",
+          "iab_id": "620",
+          "iab_path_en": "Technology & Computing > Computing > Internet > Cloud Computing",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "data-security",
+          "name_en": "Data security",
+          "name_pt_br": "Segurança de dados",
+          "name_es": "Seguridad de datos",
+          "iab_id": "618",
+          "iab_path_en": "Technology & Computing > Computing > Information and Network Security",
+          "iptc_id": "20001300",
+          "iptc_path_en": "society > fundamental rights > privacy"
+        },
+        {
+          "slug": "integrations-and-apis",
+          "name_en": "Integrations and APIs",
+          "name_pt_br": "Integrações e APIs",
+          "name_es": "Integraciones y APIs",
+          "iab_id": "621",
+          "iab_path_en": "Technology & Computing > Computing > Internet > Web Development",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "business-management",
+          "name_en": "Business management",
+          "name_pt_br": "Gestão empresarial",
+          "name_es": "Gestión empresarial",
+          "iab_id": "76",
+          "iab_path_en": "Business and Finance > Business > Executive Leadership & Management",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "crm-and-sales",
+          "name_en": "CRM and sales",
+          "name_pt_br": "CRM e vendas",
+          "name_es": "CRM y ventas",
+          "iab_id": "59",
+          "iab_path_en": "Business and Finance > Business > Sales",
+          "iptc_id": "20001163",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing > client relationship management"
+        },
+        {
+          "slug": "pricing-and-plans",
+          "name_en": "Pricing and plans",
+          "name_pt_br": "Preços e planos",
+          "name_es": "Precios y planes",
+          "iab_id": "72",
+          "iab_path_en": "Business and Finance > Business > Business I.T.",
+          "iptc_id": "20000231",
+          "iptc_path_en": "economy, business and finance > products and services > computing and information technology > software and applications"
+        },
+        {
+          "slug": "product-updates",
+          "name_en": "Product updates",
+          "name_pt_br": "Novidades do produto",
+          "name_es": "Novedades del producto",
+          "iab_id": "602",
+          "iab_path_en": "Technology & Computing > Computing > Computer Software and Applications",
+          "iptc_id": "20000205",
+          "iptc_path_en": "economy, business and finance > business information > business strategy and marketing > new product or service"
+        },
+        {
+          "slug": "remote-work",
+          "name_en": "Remote work",
+          "name_pt_br": "Trabalho remoto",
+          "name_es": "Trabajo remoto",
+          "iab_id": "130",
+          "iab_path_en": "Careers > Remote Working",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        }
+      ]
+    },
+    {
+      "id": "construction-and-architecture",
+      "name_en": "Construction and architecture",
+      "name_pt_br": "Construção e arquitetura",
+      "name_es": "Construcción y arquitectura",
+      "categories": [
+        {
+          "slug": "architecture-design",
+          "name_en": "Architecture design",
+          "name_pt_br": "Projeto arquitetônico",
+          "name_es": "Proyecto arquitectónico",
+          "iab_id": "276",
+          "iab_path_en": "Home & Garden > Remodeling & Construction",
+          "iptc_id": "20000032",
+          "iptc_path_en": "arts, culture, entertainment and media > arts and entertainment > visual arts > architecture"
+        },
+        {
+          "slug": "building-a-house",
+          "name_en": "Building a house",
+          "name_pt_br": "Construção de casas",
+          "name_es": "Construcción de casas",
+          "iab_id": "276",
+          "iab_path_en": "Home & Garden > Remodeling & Construction",
+          "iptc_id": "20000235",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property"
+        },
+        {
+          "slug": "home-renovation",
+          "name_en": "Home renovation",
+          "name_pt_br": "Reforma residencial",
+          "name_es": "Remodelación de vivienda",
+          "iab_id": "280",
+          "iab_path_en": "Home & Garden > Home Improvement",
+          "iptc_id": "20001255",
+          "iptc_path_en": "lifestyle and leisure > lifestyle > house and home > home renovation"
+        },
+        {
+          "slug": "interior-design",
+          "name_en": "Interior design",
+          "name_pt_br": "Design de interiores",
+          "name_es": "Diseño de interiores",
+          "iab_id": "283",
+          "iab_path_en": "Home & Garden > Interior Decorating",
+          "iptc_id": "20001256",
+          "iptc_path_en": "lifestyle and leisure > lifestyle > house and home > interior decoration"
+        },
+        {
+          "slug": "landscaping-and-gardens",
+          "name_en": "Landscaping and gardens",
+          "name_pt_br": "Paisagismo e jardins",
+          "name_es": "Paisajismo y jardines",
+          "iab_id": "284",
+          "iab_path_en": "Home & Garden > Landscaping",
+          "iptc_id": "20001257",
+          "iptc_path_en": "lifestyle and leisure > lifestyle > house and home > gardening"
+        },
+        {
+          "slug": "building-materials",
+          "name_en": "Building materials",
+          "name_pt_br": "Materiais de construção",
+          "name_es": "Materiales de construcción",
+          "iab_id": "121",
+          "iab_path_en": "Business and Finance > Industries > Construction Industry",
+          "iptc_id": "20000317",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > building material"
+        },
+        {
+          "slug": "construction-costs",
+          "name_en": "Construction costs",
+          "name_pt_br": "Custos de obra",
+          "name_es": "Costos de obra",
+          "iab_id": "276",
+          "iab_path_en": "Home & Garden > Remodeling & Construction",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "permits-and-regulations",
+          "name_en": "Permits and regulations",
+          "name_pt_br": "Licenças e aprovações",
+          "name_es": "Permisos y licencias",
+          "iab_id": "276",
+          "iab_path_en": "Home & Garden > Remodeling & Construction",
+          "iptc_id": "20000628",
+          "iptc_path_en": "politics and government > government policy > housing and urban planning policy"
+        },
+        {
+          "slug": "sustainable-building",
+          "name_en": "Sustainable building",
+          "name_pt_br": "Construção sustentável",
+          "name_es": "Construcción sostenible",
+          "iab_id": "78",
+          "iab_path_en": "Business and Finance > Business > Green Solutions",
+          "iptc_id": "20001374",
+          "iptc_path_en": "environment > sustainability"
+        },
+        {
+          "slug": "solar-energy",
+          "name_en": "Solar energy",
+          "name_pt_br": "Energia solar",
+          "name_es": "Energía solar",
+          "iab_id": "78",
+          "iab_path_en": "Business and Finance > Business > Green Solutions",
+          "iptc_id": "20000257",
+          "iptc_path_en": "economy, business and finance > products and services > energy and resource > renewable energy"
+        },
+        {
+          "slug": "smart-home",
+          "name_en": "Smart home",
+          "name_pt_br": "Casa inteligente",
+          "name_es": "Casa inteligente",
+          "iab_id": "277",
+          "iab_path_en": "Home & Garden > Smart Home",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "commercial-projects",
+          "name_en": "Commercial projects",
+          "name_pt_br": "Obras comerciais",
+          "name_es": "Obras comerciales",
+          "iab_id": "121",
+          "iab_path_en": "Business and Finance > Industries > Construction Industry",
+          "iptc_id": "20001367",
+          "iptc_path_en": "economy, business and finance > products and services > construction and property > commercial real estate:"
+        },
+        {
+          "slug": "structure-and-engineering",
+          "name_en": "Structure and engineering",
+          "name_pt_br": "Estrutura e engenharia",
+          "name_es": "Estructura e ingeniería",
+          "iab_id": "120",
+          "iab_path_en": "Business and Finance > Industries > Civil Engineering Industry",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        }
+      ]
+    },
+    {
+      "id": "beauty-and-aesthetics",
+      "name_en": "Beauty and aesthetics",
+      "name_pt_br": "Beleza e estética",
+      "name_es": "Belleza y estética",
+      "categories": [
+        {
+          "slug": "skin-care",
+          "name_en": "Skin care",
+          "name_pt_br": "Cuidados com a pele",
+          "name_es": "Cuidado de la piel",
+          "iab_id": "559",
+          "iab_path_en": "Style & Fashion > Beauty > Skin Care",
+          "iptc_id": "20001248",
+          "iptc_path_en": "arts, culture, entertainment and media > arts and entertainment > fashion > cosmetics"
+        },
+        {
+          "slug": "facial-treatments",
+          "name_en": "Facial treatments",
+          "name_pt_br": "Tratamentos faciais",
+          "name_es": "Tratamientos faciales",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "body-treatments",
+          "name_en": "Body treatments",
+          "name_pt_br": "Tratamentos corporais",
+          "name_es": "Tratamientos corporales",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "hair-care",
+          "name_en": "Hair care",
+          "name_pt_br": "Cuidados com o cabelo",
+          "name_es": "Cuidado del cabello",
+          "iab_id": "554",
+          "iab_path_en": "Style & Fashion > Beauty > Hair Care",
+          "iptc_id": "20001248",
+          "iptc_path_en": "arts, culture, entertainment and media > arts and entertainment > fashion > cosmetics"
+        },
+        {
+          "slug": "hair-removal",
+          "name_en": "Hair removal",
+          "name_pt_br": "Depilação e laser",
+          "name_es": "Depilación y láser",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "nail-care",
+          "name_en": "Nail care",
+          "name_pt_br": "Cuidados com as unhas",
+          "name_es": "Cuidado de uñas",
+          "iab_id": "556",
+          "iab_path_en": "Style & Fashion > Beauty > Nail Care",
+          "iptc_id": "20001248",
+          "iptc_path_en": "arts, culture, entertainment and media > arts and entertainment > fashion > cosmetics"
+        },
+        {
+          "slug": "makeup-tips",
+          "name_en": "Makeup tips",
+          "name_pt_br": "Dicas de maquiagem",
+          "name_es": "Consejos de maquillaje",
+          "iab_id": "555",
+          "iab_path_en": "Style & Fashion > Beauty > Makeup and Accessories",
+          "iptc_id": "20001248",
+          "iptc_path_en": "arts, culture, entertainment and media > arts and entertainment > fashion > cosmetics"
+        },
+        {
+          "slug": "botox-and-fillers",
+          "name_en": "Botox and fillers",
+          "name_pt_br": "Toxina botulínica e preenchimento",
+          "name_es": "Toxina botulínica y rellenos",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "acne-and-blemishes",
+          "name_en": "Acne and blemishes",
+          "name_pt_br": "Acne e manchas",
+          "name_es": "Acné y manchas",
+          "iab_id": "309",
+          "iab_path_en": "Medical Health > Diseases and Conditions > Skin and Dermatology",
+          "iptc_id": "20000457",
+          "iptc_path_en": "health > disease and condition > medical condition"
+        },
+        {
+          "slug": "natural-beauty",
+          "name_en": "Natural beauty",
+          "name_pt_br": "Beleza natural",
+          "name_es": "Belleza natural",
+          "iab_id": "557",
+          "iab_path_en": "Style & Fashion > Beauty > Natural and Organic Beauty",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "beauty-trends",
+          "name_en": "Beauty trends",
+          "name_pt_br": "Tendências de beleza",
+          "name_es": "Tendencias de belleza",
+          "iab_id": "553",
+          "iab_path_en": "Style & Fashion > Beauty",
+          "iptc_id": "20001248",
+          "iptc_path_en": "arts, culture, entertainment and media > arts and entertainment > fashion > cosmetics"
+        },
+        {
+          "slug": "bridal-beauty",
+          "name_en": "Bridal beauty",
+          "name_pt_br": "Beleza para noivas",
+          "name_es": "Belleza para novias",
+          "iab_id": "165",
+          "iab_path_en": "Personal Celebrations & Life Events > Wedding",
+          "iptc_id": "20001236",
+          "iptc_path_en": "human interest > ceremony > wedding"
+        },
+        {
+          "slug": "procedure-prices",
+          "name_en": "Procedure prices",
+          "name_pt_br": "Preço dos procedimentos",
+          "name_es": "Precio de los procedimientos",
+          "iab_id": "323",
+          "iab_path_en": "Medical Health > Cosmetic Medical Services",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        }
+      ]
+    },
+    {
+      "id": "pet-shop-and-vet",
+      "name_en": "Pet shop and vet",
+      "name_pt_br": "Pet shop e veterinária",
+      "name_es": "Tienda de mascotas y veterinaria",
+      "categories": [
+        {
+          "slug": "dog-care",
+          "name_en": "Dog care",
+          "name_pt_br": "Cuidados com cães",
+          "name_es": "Cuidado de perros",
+          "iab_id": "425",
+          "iab_path_en": "Pets > Dogs",
+          "iptc_id": "20001168",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods > pet product and service"
+        },
+        {
+          "slug": "cat-care",
+          "name_en": "Cat care",
+          "name_pt_br": "Cuidados com gatos",
+          "name_es": "Cuidado de gatos",
+          "iab_id": "424",
+          "iab_path_en": "Pets > Cats",
+          "iptc_id": "20001168",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods > pet product and service"
+        },
+        {
+          "slug": "pet-health",
+          "name_en": "Pet health",
+          "name_pt_br": "Saúde animal",
+          "name_es": "Salud animal",
+          "iab_id": "430",
+          "iab_path_en": "Pets > Veterinary Medicine",
+          "iptc_id": "20000714",
+          "iptc_path_en": "health > medical profession > medical specialization > veterinary medicine"
+        },
+        {
+          "slug": "pet-vaccines",
+          "name_en": "Pet vaccines",
+          "name_pt_br": "Vacinação de pets",
+          "name_es": "Vacunación de mascotas",
+          "iab_id": "430",
+          "iab_path_en": "Pets > Veterinary Medicine",
+          "iptc_id": "20000714",
+          "iptc_path_en": "health > medical profession > medical specialization > veterinary medicine"
+        },
+        {
+          "slug": "pet-food",
+          "name_en": "Pet food",
+          "name_pt_br": "Alimentação de pets",
+          "name_es": "Alimentación de mascotas",
+          "iab_id": "431",
+          "iab_path_en": "Pets > Pet Supplies",
+          "iptc_id": "20001168",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods > pet product and service"
+        },
+        {
+          "slug": "bath-and-grooming",
+          "name_en": "Bath and grooming",
+          "name_pt_br": "Banho e tosa",
+          "name_es": "Baño y peluquería",
+          "iab_id": "422",
+          "iab_path_en": "Pets",
+          "iptc_id": "20001168",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods > pet product and service"
+        },
+        {
+          "slug": "behavior-and-training",
+          "name_en": "Behavior and training",
+          "name_pt_br": "Comportamento e adestramento",
+          "name_es": "Comportamiento y adiestramiento",
+          "iab_id": "422",
+          "iab_path_en": "Pets",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "puppies-and-kittens",
+          "name_en": "Puppies and kittens",
+          "name_pt_br": "Filhotes e primeiros cuidados",
+          "name_es": "Perritos y gatitos",
+          "iab_id": "422",
+          "iab_path_en": "Pets",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "pet-adoption",
+          "name_en": "Pet adoption",
+          "name_pt_br": "Adoção de animais",
+          "name_es": "Adopción de mascotas",
+          "iab_id": "428",
+          "iab_path_en": "Pets > Pet Adoptions",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "pet-products",
+          "name_en": "Pet products",
+          "name_pt_br": "Produtos para pets",
+          "name_es": "Productos para mascotas",
+          "iab_id": "431",
+          "iab_path_en": "Pets > Pet Supplies",
+          "iptc_id": "20001168",
+          "iptc_path_en": "economy, business and finance > products and services > consumer goods > pet product and service"
+        },
+        {
+          "slug": "birds-and-small-pets",
+          "name_en": "Birds and small pets",
+          "name_pt_br": "Aves e pequenos animais",
+          "name_es": "Aves y mascotas pequeñas",
+          "iab_id": "423",
+          "iab_path_en": "Pets > Birds",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "fish-and-aquariums",
+          "name_en": "Fish and aquariums",
+          "name_pt_br": "Peixes e aquários",
+          "name_es": "Peces y acuarios",
+          "iab_id": "426",
+          "iab_path_en": "Pets > Fish and Aquariums",
+          "iptc_id": "",
+          "iptc_path_en": ""
+        },
+        {
+          "slug": "pet-health-plans",
+          "name_en": "Pet health plans",
+          "name_pt_br": "Planos de saúde pet",
+          "name_es": "Seguros para mascotas",
+          "iab_id": "403",
+          "iab_path_en": "Personal Finance > Insurance > Pet Insurance",
+          "iptc_id": "20000279",
+          "iptc_path_en": "economy, business and finance > products and services > financial service > insurance"
+        }
+      ]
+    }
+  ]
+}

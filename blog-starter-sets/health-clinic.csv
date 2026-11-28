@@ -1,0 +1,15 @@
+slug,name_en,name_pt_br,name_es,iab_id,iab_path_en,iptc_id,iptc_path_en
+when-to-see-a-doctor,When to seek care,Quando procurar atendimento,Cuándo ir al médico,286,Medical Health,20000486,health > medical profession > medical service
+symptoms-and-conditions,Symptoms and conditions,Sintomas e doenças,Síntomas y enfermedades,287,Medical Health > Diseases and Conditions,20000446,health > disease and condition
+medical-tests,Medical tests,Exames médicos,Exámenes médicos,319,Medical Health > Medical Tests,20000469,health > health treatment and procedure > medical test
+preventive-checkups,Preventive checkups,Check-up e prevenção,Chequeos y prevención,232,Healthy Living > Wellness,,
+heart-health,Heart health,Saúde do coração,Salud del corazón,296,Medical Health > Diseases and Conditions > Heart and Cardiovascular Diseases,20000454,health > disease and condition > heart disease
+diabetes-and-metabolism,Diabetes and metabolism,Diabetes e metabolismo,Diabetes y metabolismo,317,Medical Health > Diseases and Conditions > Diabetes,20000457,health > disease and condition > medical condition
+mental-health,Mental health,Saúde mental,Salud mental,301,Medical Health > Diseases and Conditions > Mental Health,20000458,health > disease and condition > mental health
+womens-health,Women's health,Saúde da mulher,Salud de la mujer,238,Healthy Living > Women's Health,,
+childrens-health,Children's health,Saúde infantil,Salud infantil,224,Healthy Living > Children's Health,20000490,health > medical profession > medical specialization > pediatrics
+senior-health,Senior health,Saúde do idoso,Salud del adulto mayor,230,Healthy Living > Senior Health,,
+vaccines,Vaccines and immunization,Vacinas e imunização,Vacunas e inmunización,322,Medical Health > Vaccines,20000477,health > health treatment and procedure > vaccine
+medications-and-treatment,Medications and treatment,Medicamentos e tratamentos,Medicamentos y tratamientos,320,Medical Health > Pharmaceutical Drugs,20000468,health > health treatment and procedure > prescription drugs
+health-plans-and-costs,Health plans and costs,Convênios e custos,Seguros médicos y costos,399,Personal Finance > Insurance > Health Insurance,20000483,health > health insurance
+medical-specialties,Medical specialties,Especialidades médicas,Especialidades médicas,286,Medical Health,20000487,health > medical profession > medical specialization

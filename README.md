@@ -14,6 +14,9 @@ category research.
 ## Contents
 
 - [Taxonomies](#taxonomies)
+- [Mappings](#mappings)
+- [Blog starter sets](#blog-starter-sets)
+- [Search page](#search-page)
 - [File format](#file-format)
 - [Usage](#usage)
 - [Rebuilding the files](#rebuilding-the-files)
@@ -30,12 +33,36 @@ category research.
 | [`content/iptc-media-topics`](content/iptc-media-topics) | IPTC Media Topics, the news and editorial subject taxonomy | 1,058 active topics | 6 | en-US, pt-BR, es, official (76 gaps filled, flagged) | 2026-09-30 |
 | [`content/iab-content-taxonomy-3.1`](content/iab-content-taxonomy-3.1) | IAB Tech Lab Content Taxonomy 3.1, used for blogs, publishers and ads | 704 | 4 | en official, pt-BR and es translated by this project | 3.1 |
 | [`local/google-business-profile-categories`](local/google-business-profile-categories) | Google Business Profile categories, keyed by `gcid` | 4,047 | flat | en, pt-BR, es (Spain) and es-419 (Latin America) | third-party lists, November 2026 |
+| [`content/google-cloud-natural-language-categories`](content/google-cloud-natural-language-categories) | Google Cloud Natural Language content categories (v2), the classes the API returns for a text | 1,288 nodes | 4 | en official, pt-BR and es translated by this project | v2, November 2026 |
+| [`advertising/google-ads-verticals`](advertising/google-ads-verticals) | Google Ads verticals (product and service categories) | 2,558 | 6 | en official, pt-BR and es translated by this project | November 2026 |
+| [`apps/google-play-categories`](apps/google-play-categories) | Google Play app categories and game genres | 50 | 2 | en, pt-BR, es official | November 2026 |
+| [`classifications/cnae-2.3`](classifications/cnae-2.3) | CNAE 2.3, the Brazilian classification of economic activities (IBGE), from section to subclass | 2,397 | 5 | pt-BR official, en and es translated by this project | 2.3 |
+
+## Mappings
+
+| Folder | From → to | Rows | Source |
+|---|---|---|---|
+| [`mappings/gbp-category-to-schema-org`](mappings/gbp-category-to-schema-org) | Google Business Profile category → schema.org type, with the type path and a confidence level | 4,047 | this project (schema.org v30.1) |
+| [`mappings/shopify-to-google-product-taxonomy`](mappings/shopify-to-google-product-taxonomy) | Shopify category → Google Product Taxonomy category, with the Google path in the three languages | 14,528 | Shopify integration file, release v2026-11 |
+| [`mappings/cnae-to-gbp-category`](mappings/cnae-to-gbp-category) | CNAE subclass → up to three suggested Business Profile categories (rank 1 is the suggested primary) | 1,969 rows for 1,331 subclasses | this project, suggestions only |
+
+Confidence in the mappings made by this project: `high` means a type or category made for that exact business, `medium` a close or parent one, `low` a generic fallback, `none` (CNAE only) no suitable category.
+
+## Blog starter sets
+
+[`blog-starter-sets`](blog-starter-sets) has ready-made blog category lists for 15 business segments (clinics, dental, law, accounting, online stores, agencies, restaurants, real estate, schools, gyms, travel, software, construction, beauty and pet care), 197 categories in all. Each category has its name in the three languages, the IAB 3.1 id and, where it fits, the IPTC id. One CSV per segment and everything together in `sets.json`.
+
+## Search page
+
+`docs/index.html` is a static search page: pick a taxonomy, type a word in any of the three languages and copy the id. Once GitHub Pages is enabled for the `docs/` folder it runs at `https://lucasferrazseo.github.io/Google-Taxonomies-EN-PT-ES/`.
 
 Which one to pick:
 
 - **Blog or news site categories:** IAB 3.1 for a short, commercial-friendly tree; IPTC Media Topics for a deeper editorial tree.
 - **Store or catalog categories:** Google Product Taxonomy if you send feeds to Merchant Center; Shopify if you want the most detailed and current tree.
-- **Local business:** Google Business Profile categories, to choose primary and secondary categories and to compare names across languages.
+- **Local business:** Google Business Profile categories, to choose primary and secondary categories and to compare names across languages; the schema.org mapping gives the `@type` for the business JSON-LD, and the CNAE mapping starts from the activity code of a Brazilian company.
+- **Ads and content classification:** Google Ads verticals and the Cloud Natural Language categories, the classes Google itself uses for audiences and for text.
+- **Apps:** Google Play categories.
 
 ## File format
 
@@ -94,7 +121,11 @@ script more than once.
 
 - The Google Product Taxonomy has not changed since 2021-09-21. Google still accepts it in Merchant Center, but new product types may be missing.
 - Google does not publish an official downloadable list of Business Profile categories. The list here comes from third-party lists (see [NOTICE](NOTICE.md)) and can drift from what Google shows in a given country. Always confirm the category inside Business Profile before choosing it.
-- The pt-BR and es names of the IAB taxonomy, and 76 IPTC labels, are translations made by this project. They are not official.
+- The pt-BR and es names of the IAB taxonomy, the Cloud Natural Language categories and the Google Ads verticals, the en and es names of the CNAE, and 76 IPTC labels are translations made by this project. They are not official.
+- The mappings made by this project (Business Profile to schema.org, CNAE to Business Profile) are editorial suggestions. Check the `confidence` column and the business itself before using them.
+- Not included, with the reason: Google Trends categories (undocumented endpoint only), YouTube video categories (the API policies limit storing the data), an IAB 2.x to 3.1 mapping (not published by IAB Tech Lab) and ISIC Rev.4 / CIIU (the UN terms of use do not allow redistribution).
+- The Cloud Natural Language list is kept as a local copy (`source-v2.txt`) and the Google Play list as `source.csv`, because neither has a stable file to download. They are updated by hand.
+- A monthly workflow (`.github/workflows/rebuild.yml`) rebuilds the files and opens a pull request when a source changes; differences are summarized by `scripts/diff.py`.
 - The same name can appear under two IDs (for example, two Business Profile categories with the same Spanish name). Always join by `id`, never by name.
 - This project is not affiliated with or endorsed by Google, Shopify, IPTC or IAB Tech Lab.
 

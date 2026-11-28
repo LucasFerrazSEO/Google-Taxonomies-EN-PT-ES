@@ -1,0 +1,5154 @@
+{
+ "/Adult": {
+  "pt-BR": "Adulto",
+  "es": "Adulto"
+ },
+ "/Arts & Entertainment": {
+  "pt-BR": "Artes e entretenimento",
+  "es": "Arte y entretenimiento"
+ },
+ "/Arts & Entertainment/Celebrities & Entertainment News": {
+  "pt-BR": "Celebridades e notícias de entretenimento",
+  "es": "Celebridades y noticias de entretenimiento"
+ },
+ "/Arts & Entertainment/Comics & Animation": {
+  "pt-BR": "Quadrinhos e animação",
+  "es": "Cómics y animación"
+ },
+ "/Arts & Entertainment/Comics & Animation/Anime & Manga": {
+  "pt-BR": "Anime e mangá",
+  "es": "Anime y manga"
+ },
+ "/Arts & Entertainment/Comics & Animation/Cartoons": {
+  "pt-BR": "Desenhos animados",
+  "es": "Dibujos animados"
+ },
+ "/Arts & Entertainment/Comics & Animation/Comics": {
+  "pt-BR": "Quadrinhos",
+  "es": "Cómics"
+ },
+ "/Arts & Entertainment/Comics & Animation/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Entertainment Industry": {
+  "pt-BR": "Indústria do entretenimento",
+  "es": "Industria del entretenimiento"
+ },
+ "/Arts & Entertainment/Entertainment Industry/Film & TV Industry": {
+  "pt-BR": "Indústria de cinema e TV",
+  "es": "Industria del cine y la televisión"
+ },
+ "/Arts & Entertainment/Entertainment Industry/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Entertainment Industry/Recording Industry": {
+  "pt-BR": "Indústria fonográfica",
+  "es": "Industria discográfica"
+ },
+ "/Arts & Entertainment/Events & Listings": {
+  "pt-BR": "Eventos e programação",
+  "es": "Eventos y cartelera"
+ },
+ "/Arts & Entertainment/Events & Listings/Bars, Clubs & Nightlife": {
+  "pt-BR": "Bares, baladas e vida noturna",
+  "es": "Bares, clubes y vida nocturna"
+ },
+ "/Arts & Entertainment/Events & Listings/Concerts & Music Festivals": {
+  "pt-BR": "Shows e festivais de música",
+  "es": "Conciertos y festivales de música"
+ },
+ "/Arts & Entertainment/Events & Listings/Event Ticket Sales": {
+  "pt-BR": "Venda de ingressos para eventos",
+  "es": "Venta de entradas para eventos"
+ },
+ "/Arts & Entertainment/Events & Listings/Expos & Conventions": {
+  "pt-BR": "Feiras e convenções",
+  "es": "Ferias y convenciones"
+ },
+ "/Arts & Entertainment/Events & Listings/Film Festivals": {
+  "pt-BR": "Festivais de cinema",
+  "es": "Festivales de cine"
+ },
+ "/Arts & Entertainment/Events & Listings/Food & Beverage Events": {
+  "pt-BR": "Eventos de gastronomia e bebidas",
+  "es": "Eventos de comida y bebida"
+ },
+ "/Arts & Entertainment/Events & Listings/Live Sporting Events": {
+  "pt-BR": "Eventos esportivos ao vivo",
+  "es": "Eventos deportivos en vivo"
+ },
+ "/Arts & Entertainment/Events & Listings/Movie Listings & Theater Showtimes": {
+  "pt-BR": "Programação e horários de cinema",
+  "es": "Cartelera y horarios de cine"
+ },
+ "/Arts & Entertainment/Events & Listings/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Fun & Trivia": {
+  "pt-BR": "Diversão e curiosidades",
+  "es": "Diversión y curiosidades"
+ },
+ "/Arts & Entertainment/Fun & Trivia/Flash-Based Entertainment": {
+  "pt-BR": "Entretenimento em Flash",
+  "es": "Entretenimiento en Flash"
+ },
+ "/Arts & Entertainment/Fun & Trivia/Fun Tests & Silly Surveys": {
+  "pt-BR": "Testes divertidos e enquetes engraçadas",
+  "es": "Tests divertidos y encuestas graciosas"
+ },
+ "/Arts & Entertainment/Fun & Trivia/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Humor": {
+  "pt-BR": "Humor",
+  "es": "Humor"
+ },
+ "/Arts & Entertainment/Humor/Funny Pictures & Videos": {
+  "pt-BR": "Imagens e vídeos engraçados",
+  "es": "Imágenes y videos graciosos"
+ },
+ "/Arts & Entertainment/Humor/Live Comedy": {
+  "pt-BR": "Comédia ao vivo",
+  "es": "Comedia en vivo"
+ },
+ "/Arts & Entertainment/Humor/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Humor/Political Humor": {
+  "pt-BR": "Humor político",
+  "es": "Humor político"
+ },
+ "/Arts & Entertainment/Humor/Spoofs & Satire": {
+  "pt-BR": "Paródias e sátira",
+  "es": "Parodias y sátira"
+ },
+ "/Arts & Entertainment/Movies": {
+  "pt-BR": "Filmes",
+  "es": "Películas"
+ },
+ "/Arts & Entertainment/Movies/Action & Adventure Films": {
+  "pt-BR": "Filmes de ação e aventura",
+  "es": "Películas de acción y aventura"
+ },
+ "/Arts & Entertainment/Movies/Animated Films": {
+  "pt-BR": "Filmes de animação",
+  "es": "Películas animadas"
+ },
+ "/Arts & Entertainment/Movies/Bollywood & South Asian Films": {
+  "pt-BR": "Bollywood e cinema do sul da Ásia",
+  "es": "Bollywood y cine del sur de Asia"
+ },
+ "/Arts & Entertainment/Movies/Classic Films": {
+  "pt-BR": "Filmes clássicos",
+  "es": "Películas clásicas"
+ },
+ "/Arts & Entertainment/Movies/Comedy Films": {
+  "pt-BR": "Filmes de comédia",
+  "es": "Películas de comedia"
+ },
+ "/Arts & Entertainment/Movies/Cult & Indie Films": {
+  "pt-BR": "Filmes cult e independentes",
+  "es": "Películas de culto e independientes"
+ },
+ "/Arts & Entertainment/Movies/DVD & Video Shopping": {
+  "pt-BR": "Compra de DVDs e vídeos",
+  "es": "Compra de DVD y videos"
+ },
+ "/Arts & Entertainment/Movies/Documentary Films": {
+  "pt-BR": "Documentários",
+  "es": "Documentales"
+ },
+ "/Arts & Entertainment/Movies/Drama Films": {
+  "pt-BR": "Filmes de drama",
+  "es": "Películas de drama"
+ },
+ "/Arts & Entertainment/Movies/Family Films": {
+  "pt-BR": "Filmes para a família",
+  "es": "Películas familiares"
+ },
+ "/Arts & Entertainment/Movies/Horror Films": {
+  "pt-BR": "Filmes de terror",
+  "es": "Películas de terror"
+ },
+ "/Arts & Entertainment/Movies/Movie Memorabilia": {
+  "pt-BR": "Colecionáveis de cinema",
+  "es": "Objetos de colección de cine"
+ },
+ "/Arts & Entertainment/Movies/Movie Reference": {
+  "pt-BR": "Referência sobre filmes",
+  "es": "Referencia sobre películas"
+ },
+ "/Arts & Entertainment/Movies/Musical Films": {
+  "pt-BR": "Filmes musicais",
+  "es": "Películas musicales"
+ },
+ "/Arts & Entertainment/Movies/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Movies/Romance Films": {
+  "pt-BR": "Filmes de romance",
+  "es": "Películas románticas"
+ },
+ "/Arts & Entertainment/Movies/Science Fiction & Fantasy Films": {
+  "pt-BR": "Filmes de ficção científica e fantasia",
+  "es": "Películas de ciencia ficción y fantasía"
+ },
+ "/Arts & Entertainment/Movies/Thriller, Crime & Mystery Films": {
+  "pt-BR": "Filmes de suspense, policiais e de mistério",
+  "es": "Películas de suspenso, crimen y misterio"
+ },
+ "/Arts & Entertainment/Music & Audio": {
+  "pt-BR": "Música e áudio",
+  "es": "Música y audio"
+ },
+ "/Arts & Entertainment/Music & Audio/CD & Audio Shopping": {
+  "pt-BR": "Compra de CDs e áudio",
+  "es": "Compra de CD y audio"
+ },
+ "/Arts & Entertainment/Music & Audio/Classical Music": {
+  "pt-BR": "Música clássica",
+  "es": "Música clásica"
+ },
+ "/Arts & Entertainment/Music & Audio/Country Music": {
+  "pt-BR": "Música country",
+  "es": "Música country"
+ },
+ "/Arts & Entertainment/Music & Audio/Dance & Electronic Music": {
+  "pt-BR": "Música dance e eletrônica",
+  "es": "Música dance y electrónica"
+ },
+ "/Arts & Entertainment/Music & Audio/Experimental & Industrial Music": {
+  "pt-BR": "Música experimental e industrial",
+  "es": "Música experimental e industrial"
+ },
+ "/Arts & Entertainment/Music & Audio/Folk & Traditional Music": {
+  "pt-BR": "Música folk e tradicional",
+  "es": "Música folk y tradicional"
+ },
+ "/Arts & Entertainment/Music & Audio/Jazz & Blues": {
+  "pt-BR": "Jazz e blues",
+  "es": "Jazz y blues"
+ },
+ "/Arts & Entertainment/Music & Audio/Music Art & Memorabilia": {
+  "pt-BR": "Arte e colecionáveis musicais",
+  "es": "Arte y objetos de colección musicales"
+ },
+ "/Arts & Entertainment/Music & Audio/Music Education & Instruction": {
+  "pt-BR": "Ensino e aulas de música",
+  "es": "Educación y clases de música"
+ },
+ "/Arts & Entertainment/Music & Audio/Music Equipment & Technology": {
+  "pt-BR": "Equipamentos e tecnologia musical",
+  "es": "Equipos y tecnología musical"
+ },
+ "/Arts & Entertainment/Music & Audio/Music Reference": {
+  "pt-BR": "Referência musical",
+  "es": "Referencia musical"
+ },
+ "/Arts & Entertainment/Music & Audio/Music Streams & Downloads": {
+  "pt-BR": "Streaming e download de música",
+  "es": "Streaming y descargas de música"
+ },
+ "/Arts & Entertainment/Music & Audio/Music Videos": {
+  "pt-BR": "Videoclipes",
+  "es": "Videos musicales"
+ },
+ "/Arts & Entertainment/Music & Audio/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Music & Audio/Podcasts": {
+  "pt-BR": "Podcasts",
+  "es": "Podcasts"
+ },
+ "/Arts & Entertainment/Music & Audio/Pop Music": {
+  "pt-BR": "Música pop",
+  "es": "Música pop"
+ },
+ "/Arts & Entertainment/Music & Audio/Radio": {
+  "pt-BR": "Rádio",
+  "es": "Radio"
+ },
+ "/Arts & Entertainment/Music & Audio/Religious Music": {
+  "pt-BR": "Música religiosa",
+  "es": "Música religiosa"
+ },
+ "/Arts & Entertainment/Music & Audio/Rock Music": {
+  "pt-BR": "Rock",
+  "es": "Rock"
+ },
+ "/Arts & Entertainment/Music & Audio/Soundtracks": {
+  "pt-BR": "Trilhas sonoras",
+  "es": "Bandas sonoras"
+ },
+ "/Arts & Entertainment/Music & Audio/Urban & Hip-Hop": {
+  "pt-BR": "Música urbana e hip-hop",
+  "es": "Música urbana y hip-hop"
+ },
+ "/Arts & Entertainment/Music & Audio/Vocals & Show Tunes": {
+  "pt-BR": "Canto e canções de musicais",
+  "es": "Canto y canciones de musicales"
+ },
+ "/Arts & Entertainment/Music & Audio/World Music": {
+  "pt-BR": "World music",
+  "es": "Música del mundo"
+ },
+ "/Arts & Entertainment/Offbeat": {
+  "pt-BR": "Inusitado",
+  "es": "Insólito"
+ },
+ "/Arts & Entertainment/Offbeat/Occult & Paranormal": {
+  "pt-BR": "Ocultismo e paranormal",
+  "es": "Ocultismo y paranormal"
+ },
+ "/Arts & Entertainment/Offbeat/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Online Media": {
+  "pt-BR": "Mídia online",
+  "es": "Medios en línea"
+ },
+ "/Arts & Entertainment/Online Media/Online Image Galleries": {
+  "pt-BR": "Galerias de imagens online",
+  "es": "Galerías de imágenes en línea"
+ },
+ "/Arts & Entertainment/Online Media/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Online Media/Virtual Tours": {
+  "pt-BR": "Tours virtuais",
+  "es": "Recorridos virtuales"
+ },
+ "/Arts & Entertainment/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Performing Arts": {
+  "pt-BR": "Artes cênicas",
+  "es": "Artes escénicas"
+ },
+ "/Arts & Entertainment/Performing Arts/Acting & Theater": {
+  "pt-BR": "Atuação e teatro",
+  "es": "Actuación y teatro"
+ },
+ "/Arts & Entertainment/Performing Arts/Broadway & Musical Theater": {
+  "pt-BR": "Broadway e teatro musical",
+  "es": "Broadway y teatro musical"
+ },
+ "/Arts & Entertainment/Performing Arts/Circus": {
+  "pt-BR": "Circo",
+  "es": "Circo"
+ },
+ "/Arts & Entertainment/Performing Arts/Dance": {
+  "pt-BR": "Dança",
+  "es": "Danza"
+ },
+ "/Arts & Entertainment/Performing Arts/Magic": {
+  "pt-BR": "Mágica",
+  "es": "Magia"
+ },
+ "/Arts & Entertainment/Performing Arts/Opera": {
+  "pt-BR": "Ópera",
+  "es": "Ópera"
+ },
+ "/Arts & Entertainment/Performing Arts/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/TV & Video": {
+  "pt-BR": "TV e vídeo",
+  "es": "TV y video"
+ },
+ "/Arts & Entertainment/TV & Video/Online Video": {
+  "pt-BR": "Vídeo online",
+  "es": "Video en línea"
+ },
+ "/Arts & Entertainment/TV & Video/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/TV & Video/TV Commercials": {
+  "pt-BR": "Comerciais de TV",
+  "es": "Comerciales de TV"
+ },
+ "/Arts & Entertainment/TV & Video/TV Guides & Reference": {
+  "pt-BR": "Guias e referência de TV",
+  "es": "Guías y referencia de TV"
+ },
+ "/Arts & Entertainment/TV & Video/TV Networks & Stations": {
+  "pt-BR": "Redes e emissoras de TV",
+  "es": "Cadenas y canales de TV"
+ },
+ "/Arts & Entertainment/TV & Video/TV Shows & Programs": {
+  "pt-BR": "Séries e programas de TV",
+  "es": "Series y programas de TV"
+ },
+ "/Arts & Entertainment/Visual Art & Design": {
+  "pt-BR": "Artes visuais e design",
+  "es": "Artes visuales y diseño"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Architecture": {
+  "pt-BR": "Arquitetura",
+  "es": "Arquitectura"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Art Museums & Galleries": {
+  "pt-BR": "Museus e galerias de arte",
+  "es": "Museos y galerías de arte"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Design": {
+  "pt-BR": "Design",
+  "es": "Diseño"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Painting": {
+  "pt-BR": "Pintura",
+  "es": "Pintura"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Photographic & Digital Arts": {
+  "pt-BR": "Fotografia e arte digital",
+  "es": "Fotografía y arte digital"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Sculpture": {
+  "pt-BR": "Escultura",
+  "es": "Escultura"
+ },
+ "/Arts & Entertainment/Visual Art & Design/Visual Arts & Design Education": {
+  "pt-BR": "Ensino de artes visuais e design",
+  "es": "Educación en artes visuales y diseño"
+ },
+ "/Autos & Vehicles": {
+  "pt-BR": "Automóveis e veículos",
+  "es": "Autos y vehículos"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories": {
+  "pt-BR": "Bicicletas e acessórios",
+  "es": "Bicicletas y accesorios"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/BMX Bikes": {
+  "pt-BR": "Bicicletas BMX",
+  "es": "Bicicletas BMX"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Bike Accessories": {
+  "pt-BR": "Acessórios para bicicleta",
+  "es": "Accesorios para bicicleta"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Bike Frames": {
+  "pt-BR": "Quadros de bicicleta",
+  "es": "Cuadros de bicicleta"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Bike Helmets & Protective Gear": {
+  "pt-BR": "Capacetes e equipamentos de proteção para ciclismo",
+  "es": "Cascos y equipo de protección para ciclismo"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Bike Parts & Repair": {
+  "pt-BR": "Peças e conserto de bicicletas",
+  "es": "Repuestos y reparación de bicicletas"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Cruiser Bicycles": {
+  "pt-BR": "Bicicletas cruiser",
+  "es": "Bicicletas cruiser"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Electric Bicycles": {
+  "pt-BR": "Bicicletas elétricas",
+  "es": "Bicicletas eléctricas"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Kids' Bikes": {
+  "pt-BR": "Bicicletas infantis",
+  "es": "Bicicletas para niños"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Mountain Bikes": {
+  "pt-BR": "Mountain bikes",
+  "es": "Bicicletas de montaña"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Bicycles & Accessories/Road Bikes": {
+  "pt-BR": "Bicicletas de estrada",
+  "es": "Bicicletas de ruta"
+ },
+ "/Autos & Vehicles/Boats & Watercraft": {
+  "pt-BR": "Barcos e embarcações",
+  "es": "Barcos y embarcaciones"
+ },
+ "/Autos & Vehicles/Campers & RVs": {
+  "pt-BR": "Trailers e motorhomes",
+  "es": "Campers y casas rodantes"
+ },
+ "/Autos & Vehicles/Classic Vehicles": {
+  "pt-BR": "Veículos clássicos",
+  "es": "Vehículos clásicos"
+ },
+ "/Autos & Vehicles/Commercial Vehicles": {
+  "pt-BR": "Veículos comerciais",
+  "es": "Vehículos comerciales"
+ },
+ "/Autos & Vehicles/Commercial Vehicles/Cargo Trucks & Trailers": {
+  "pt-BR": "Caminhões de carga e reboques",
+  "es": "Camiones de carga y remolques"
+ },
+ "/Autos & Vehicles/Commercial Vehicles/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Custom & Performance Vehicles": {
+  "pt-BR": "Veículos personalizados e de alto desempenho",
+  "es": "Vehículos personalizados y de alto rendimiento"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)": {
+  "pt-BR": "Veículos automotores (por marca)",
+  "es": "Vehículos motorizados (por marca)"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Audi": {
+  "pt-BR": "Audi",
+  "es": "Audi"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/BMW": {
+  "pt-BR": "BMW",
+  "es": "BMW"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Bentley": {
+  "pt-BR": "Bentley",
+  "es": "Bentley"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Buick": {
+  "pt-BR": "Buick",
+  "es": "Buick"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Cadillac": {
+  "pt-BR": "Cadillac",
+  "es": "Cadillac"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Chevrolet": {
+  "pt-BR": "Chevrolet",
+  "es": "Chevrolet"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Chrysler": {
+  "pt-BR": "Chrysler",
+  "es": "Chrysler"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Citroën": {
+  "pt-BR": "Citroën",
+  "es": "Citroën"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Daewoo Motors": {
+  "pt-BR": "Daewoo Motors",
+  "es": "Daewoo Motors"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Dodge": {
+  "pt-BR": "Dodge",
+  "es": "Dodge"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Ferrari": {
+  "pt-BR": "Ferrari",
+  "es": "Ferrari"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Fiat": {
+  "pt-BR": "Fiat",
+  "es": "Fiat"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Ford": {
+  "pt-BR": "Ford",
+  "es": "Ford"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/GMC": {
+  "pt-BR": "GMC",
+  "es": "GMC"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Honda": {
+  "pt-BR": "Honda",
+  "es": "Honda"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Hummer": {
+  "pt-BR": "Hummer",
+  "es": "Hummer"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Hyundai": {
+  "pt-BR": "Hyundai",
+  "es": "Hyundai"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Isuzu": {
+  "pt-BR": "Isuzu",
+  "es": "Isuzu"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Jaguar": {
+  "pt-BR": "Jaguar",
+  "es": "Jaguar"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Jeep": {
+  "pt-BR": "Jeep",
+  "es": "Jeep"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Kia": {
+  "pt-BR": "Kia",
+  "es": "Kia"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Lamborghini": {
+  "pt-BR": "Lamborghini",
+  "es": "Lamborghini"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Land Rover": {
+  "pt-BR": "Land Rover",
+  "es": "Land Rover"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Lincoln": {
+  "pt-BR": "Lincoln",
+  "es": "Lincoln"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Maserati": {
+  "pt-BR": "Maserati",
+  "es": "Maserati"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Mazda": {
+  "pt-BR": "Mazda",
+  "es": "Mazda"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Mercedes-Benz": {
+  "pt-BR": "Mercedes-Benz",
+  "es": "Mercedes-Benz"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Mercury": {
+  "pt-BR": "Mercury",
+  "es": "Mercury"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Mini": {
+  "pt-BR": "Mini",
+  "es": "Mini"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Mitsubishi": {
+  "pt-BR": "Mitsubishi",
+  "es": "Mitsubishi"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Nissan": {
+  "pt-BR": "Nissan",
+  "es": "Nissan"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Peugeot": {
+  "pt-BR": "Peugeot",
+  "es": "Peugeot"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Pontiac": {
+  "pt-BR": "Pontiac",
+  "es": "Pontiac"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Porsche": {
+  "pt-BR": "Porsche",
+  "es": "Porsche"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Ram Trucks": {
+  "pt-BR": "Ram Trucks",
+  "es": "Ram Trucks"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Renault": {
+  "pt-BR": "Renault",
+  "es": "Renault"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Rolls-Royce": {
+  "pt-BR": "Rolls-Royce",
+  "es": "Rolls-Royce"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/SEAT": {
+  "pt-BR": "SEAT",
+  "es": "SEAT"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Saab": {
+  "pt-BR": "Saab",
+  "es": "Saab"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Saturn": {
+  "pt-BR": "Saturn",
+  "es": "Saturn"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Skoda": {
+  "pt-BR": "Skoda",
+  "es": "Skoda"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Subaru": {
+  "pt-BR": "Subaru",
+  "es": "Subaru"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Suzuki": {
+  "pt-BR": "Suzuki",
+  "es": "Suzuki"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Tesla Motors": {
+  "pt-BR": "Tesla Motors",
+  "es": "Tesla Motors"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Toyota": {
+  "pt-BR": "Toyota",
+  "es": "Toyota"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Vauxhall-Opel": {
+  "pt-BR": "Vauxhall-Opel",
+  "es": "Vauxhall-Opel"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Volkswagen": {
+  "pt-BR": "Volkswagen",
+  "es": "Volkswagen"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Brand)/Volvo": {
+  "pt-BR": "Volvo",
+  "es": "Volvo"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)": {
+  "pt-BR": "Veículos automotores (por tipo)",
+  "es": "Vehículos motorizados (por tipo)"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Autonomous Vehicles": {
+  "pt-BR": "Veículos autônomos",
+  "es": "Vehículos autónomos"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Compact Cars": {
+  "pt-BR": "Carros compactos",
+  "es": "Autos compactos"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Convertibles": {
+  "pt-BR": "Conversíveis",
+  "es": "Convertibles"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Coupes": {
+  "pt-BR": "Cupês",
+  "es": "Cupés"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Diesel Vehicles": {
+  "pt-BR": "Veículos a diesel",
+  "es": "Vehículos diésel"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Hatchbacks": {
+  "pt-BR": "Hatches",
+  "es": "Hatchbacks"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Hybrid & Alternative Vehicles": {
+  "pt-BR": "Veículos híbridos e de combustível alternativo",
+  "es": "Vehículos híbridos y de combustible alternativo"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Luxury Vehicles": {
+  "pt-BR": "Veículos de luxo",
+  "es": "Vehículos de lujo"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Microcars & Subcompacts": {
+  "pt-BR": "Microcarros e subcompactos",
+  "es": "Microautos y subcompactos"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Motorcycles": {
+  "pt-BR": "Motocicletas",
+  "es": "Motocicletas"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Off-Road Vehicles": {
+  "pt-BR": "Veículos off-road",
+  "es": "Vehículos todoterreno"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Scooters & Mopeds": {
+  "pt-BR": "Scooters e ciclomotores",
+  "es": "Scooters y ciclomotores"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Sedans": {
+  "pt-BR": "Sedãs",
+  "es": "Sedanes"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Sports Cars": {
+  "pt-BR": "Carros esportivos",
+  "es": "Autos deportivos"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Station Wagons": {
+  "pt-BR": "Peruas",
+  "es": "Camionetas familiares"
+ },
+ "/Autos & Vehicles/Motor Vehicles (By Type)/Trucks, Vans & SUVs": {
+  "pt-BR": "Picapes, vans e SUVs",
+  "es": "Camionetas, furgonetas y SUV"
+ },
+ "/Autos & Vehicles/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Personal Aircraft": {
+  "pt-BR": "Aeronaves particulares",
+  "es": "Aeronaves particulares"
+ },
+ "/Autos & Vehicles/Vehicle Codes & Driving Laws": {
+  "pt-BR": "Códigos e leis de trânsito",
+  "es": "Códigos y leyes de tránsito"
+ },
+ "/Autos & Vehicles/Vehicle Codes & Driving Laws/Drunk Driving Law": {
+  "pt-BR": "Lei seca",
+  "es": "Leyes sobre conducir en estado de ebriedad"
+ },
+ "/Autos & Vehicles/Vehicle Codes & Driving Laws/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Vehicle Codes & Driving Laws/Vehicle Licensing & Registration": {
+  "pt-BR": "Licenciamento e registro de veículos",
+  "es": "Licencias y registro de vehículos"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services": {
+  "pt-BR": "Peças e serviços automotivos",
+  "es": "Repuestos y servicios automotrices"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services/Gas Prices & Vehicle Fueling": {
+  "pt-BR": "Preço de combustível e abastecimento",
+  "es": "Precios de combustible y carga de combustible"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services/Towing & Roadside Assistance": {
+  "pt-BR": "Guincho e assistência na estrada",
+  "es": "Grúas y asistencia en carretera"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services/Vehicle Modification & Tuning": {
+  "pt-BR": "Modificação e tuning de veículos",
+  "es": "Modificación y tuning de vehículos"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services/Vehicle Parts & Accessories": {
+  "pt-BR": "Peças e acessórios automotivos",
+  "es": "Repuestos y accesorios automotrices"
+ },
+ "/Autos & Vehicles/Vehicle Parts & Services/Vehicle Repair & Maintenance": {
+  "pt-BR": "Manutenção e reparo de veículos",
+  "es": "Reparación y mantenimiento de vehículos"
+ },
+ "/Autos & Vehicles/Vehicle Shopping": {
+  "pt-BR": "Compra de veículos",
+  "es": "Compra de vehículos"
+ },
+ "/Autos & Vehicles/Vehicle Shopping/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Autos & Vehicles/Vehicle Shopping/Used Vehicles": {
+  "pt-BR": "Veículos usados",
+  "es": "Vehículos usados"
+ },
+ "/Autos & Vehicles/Vehicle Shopping/Vehicle Dealers & Retailers": {
+  "pt-BR": "Concessionárias e revendas de veículos",
+  "es": "Concesionarios y vendedores de vehículos"
+ },
+ "/Autos & Vehicles/Vehicle Shopping/Vehicle Specs, Reviews & Comparisons": {
+  "pt-BR": "Ficha técnica, avaliações e comparativos de veículos",
+  "es": "Especificaciones, reseñas y comparativas de vehículos"
+ },
+ "/Autos & Vehicles/Vehicle Shows": {
+  "pt-BR": "Salões e exposições de veículos",
+  "es": "Salones y exposiciones de vehículos"
+ },
+ "/Beauty & Fitness": {
+  "pt-BR": "Beleza e fitness",
+  "es": "Belleza y fitness"
+ },
+ "/Beauty & Fitness/Beauty Pageants": {
+  "pt-BR": "Concursos de beleza",
+  "es": "Concursos de belleza"
+ },
+ "/Beauty & Fitness/Beauty Services & Spas": {
+  "pt-BR": "Serviços de beleza e spas",
+  "es": "Servicios de belleza y spas"
+ },
+ "/Beauty & Fitness/Beauty Services & Spas/Cosmetic Procedures": {
+  "pt-BR": "Procedimentos estéticos",
+  "es": "Procedimientos estéticos"
+ },
+ "/Beauty & Fitness/Beauty Services & Spas/Manicures & Pedicures": {
+  "pt-BR": "Manicure e pedicure",
+  "es": "Manicura y pedicura"
+ },
+ "/Beauty & Fitness/Beauty Services & Spas/Massage Therapy": {
+  "pt-BR": "Massoterapia",
+  "es": "Masoterapia"
+ },
+ "/Beauty & Fitness/Beauty Services & Spas/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Beauty & Fitness/Body Art": {
+  "pt-BR": "Arte corporal",
+  "es": "Arte corporal"
+ },
+ "/Beauty & Fitness/Cosmetology & Beauty Professionals": {
+  "pt-BR": "Cosmetologia e profissionais de beleza",
+  "es": "Cosmetología y profesionales de belleza"
+ },
+ "/Beauty & Fitness/Face & Body Care": {
+  "pt-BR": "Cuidados com rosto e corpo",
+  "es": "Cuidado facial y corporal"
+ },
+ "/Beauty & Fitness/Face & Body Care/Clean Beauty": {
+  "pt-BR": "Beleza limpa",
+  "es": "Belleza limpia"
+ },
+ "/Beauty & Fitness/Face & Body Care/Hygiene & Toiletries": {
+  "pt-BR": "Higiene e artigos de toucador",
+  "es": "Higiene y artículos de tocador"
+ },
+ "/Beauty & Fitness/Face & Body Care/Make-Up & Cosmetics": {
+  "pt-BR": "Maquiagem e cosméticos",
+  "es": "Maquillaje y cosméticos"
+ },
+ "/Beauty & Fitness/Face & Body Care/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Beauty & Fitness/Face & Body Care/Perfumes & Fragrances": {
+  "pt-BR": "Perfumes e fragrâncias",
+  "es": "Perfumes y fragancias"
+ },
+ "/Beauty & Fitness/Face & Body Care/Skin & Nail Care": {
+  "pt-BR": "Cuidados com a pele e as unhas",
+  "es": "Cuidado de la piel y las uñas"
+ },
+ "/Beauty & Fitness/Face & Body Care/Sun Care & Tanning Products": {
+  "pt-BR": "Protetores solares e bronzeadores",
+  "es": "Protectores solares y bronceadores"
+ },
+ "/Beauty & Fitness/Face & Body Care/Unwanted Body & Facial Hair Removal": {
+  "pt-BR": "Depilação corporal e facial",
+  "es": "Depilación corporal y facial"
+ },
+ "/Beauty & Fitness/Fashion & Style": {
+  "pt-BR": "Moda e estilo",
+  "es": "Moda y estilo"
+ },
+ "/Beauty & Fitness/Fashion & Style/Fashion Designers & Collections": {
+  "pt-BR": "Estilistas e coleções de moda",
+  "es": "Diseñadores y colecciones de moda"
+ },
+ "/Beauty & Fitness/Fashion & Style/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Beauty & Fitness/Fitness": {
+  "pt-BR": "Fitness",
+  "es": "Fitness"
+ },
+ "/Beauty & Fitness/Fitness/Bodybuilding": {
+  "pt-BR": "Fisiculturismo",
+  "es": "Fisicoculturismo"
+ },
+ "/Beauty & Fitness/Fitness/Fitness Equipment & Accessories": {
+  "pt-BR": "Equipamentos e acessórios de ginástica",
+  "es": "Equipos y accesorios de fitness"
+ },
+ "/Beauty & Fitness/Fitness/Fitness Instruction & Personal Training": {
+  "pt-BR": "Instrução de exercícios e personal trainer",
+  "es": "Instrucción de ejercicio y entrenamiento personal"
+ },
+ "/Beauty & Fitness/Fitness/Gyms & Health Clubs": {
+  "pt-BR": "Academias e clubes de saúde",
+  "es": "Gimnasios y clubes deportivos"
+ },
+ "/Beauty & Fitness/Fitness/High Intensity Interval Training": {
+  "pt-BR": "Treino intervalado de alta intensidade",
+  "es": "Entrenamiento por intervalos de alta intensidad"
+ },
+ "/Beauty & Fitness/Fitness/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Beauty & Fitness/Fitness/Yoga & Pilates": {
+  "pt-BR": "Ioga e pilates",
+  "es": "Yoga y pilates"
+ },
+ "/Beauty & Fitness/Hair Care": {
+  "pt-BR": "Cuidados com os cabelos",
+  "es": "Cuidado del cabello"
+ },
+ "/Beauty & Fitness/Hair Care/Hair Loss": {
+  "pt-BR": "Queda de cabelo",
+  "es": "Caída del cabello"
+ },
+ "/Beauty & Fitness/Hair Care/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Beauty & Fitness/Hair Care/Shampoos & Conditioners": {
+  "pt-BR": "Xampus e condicionadores",
+  "es": "Champús y acondicionadores"
+ },
+ "/Beauty & Fitness/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Beauty & Fitness/Weight Loss": {
+  "pt-BR": "Emagrecimento",
+  "es": "Pérdida de peso"
+ },
+ "/Books & Literature": {
+  "pt-BR": "Livros e literatura",
+  "es": "Libros y literatura"
+ },
+ "/Books & Literature/Audiobooks": {
+  "pt-BR": "Audiolivros",
+  "es": "Audiolibros"
+ },
+ "/Books & Literature/Book Retailers": {
+  "pt-BR": "Livrarias",
+  "es": "Librerías"
+ },
+ "/Books & Literature/Children's Literature": {
+  "pt-BR": "Literatura infantil",
+  "es": "Literatura infantil"
+ },
+ "/Books & Literature/E-Books": {
+  "pt-BR": "E-books",
+  "es": "Libros electrónicos"
+ },
+ "/Books & Literature/Fan Fiction": {
+  "pt-BR": "Fanfic",
+  "es": "Fanfiction"
+ },
+ "/Books & Literature/Literary Classics": {
+  "pt-BR": "Clássicos da literatura",
+  "es": "Clásicos de la literatura"
+ },
+ "/Books & Literature/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Books & Literature/Poetry": {
+  "pt-BR": "Poesia",
+  "es": "Poesía"
+ },
+ "/Books & Literature/Writers Resources": {
+  "pt-BR": "Recursos para escritores",
+  "es": "Recursos para escritores"
+ },
+ "/Business & Industrial": {
+  "pt-BR": "Negócios e indústria",
+  "es": "Negocios e industria"
+ },
+ "/Business & Industrial/Advertising & Marketing": {
+  "pt-BR": "Publicidade e marketing",
+  "es": "Publicidad y marketing"
+ },
+ "/Business & Industrial/Advertising & Marketing/Brand Management": {
+  "pt-BR": "Gestão de marcas",
+  "es": "Gestión de marcas"
+ },
+ "/Business & Industrial/Advertising & Marketing/Marketing": {
+  "pt-BR": "Marketing",
+  "es": "Marketing"
+ },
+ "/Business & Industrial/Advertising & Marketing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Advertising & Marketing/Public Relations": {
+  "pt-BR": "Relações públicas",
+  "es": "Relaciones públicas"
+ },
+ "/Business & Industrial/Advertising & Marketing/Sales": {
+  "pt-BR": "Vendas",
+  "es": "Ventas"
+ },
+ "/Business & Industrial/Advertising & Marketing/Telemarketing": {
+  "pt-BR": "Telemarketing",
+  "es": "Telemarketing"
+ },
+ "/Business & Industrial/Aerospace & Defense": {
+  "pt-BR": "Aeroespacial e defesa",
+  "es": "Aeroespacial y defensa"
+ },
+ "/Business & Industrial/Aerospace & Defense/Aviation Industry": {
+  "pt-BR": "Indústria da aviação",
+  "es": "Industria de la aviación"
+ },
+ "/Business & Industrial/Aerospace & Defense/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Aerospace & Defense/Space Technology": {
+  "pt-BR": "Tecnologia espacial",
+  "es": "Tecnología espacial"
+ },
+ "/Business & Industrial/Agriculture & Forestry": {
+  "pt-BR": "Agricultura e silvicultura",
+  "es": "Agricultura y silvicultura"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Agricultural Equipment": {
+  "pt-BR": "Máquinas e equipamentos agrícolas",
+  "es": "Maquinaria y equipos agrícolas"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Aquaculture": {
+  "pt-BR": "Aquicultura",
+  "es": "Acuicultura"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Crops & Seed": {
+  "pt-BR": "Culturas agrícolas e sementes",
+  "es": "Cultivos y semillas"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Farms & Ranches": {
+  "pt-BR": "Fazendas e sítios",
+  "es": "Granjas y ranchos"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Forestry": {
+  "pt-BR": "Silvicultura",
+  "es": "Silvicultura"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Livestock": {
+  "pt-BR": "Pecuária",
+  "es": "Ganadería"
+ },
+ "/Business & Industrial/Agriculture & Forestry/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Automotive Industry": {
+  "pt-BR": "Indústria automotiva",
+  "es": "Industria automotriz"
+ },
+ "/Business & Industrial/Business Education": {
+  "pt-BR": "Educação empresarial",
+  "es": "Formación empresarial"
+ },
+ "/Business & Industrial/Business Finance": {
+  "pt-BR": "Finanças empresariais",
+  "es": "Finanzas empresariales"
+ },
+ "/Business & Industrial/Business Finance/Commercial Lending": {
+  "pt-BR": "Crédito empresarial",
+  "es": "Créditos comerciales"
+ },
+ "/Business & Industrial/Business Finance/Investment Banking": {
+  "pt-BR": "Banco de investimento",
+  "es": "Banca de inversión"
+ },
+ "/Business & Industrial/Business Finance/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Business Finance/Risk Management": {
+  "pt-BR": "Gestão de riscos",
+  "es": "Gestión de riesgos"
+ },
+ "/Business & Industrial/Business Finance/Venture Capital": {
+  "pt-BR": "Capital de risco",
+  "es": "Capital de riesgo"
+ },
+ "/Business & Industrial/Business Operations": {
+  "pt-BR": "Operações empresariais",
+  "es": "Operaciones empresariales"
+ },
+ "/Business & Industrial/Business Operations/Business Plans & Presentations": {
+  "pt-BR": "Planos de negócios e apresentações",
+  "es": "Planes de negocios y presentaciones"
+ },
+ "/Business & Industrial/Business Operations/Flexible Work Arrangements": {
+  "pt-BR": "Modelos de trabalho flexível",
+  "es": "Modalidades de trabajo flexible"
+ },
+ "/Business & Industrial/Business Operations/Human Resources": {
+  "pt-BR": "Recursos humanos",
+  "es": "Recursos humanos"
+ },
+ "/Business & Industrial/Business Operations/Management": {
+  "pt-BR": "Gestão",
+  "es": "Gestión"
+ },
+ "/Business & Industrial/Business Operations/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Business Services": {
+  "pt-BR": "Serviços empresariais",
+  "es": "Servicios empresariales"
+ },
+ "/Business & Industrial/Business Services/Commercial Distribution": {
+  "pt-BR": "Distribuição comercial",
+  "es": "Distribución comercial"
+ },
+ "/Business & Industrial/Business Services/Consulting": {
+  "pt-BR": "Consultoria",
+  "es": "Consultoría"
+ },
+ "/Business & Industrial/Business Services/Corporate Events": {
+  "pt-BR": "Eventos corporativos",
+  "es": "Eventos corporativos"
+ },
+ "/Business & Industrial/Business Services/E-Commerce Services": {
+  "pt-BR": "Serviços de e-commerce",
+  "es": "Servicios de comercio electrónico"
+ },
+ "/Business & Industrial/Business Services/Fire & Security Services": {
+  "pt-BR": "Serviços de segurança e combate a incêndio",
+  "es": "Servicios de seguridad y protección contra incendios"
+ },
+ "/Business & Industrial/Business Services/Knowledge Management": {
+  "pt-BR": "Gestão do conhecimento",
+  "es": "Gestión del conocimiento"
+ },
+ "/Business & Industrial/Business Services/Office Services": {
+  "pt-BR": "Serviços de escritório",
+  "es": "Servicios de oficina"
+ },
+ "/Business & Industrial/Business Services/Office Supplies": {
+  "pt-BR": "Material de escritório",
+  "es": "Artículos de oficina"
+ },
+ "/Business & Industrial/Business Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Business Services/Outsourcing": {
+  "pt-BR": "Terceirização",
+  "es": "Tercerización"
+ },
+ "/Business & Industrial/Business Services/Physical Asset Management": {
+  "pt-BR": "Gestão de ativos físicos",
+  "es": "Gestión de activos físicos"
+ },
+ "/Business & Industrial/Business Services/Quality Control & Tracking": {
+  "pt-BR": "Controle de qualidade e rastreamento",
+  "es": "Control de calidad y seguimiento"
+ },
+ "/Business & Industrial/Business Services/Shared Workspaces": {
+  "pt-BR": "Espaços de coworking",
+  "es": "Espacios de coworking"
+ },
+ "/Business & Industrial/Business Services/Signage": {
+  "pt-BR": "Sinalização e letreiros",
+  "es": "Señalización y letreros"
+ },
+ "/Business & Industrial/Business Services/Warehousing": {
+  "pt-BR": "Armazenagem",
+  "es": "Almacenamiento"
+ },
+ "/Business & Industrial/Business Services/Writing & Editing Services": {
+  "pt-BR": "Serviços de redação e revisão",
+  "es": "Servicios de redacción y edición"
+ },
+ "/Business & Industrial/Chemicals Industry": {
+  "pt-BR": "Indústria química",
+  "es": "Industria química"
+ },
+ "/Business & Industrial/Chemicals Industry/Agrochemicals": {
+  "pt-BR": "Agroquímicos",
+  "es": "Agroquímicos"
+ },
+ "/Business & Industrial/Chemicals Industry/Cleaning Agents": {
+  "pt-BR": "Produtos de limpeza",
+  "es": "Productos de limpieza"
+ },
+ "/Business & Industrial/Chemicals Industry/Coatings & Adhesives": {
+  "pt-BR": "Revestimentos e adesivos",
+  "es": "Recubrimientos y adhesivos"
+ },
+ "/Business & Industrial/Chemicals Industry/Dyes & Pigments": {
+  "pt-BR": "Corantes e pigmentos",
+  "es": "Colorantes y pigmentos"
+ },
+ "/Business & Industrial/Chemicals Industry/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Chemicals Industry/Plastics & Polymers": {
+  "pt-BR": "Plásticos e polímeros",
+  "es": "Plásticos y polímeros"
+ },
+ "/Business & Industrial/Construction & Maintenance": {
+  "pt-BR": "Construção e manutenção",
+  "es": "Construcción y mantenimiento"
+ },
+ "/Business & Industrial/Construction & Maintenance/Building Materials & Supplies": {
+  "pt-BR": "Materiais de construção",
+  "es": "Materiales de construcción"
+ },
+ "/Business & Industrial/Construction & Maintenance/Civil Engineering": {
+  "pt-BR": "Engenharia civil",
+  "es": "Ingeniería civil"
+ },
+ "/Business & Industrial/Construction & Maintenance/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Energy & Utilities": {
+  "pt-BR": "Energia e serviços públicos",
+  "es": "Energía y servicios públicos"
+ },
+ "/Business & Industrial/Energy & Utilities/Electricity": {
+  "pt-BR": "Eletricidade",
+  "es": "Electricidad"
+ },
+ "/Business & Industrial/Energy & Utilities/Nuclear Energy": {
+  "pt-BR": "Energia nuclear",
+  "es": "Energía nuclear"
+ },
+ "/Business & Industrial/Energy & Utilities/Oil & Gas": {
+  "pt-BR": "Petróleo e gás",
+  "es": "Petróleo y gas"
+ },
+ "/Business & Industrial/Energy & Utilities/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Energy & Utilities/Renewable & Alternative Energy": {
+  "pt-BR": "Energias renováveis e alternativas",
+  "es": "Energías renovables y alternativas"
+ },
+ "/Business & Industrial/Energy & Utilities/Waste Management": {
+  "pt-BR": "Gestão de resíduos",
+  "es": "Gestión de residuos"
+ },
+ "/Business & Industrial/Hospitality Industry": {
+  "pt-BR": "Hotelaria e turismo",
+  "es": "Industria hotelera"
+ },
+ "/Business & Industrial/Hospitality Industry/Event Planning": {
+  "pt-BR": "Organização de eventos",
+  "es": "Organización de eventos"
+ },
+ "/Business & Industrial/Hospitality Industry/Event Venue Rentals": {
+  "pt-BR": "Aluguel de espaços para eventos",
+  "es": "Alquiler de salones para eventos"
+ },
+ "/Business & Industrial/Hospitality Industry/Food Service": {
+  "pt-BR": "Food service",
+  "es": "Servicios de alimentación"
+ },
+ "/Business & Industrial/Hospitality Industry/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment": {
+  "pt-BR": "Materiais e equipamentos industriais",
+  "es": "Materiales y equipos industriales"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment/Fluid Handling": {
+  "pt-BR": "Manuseio de fluidos",
+  "es": "Manejo de fluidos"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment/Generators": {
+  "pt-BR": "Geradores",
+  "es": "Generadores"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment/Heavy Machinery": {
+  "pt-BR": "Máquinas pesadas",
+  "es": "Maquinaria pesada"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment/Industrial Handling & Processing Equipment": {
+  "pt-BR": "Equipamentos industriais de movimentação e processamento",
+  "es": "Equipos industriales de manipulación y procesamiento"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment/Industrial Measurement & Control Equipment": {
+  "pt-BR": "Equipamentos industriais de medição e controle",
+  "es": "Equipos industriales de medición y control"
+ },
+ "/Business & Industrial/Industrial Materials & Equipment/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Manufacturing": {
+  "pt-BR": "Manufatura",
+  "es": "Manufactura"
+ },
+ "/Business & Industrial/Manufacturing/Factory Automation": {
+  "pt-BR": "Automação industrial",
+  "es": "Automatización industrial"
+ },
+ "/Business & Industrial/Manufacturing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Metals & Mining": {
+  "pt-BR": "Metais e mineração",
+  "es": "Metales y minería"
+ },
+ "/Business & Industrial/Metals & Mining/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Metals & Mining/Precious Metals": {
+  "pt-BR": "Metais preciosos",
+  "es": "Metales preciosos"
+ },
+ "/Business & Industrial/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Pharmaceuticals & Biotech": {
+  "pt-BR": "Farmacêutica e biotecnologia",
+  "es": "Farmacéutica y biotecnología"
+ },
+ "/Business & Industrial/Printing & Publishing": {
+  "pt-BR": "Gráfica e editorial",
+  "es": "Impresión y publicaciones"
+ },
+ "/Business & Industrial/Printing & Publishing/Document & Printing Services": {
+  "pt-BR": "Serviços de impressão e documentos",
+  "es": "Servicios de impresión y documentos"
+ },
+ "/Business & Industrial/Printing & Publishing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Retail Trade": {
+  "pt-BR": "Comércio varejista",
+  "es": "Comercio minorista"
+ },
+ "/Business & Industrial/Retail Trade/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Retail Trade/Retail Equipment & Technology": {
+  "pt-BR": "Equipamentos e tecnologia para varejo",
+  "es": "Equipos y tecnología para minoristas"
+ },
+ "/Business & Industrial/Shipping & Logistics": {
+  "pt-BR": "Transporte e logística",
+  "es": "Envíos y logística"
+ },
+ "/Business & Industrial/Shipping & Logistics/Freight Transport": {
+  "pt-BR": "Transporte de cargas",
+  "es": "Transporte de carga"
+ },
+ "/Business & Industrial/Shipping & Logistics/Freight Transport/Maritime Transport": {
+  "pt-BR": "Transporte marítimo",
+  "es": "Transporte marítimo"
+ },
+ "/Business & Industrial/Shipping & Logistics/Freight Transport/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Shipping & Logistics/Freight Transport/Rail Freight": {
+  "pt-BR": "Transporte ferroviário de cargas",
+  "es": "Transporte ferroviario de carga"
+ },
+ "/Business & Industrial/Shipping & Logistics/Import & Export": {
+  "pt-BR": "Importação e exportação",
+  "es": "Importación y exportación"
+ },
+ "/Business & Industrial/Shipping & Logistics/Mail & Package Delivery": {
+  "pt-BR": "Correio e entrega de encomendas",
+  "es": "Correo y entrega de paquetes"
+ },
+ "/Business & Industrial/Shipping & Logistics/Moving & Relocation": {
+  "pt-BR": "Mudanças",
+  "es": "Mudanzas"
+ },
+ "/Business & Industrial/Shipping & Logistics/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Shipping & Logistics/Packaging": {
+  "pt-BR": "Embalagens",
+  "es": "Embalajes"
+ },
+ "/Business & Industrial/Shipping & Logistics/Self Storage": {
+  "pt-BR": "Self storage",
+  "es": "Guardamuebles y bodegas de autoalmacenaje"
+ },
+ "/Business & Industrial/Small Business": {
+  "pt-BR": "Pequenas empresas",
+  "es": "Pequeñas empresas"
+ },
+ "/Business & Industrial/Small Business/Business Formation": {
+  "pt-BR": "Abertura de empresas",
+  "es": "Constitución de empresas"
+ },
+ "/Business & Industrial/Small Business/Home Office": {
+  "pt-BR": "Home office",
+  "es": "Oficina en casa"
+ },
+ "/Business & Industrial/Small Business/MLM & Business Opportunities": {
+  "pt-BR": "Marketing multinível e oportunidades de negócio",
+  "es": "Marketing multinivel y oportunidades de negocio"
+ },
+ "/Business & Industrial/Small Business/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Business & Industrial/Textiles & Nonwovens": {
+  "pt-BR": "Têxteis e não tecidos",
+  "es": "Textiles y no tejidos"
+ },
+ "/Computers & Electronics": {
+  "pt-BR": "Computadores e eletrônicos",
+  "es": "Computadoras y electrónica"
+ },
+ "/Computers & Electronics/CAD & CAM": {
+  "pt-BR": "CAD e CAM",
+  "es": "CAD y CAM"
+ },
+ "/Computers & Electronics/Computer Hardware": {
+  "pt-BR": "Hardware de computador",
+  "es": "Hardware de computadoras"
+ },
+ "/Computers & Electronics/Computer Hardware/Computer Components": {
+  "pt-BR": "Componentes de computador",
+  "es": "Componentes de computadoras"
+ },
+ "/Computers & Electronics/Computer Hardware/Computer Drives & Storage": {
+  "pt-BR": "Unidades e armazenamento de dados",
+  "es": "Unidades y almacenamiento de datos"
+ },
+ "/Computers & Electronics/Computer Hardware/Computer Peripherals": {
+  "pt-BR": "Periféricos de computador",
+  "es": "Periféricos de computadoras"
+ },
+ "/Computers & Electronics/Computer Hardware/Computer Servers": {
+  "pt-BR": "Servidores",
+  "es": "Servidores"
+ },
+ "/Computers & Electronics/Computer Hardware/Desktop Computers": {
+  "pt-BR": "Computadores de mesa",
+  "es": "Computadoras de escritorio"
+ },
+ "/Computers & Electronics/Computer Hardware/Hardware Modding & Tuning": {
+  "pt-BR": "Modding e tuning de hardware",
+  "es": "Modding y tuning de hardware"
+ },
+ "/Computers & Electronics/Computer Hardware/Laptops & Notebooks": {
+  "pt-BR": "Notebooks e laptops",
+  "es": "Laptops y notebooks"
+ },
+ "/Computers & Electronics/Computer Hardware/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Computer Security": {
+  "pt-BR": "Segurança da informação",
+  "es": "Seguridad informática"
+ },
+ "/Computers & Electronics/Computer Security/Antivirus & Malware": {
+  "pt-BR": "Antivírus e malware",
+  "es": "Antivirus y malware"
+ },
+ "/Computers & Electronics/Computer Security/Hacking & Cracking": {
+  "pt-BR": "Hacking e cracking",
+  "es": "Hacking y cracking"
+ },
+ "/Computers & Electronics/Computer Security/Network Security": {
+  "pt-BR": "Segurança de redes",
+  "es": "Seguridad de redes"
+ },
+ "/Computers & Electronics/Computer Security/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Consumer Electronics": {
+  "pt-BR": "Eletrônicos de consumo",
+  "es": "Electrónica de consumo"
+ },
+ "/Computers & Electronics/Consumer Electronics/Audio Equipment": {
+  "pt-BR": "Equipamentos de áudio",
+  "es": "Equipos de audio"
+ },
+ "/Computers & Electronics/Consumer Electronics/Camera & Photo Equipment": {
+  "pt-BR": "Câmeras e equipamentos fotográficos",
+  "es": "Cámaras y equipos fotográficos"
+ },
+ "/Computers & Electronics/Consumer Electronics/Car Electronics": {
+  "pt-BR": "Eletrônicos automotivos",
+  "es": "Electrónica para autos"
+ },
+ "/Computers & Electronics/Consumer Electronics/Drones & RC Aircraft": {
+  "pt-BR": "Drones e aeromodelos",
+  "es": "Drones y aeromodelos"
+ },
+ "/Computers & Electronics/Consumer Electronics/Electronic Accessories": {
+  "pt-BR": "Acessórios eletrônicos",
+  "es": "Accesorios electrónicos"
+ },
+ "/Computers & Electronics/Consumer Electronics/GPS & Navigation": {
+  "pt-BR": "GPS e navegação",
+  "es": "GPS y navegación"
+ },
+ "/Computers & Electronics/Consumer Electronics/Gadgets & Portable Electronics": {
+  "pt-BR": "Gadgets e eletrônicos portáteis",
+  "es": "Gadgets y electrónica portátil"
+ },
+ "/Computers & Electronics/Consumer Electronics/Game Systems & Consoles": {
+  "pt-BR": "Videogames e consoles",
+  "es": "Sistemas de juego y consolas"
+ },
+ "/Computers & Electronics/Consumer Electronics/Home Automation": {
+  "pt-BR": "Automação residencial",
+  "es": "Domótica"
+ },
+ "/Computers & Electronics/Consumer Electronics/Media Streaming Devices": {
+  "pt-BR": "Dispositivos de streaming",
+  "es": "Dispositivos de streaming"
+ },
+ "/Computers & Electronics/Consumer Electronics/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Consumer Electronics/TV & Video Equipment": {
+  "pt-BR": "Equipamentos de TV e vídeo",
+  "es": "Equipos de TV y video"
+ },
+ "/Computers & Electronics/Consumer Electronics/Virtual Reality Devices": {
+  "pt-BR": "Dispositivos de realidade virtual",
+  "es": "Dispositivos de realidad virtual"
+ },
+ "/Computers & Electronics/Electronics & Electrical": {
+  "pt-BR": "Eletrônica e elétrica",
+  "es": "Electrónica y electricidad"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Data Sheets & Electronics Reference": {
+  "pt-BR": "Datasheets e referência de eletrônica",
+  "es": "Hojas de datos y referencia de electrónica"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Electrical Test & Measurement": {
+  "pt-BR": "Testes e medições elétricas",
+  "es": "Pruebas y mediciones eléctricas"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Electromechanical Devices": {
+  "pt-BR": "Dispositivos eletromecânicos",
+  "es": "Dispositivos electromecánicos"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Electronic Components": {
+  "pt-BR": "Componentes eletrônicos",
+  "es": "Componentes electrónicos"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Optoelectronics & Fiber": {
+  "pt-BR": "Optoeletrônica e fibra óptica",
+  "es": "Optoelectrónica y fibra óptica"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Electronics & Electrical/Power Supplies": {
+  "pt-BR": "Fontes de alimentação",
+  "es": "Fuentes de alimentación"
+ },
+ "/Computers & Electronics/Enterprise Technology": {
+  "pt-BR": "Tecnologia corporativa",
+  "es": "Tecnología empresarial"
+ },
+ "/Computers & Electronics/Enterprise Technology/Customer Relationship Management (CRM)": {
+  "pt-BR": "Gestão de relacionamento com o cliente (CRM)",
+  "es": "Gestión de relaciones con clientes (CRM)"
+ },
+ "/Computers & Electronics/Enterprise Technology/Data Management": {
+  "pt-BR": "Gestão de dados",
+  "es": "Gestión de datos"
+ },
+ "/Computers & Electronics/Enterprise Technology/Enterprise Resource Planning (ERP)": {
+  "pt-BR": "Planejamento de recursos empresariais (ERP)",
+  "es": "Planificación de recursos empresariales (ERP)"
+ },
+ "/Computers & Electronics/Enterprise Technology/Helpdesk & Customer Support Systems": {
+  "pt-BR": "Sistemas de help desk e suporte ao cliente",
+  "es": "Sistemas de mesa de ayuda y atención al cliente"
+ },
+ "/Computers & Electronics/Enterprise Technology/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Networking": {
+  "pt-BR": "Redes",
+  "es": "Redes"
+ },
+ "/Computers & Electronics/Networking/Data Formats & Protocols": {
+  "pt-BR": "Formatos de dados e protocolos",
+  "es": "Formatos de datos y protocolos"
+ },
+ "/Computers & Electronics/Networking/Distributed & Cloud Computing": {
+  "pt-BR": "Computação distribuída e em nuvem",
+  "es": "Computación distribuida y en la nube"
+ },
+ "/Computers & Electronics/Networking/Network Monitoring & Management": {
+  "pt-BR": "Monitoramento e gerenciamento de redes",
+  "es": "Monitoreo y administración de redes"
+ },
+ "/Computers & Electronics/Networking/Networking Equipment": {
+  "pt-BR": "Equipamentos de rede",
+  "es": "Equipos de redes"
+ },
+ "/Computers & Electronics/Networking/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Networking/VPN & Remote Access": {
+  "pt-BR": "VPN e acesso remoto",
+  "es": "VPN y acceso remoto"
+ },
+ "/Computers & Electronics/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Programming": {
+  "pt-BR": "Programação",
+  "es": "Programación"
+ },
+ "/Computers & Electronics/Programming/C & C++": {
+  "pt-BR": "C e C++",
+  "es": "C y C++"
+ },
+ "/Computers & Electronics/Programming/Development Tools": {
+  "pt-BR": "Ferramentas de desenvolvimento",
+  "es": "Herramientas de desarrollo"
+ },
+ "/Computers & Electronics/Programming/Java (Programming Language)": {
+  "pt-BR": "Java (linguagem de programação)",
+  "es": "Java (lenguaje de programación)"
+ },
+ "/Computers & Electronics/Programming/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Programming/Scripting Languages": {
+  "pt-BR": "Linguagens de script",
+  "es": "Lenguajes de scripting"
+ },
+ "/Computers & Electronics/Programming/Windows & .NET": {
+  "pt-BR": "Windows e .NET",
+  "es": "Windows y .NET"
+ },
+ "/Computers & Electronics/Software": {
+  "pt-BR": "Software",
+  "es": "Software"
+ },
+ "/Computers & Electronics/Software/Business & Productivity Software": {
+  "pt-BR": "Software empresarial e de produtividade",
+  "es": "Software empresarial y de productividad"
+ },
+ "/Computers & Electronics/Software/Device Drivers": {
+  "pt-BR": "Drivers de dispositivos",
+  "es": "Controladores de dispositivos"
+ },
+ "/Computers & Electronics/Software/Educational Software": {
+  "pt-BR": "Software educacional",
+  "es": "Software educativo"
+ },
+ "/Computers & Electronics/Software/Freeware & Shareware": {
+  "pt-BR": "Freeware e shareware",
+  "es": "Freeware y shareware"
+ },
+ "/Computers & Electronics/Software/Intelligent Personal Assistants": {
+  "pt-BR": "Assistentes pessoais inteligentes",
+  "es": "Asistentes personales inteligentes"
+ },
+ "/Computers & Electronics/Software/Internet Software": {
+  "pt-BR": "Software para internet",
+  "es": "Software para internet"
+ },
+ "/Computers & Electronics/Software/Monitoring Software": {
+  "pt-BR": "Software de monitoramento",
+  "es": "Software de monitoreo"
+ },
+ "/Computers & Electronics/Software/Multimedia Software": {
+  "pt-BR": "Software multimídia",
+  "es": "Software multimedia"
+ },
+ "/Computers & Electronics/Software/Open Source": {
+  "pt-BR": "Código aberto",
+  "es": "Código abierto"
+ },
+ "/Computers & Electronics/Software/Operating Systems": {
+  "pt-BR": "Sistemas operacionais",
+  "es": "Sistemas operativos"
+ },
+ "/Computers & Electronics/Software/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Computers & Electronics/Software/Software Utilities": {
+  "pt-BR": "Utilitários",
+  "es": "Utilidades de software"
+ },
+ "/Finance": {
+  "pt-BR": "Finanças",
+  "es": "Finanzas"
+ },
+ "/Finance/Accounting & Auditing": {
+  "pt-BR": "Contabilidade e auditoria",
+  "es": "Contabilidad y auditoría"
+ },
+ "/Finance/Accounting & Auditing/Billing & Invoicing": {
+  "pt-BR": "Cobrança e faturamento",
+  "es": "Facturación y cobranza"
+ },
+ "/Finance/Accounting & Auditing/Bookkeeping": {
+  "pt-BR": "Escrituração contábil",
+  "es": "Teneduría de libros"
+ },
+ "/Finance/Accounting & Auditing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Accounting & Auditing/Tax Preparation & Planning": {
+  "pt-BR": "Declaração e planejamento tributário",
+  "es": "Preparación y planificación de impuestos"
+ },
+ "/Finance/Banking": {
+  "pt-BR": "Bancos",
+  "es": "Banca"
+ },
+ "/Finance/Banking/ATMs & Branch Locations": {
+  "pt-BR": "Caixas eletrônicos e agências",
+  "es": "Cajeros automáticos y sucursales"
+ },
+ "/Finance/Banking/Debit & Checking Services": {
+  "pt-BR": "Conta corrente e débito",
+  "es": "Cuentas corrientes y débito"
+ },
+ "/Finance/Banking/Mobile Payments & Digital Wallets": {
+  "pt-BR": "Pagamentos móveis e carteiras digitais",
+  "es": "Pagos móviles y billeteras digitales"
+ },
+ "/Finance/Banking/Money Transfer & Wire Services": {
+  "pt-BR": "Transferências de dinheiro e remessas",
+  "es": "Transferencias de dinero y giros"
+ },
+ "/Finance/Banking/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Banking/Savings Accounts": {
+  "pt-BR": "Contas poupança",
+  "es": "Cuentas de ahorro"
+ },
+ "/Finance/Credit & Lending": {
+  "pt-BR": "Crédito e empréstimos",
+  "es": "Crédito y préstamos"
+ },
+ "/Finance/Credit & Lending/Credit Cards": {
+  "pt-BR": "Cartões de crédito",
+  "es": "Tarjetas de crédito"
+ },
+ "/Finance/Credit & Lending/Credit Reporting & Monitoring": {
+  "pt-BR": "Score e monitoramento de crédito",
+  "es": "Historial y monitoreo de crédito"
+ },
+ "/Finance/Credit & Lending/Debt Collection & Repossession": {
+  "pt-BR": "Cobrança de dívidas e retomada de bens",
+  "es": "Cobranza de deudas y embargos"
+ },
+ "/Finance/Credit & Lending/Debt Management": {
+  "pt-BR": "Gestão de dívidas",
+  "es": "Gestión de deudas"
+ },
+ "/Finance/Credit & Lending/Loans": {
+  "pt-BR": "Empréstimos",
+  "es": "Préstamos"
+ },
+ "/Finance/Credit & Lending/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Crowdfunding": {
+  "pt-BR": "Financiamento coletivo",
+  "es": "Financiamiento colectivo"
+ },
+ "/Finance/Financial Planning & Management": {
+  "pt-BR": "Planejamento e gestão financeira",
+  "es": "Planificación y gestión financiera"
+ },
+ "/Finance/Financial Planning & Management/Asset & Portfolio Management": {
+  "pt-BR": "Gestão de ativos e carteiras",
+  "es": "Gestión de activos y carteras"
+ },
+ "/Finance/Financial Planning & Management/Inheritance & Estate Planning": {
+  "pt-BR": "Herança e planejamento sucessório",
+  "es": "Herencias y planificación patrimonial"
+ },
+ "/Finance/Financial Planning & Management/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Financial Planning & Management/Retirement & Pension": {
+  "pt-BR": "Aposentadoria e previdência",
+  "es": "Jubilación y pensiones"
+ },
+ "/Finance/Grants, Scholarships & Financial Aid": {
+  "pt-BR": "Subsídios, bolsas e auxílio financeiro",
+  "es": "Subvenciones, becas y ayuda financiera"
+ },
+ "/Finance/Grants, Scholarships & Financial Aid/Government Grants": {
+  "pt-BR": "Subsídios do governo",
+  "es": "Subvenciones gubernamentales"
+ },
+ "/Finance/Grants, Scholarships & Financial Aid/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Grants, Scholarships & Financial Aid/Study Grants & Scholarships": {
+  "pt-BR": "Bolsas de estudo",
+  "es": "Becas de estudio"
+ },
+ "/Finance/Insurance": {
+  "pt-BR": "Seguros",
+  "es": "Seguros"
+ },
+ "/Finance/Insurance/Health Insurance": {
+  "pt-BR": "Planos de saúde",
+  "es": "Seguros de salud"
+ },
+ "/Finance/Insurance/Home Insurance": {
+  "pt-BR": "Seguro residencial",
+  "es": "Seguro de hogar"
+ },
+ "/Finance/Insurance/Life Insurance": {
+  "pt-BR": "Seguro de vida",
+  "es": "Seguro de vida"
+ },
+ "/Finance/Insurance/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Insurance/Travel Insurance": {
+  "pt-BR": "Seguro viagem",
+  "es": "Seguro de viaje"
+ },
+ "/Finance/Insurance/Vehicle Insurance": {
+  "pt-BR": "Seguro de veículos",
+  "es": "Seguro de vehículos"
+ },
+ "/Finance/Investing": {
+  "pt-BR": "Investimentos",
+  "es": "Inversiones"
+ },
+ "/Finance/Investing/Brokerages & Day Trading": {
+  "pt-BR": "Corretoras e day trade",
+  "es": "Corredurías y day trading"
+ },
+ "/Finance/Investing/Commodities & Futures Trading": {
+  "pt-BR": "Commodities e mercado futuro",
+  "es": "Materias primas y mercado de futuros"
+ },
+ "/Finance/Investing/Currencies & Foreign Exchange": {
+  "pt-BR": "Moedas e câmbio",
+  "es": "Divisas y mercado cambiario"
+ },
+ "/Finance/Investing/Derivatives": {
+  "pt-BR": "Derivativos",
+  "es": "Derivados"
+ },
+ "/Finance/Investing/Funds": {
+  "pt-BR": "Fundos de investimento",
+  "es": "Fondos de inversión"
+ },
+ "/Finance/Investing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Finance/Investing/Real Estate Investment Trusts": {
+  "pt-BR": "Fundos imobiliários",
+  "es": "Fideicomisos de inversión inmobiliaria"
+ },
+ "/Finance/Investing/Socially Responsible Investing": {
+  "pt-BR": "Investimento socialmente responsável",
+  "es": "Inversión socialmente responsable"
+ },
+ "/Finance/Investing/Stocks & Bonds": {
+  "pt-BR": "Ações e títulos",
+  "es": "Acciones y bonos"
+ },
+ "/Finance/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink": {
+  "pt-BR": "Comidas e bebidas",
+  "es": "Comida y bebida"
+ },
+ "/Food & Drink/Beverages": {
+  "pt-BR": "Bebidas",
+  "es": "Bebidas"
+ },
+ "/Food & Drink/Beverages/Alcohol-Free Beverages": {
+  "pt-BR": "Bebidas sem álcool",
+  "es": "Bebidas sin alcohol"
+ },
+ "/Food & Drink/Beverages/Alcoholic Beverages": {
+  "pt-BR": "Bebidas alcoólicas",
+  "es": "Bebidas alcohólicas"
+ },
+ "/Food & Drink/Beverages/Bottled Water": {
+  "pt-BR": "Água mineral",
+  "es": "Agua embotellada"
+ },
+ "/Food & Drink/Beverages/Coffee & Tea": {
+  "pt-BR": "Café e chá",
+  "es": "Café y té"
+ },
+ "/Food & Drink/Beverages/Energy Drinks": {
+  "pt-BR": "Energéticos",
+  "es": "Bebidas energéticas"
+ },
+ "/Food & Drink/Beverages/Juice": {
+  "pt-BR": "Sucos",
+  "es": "Jugos"
+ },
+ "/Food & Drink/Beverages/Nutrition Drinks & Shakes": {
+  "pt-BR": "Bebidas nutricionais e shakes",
+  "es": "Bebidas nutricionales y batidos"
+ },
+ "/Food & Drink/Beverages/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Beverages/Soft Drinks": {
+  "pt-BR": "Refrigerantes",
+  "es": "Refrescos"
+ },
+ "/Food & Drink/Beverages/Sports Drinks": {
+  "pt-BR": "Isotônicos",
+  "es": "Bebidas deportivas"
+ },
+ "/Food & Drink/Cooking & Recipes": {
+  "pt-BR": "Culinária e receitas",
+  "es": "Cocina y recetas"
+ },
+ "/Food & Drink/Cooking & Recipes/BBQ & Grilling": {
+  "pt-BR": "Churrasco e grelhados",
+  "es": "Barbacoa y parrilla"
+ },
+ "/Food & Drink/Cooking & Recipes/Cuisines": {
+  "pt-BR": "Culinárias do mundo",
+  "es": "Gastronomías del mundo"
+ },
+ "/Food & Drink/Cooking & Recipes/Culinary Training": {
+  "pt-BR": "Formação em gastronomia",
+  "es": "Formación culinaria"
+ },
+ "/Food & Drink/Cooking & Recipes/Desserts": {
+  "pt-BR": "Sobremesas",
+  "es": "Postres"
+ },
+ "/Food & Drink/Cooking & Recipes/Healthy Eating": {
+  "pt-BR": "Alimentação saudável",
+  "es": "Alimentación saludable"
+ },
+ "/Food & Drink/Cooking & Recipes/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Cooking & Recipes/Salads": {
+  "pt-BR": "Saladas",
+  "es": "Ensaladas"
+ },
+ "/Food & Drink/Cooking & Recipes/Soups & Stews": {
+  "pt-BR": "Sopas e ensopados",
+  "es": "Sopas y guisos"
+ },
+ "/Food & Drink/Food": {
+  "pt-BR": "Alimentos",
+  "es": "Alimentos"
+ },
+ "/Food & Drink/Food & Grocery Delivery": {
+  "pt-BR": "Delivery de comida e supermercado",
+  "es": "Entrega de comida y supermercado"
+ },
+ "/Food & Drink/Food & Grocery Delivery/Grocery Delivery Services": {
+  "pt-BR": "Delivery de supermercado",
+  "es": "Servicios de entrega de supermercado"
+ },
+ "/Food & Drink/Food & Grocery Delivery/Meal Kits": {
+  "pt-BR": "Kits de refeição",
+  "es": "Kits de comida"
+ },
+ "/Food & Drink/Food & Grocery Delivery/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Food & Grocery Delivery/Restaurant Delivery Services": {
+  "pt-BR": "Delivery de restaurantes",
+  "es": "Servicios de entrega de restaurantes"
+ },
+ "/Food & Drink/Food & Grocery Retailers": {
+  "pt-BR": "Varejo de alimentos e supermercados",
+  "es": "Tiendas de alimentos y supermercados"
+ },
+ "/Food & Drink/Food & Grocery Retailers/Bakeries": {
+  "pt-BR": "Padarias",
+  "es": "Panaderías"
+ },
+ "/Food & Drink/Food & Grocery Retailers/Butchers": {
+  "pt-BR": "Açougues",
+  "es": "Carnicerías"
+ },
+ "/Food & Drink/Food & Grocery Retailers/Convenience Stores": {
+  "pt-BR": "Lojas de conveniência",
+  "es": "Tiendas de conveniencia"
+ },
+ "/Food & Drink/Food & Grocery Retailers/Delicatessens": {
+  "pt-BR": "Delicatessens",
+  "es": "Delicatessen"
+ },
+ "/Food & Drink/Food & Grocery Retailers/Farmers' Markets": {
+  "pt-BR": "Feiras de produtores",
+  "es": "Mercados de productores"
+ },
+ "/Food & Drink/Food & Grocery Retailers/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Food/Baked Goods": {
+  "pt-BR": "Pães e bolos",
+  "es": "Productos de panadería"
+ },
+ "/Food & Drink/Food/Breakfast Foods": {
+  "pt-BR": "Alimentos para o café da manhã",
+  "es": "Alimentos para el desayuno"
+ },
+ "/Food & Drink/Food/Candy & Sweets": {
+  "pt-BR": "Balas e doces",
+  "es": "Dulces y golosinas"
+ },
+ "/Food & Drink/Food/Condiments & Dressings": {
+  "pt-BR": "Condimentos e molhos",
+  "es": "Condimentos y aderezos"
+ },
+ "/Food & Drink/Food/Cooking Fats & Oils": {
+  "pt-BR": "Óleos e gorduras culinárias",
+  "es": "Aceites y grasas para cocinar"
+ },
+ "/Food & Drink/Food/Dairy & Egg Substitutes": {
+  "pt-BR": "Substitutos de laticínios e ovos",
+  "es": "Sustitutos de lácteos y huevos"
+ },
+ "/Food & Drink/Food/Dairy & Eggs": {
+  "pt-BR": "Laticínios e ovos",
+  "es": "Lácteos y huevos"
+ },
+ "/Food & Drink/Food/Fruits & Vegetables": {
+  "pt-BR": "Frutas e verduras",
+  "es": "Frutas y verduras"
+ },
+ "/Food & Drink/Food/Gourmet & Specialty Foods": {
+  "pt-BR": "Alimentos gourmet e especiais",
+  "es": "Alimentos gourmet y especialidades"
+ },
+ "/Food & Drink/Food/Grains & Pasta": {
+  "pt-BR": "Grãos e massas",
+  "es": "Granos y pastas"
+ },
+ "/Food & Drink/Food/Herbs & Spices": {
+  "pt-BR": "Ervas e especiarias",
+  "es": "Hierbas y especias"
+ },
+ "/Food & Drink/Food/Jams, Jellies & Preserves": {
+  "pt-BR": "Geleias, doces em calda e conservas",
+  "es": "Mermeladas, jaleas y conservas"
+ },
+ "/Food & Drink/Food/Meat & Seafood": {
+  "pt-BR": "Carnes e frutos do mar",
+  "es": "Carnes y mariscos"
+ },
+ "/Food & Drink/Food/Meat & Seafood Substitutes": {
+  "pt-BR": "Substitutos de carnes e frutos do mar",
+  "es": "Sustitutos de carne y mariscos"
+ },
+ "/Food & Drink/Food/Organic & Natural Foods": {
+  "pt-BR": "Alimentos orgânicos e naturais",
+  "es": "Alimentos orgánicos y naturales"
+ },
+ "/Food & Drink/Food/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Food/Snack Foods": {
+  "pt-BR": "Salgadinhos e petiscos",
+  "es": "Botanas y snacks"
+ },
+ "/Food & Drink/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Restaurants": {
+  "pt-BR": "Restaurantes",
+  "es": "Restaurantes"
+ },
+ "/Food & Drink/Restaurants/Catering": {
+  "pt-BR": "Bufê",
+  "es": "Catering"
+ },
+ "/Food & Drink/Restaurants/Fast Food": {
+  "pt-BR": "Fast-food",
+  "es": "Comida rápida"
+ },
+ "/Food & Drink/Restaurants/Fine Dining": {
+  "pt-BR": "Alta gastronomia",
+  "es": "Alta cocina"
+ },
+ "/Food & Drink/Restaurants/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Food & Drink/Restaurants/Pizzerias": {
+  "pt-BR": "Pizzarias",
+  "es": "Pizzerías"
+ },
+ "/Food & Drink/Restaurants/Restaurant Reviews & Reservations": {
+  "pt-BR": "Avaliações e reservas de restaurantes",
+  "es": "Reseñas y reservas de restaurantes"
+ },
+ "/Games": {
+  "pt-BR": "Jogos",
+  "es": "Juegos"
+ },
+ "/Games/Arcade & Coin-Op Games": {
+  "pt-BR": "Fliperamas e jogos de ficha",
+  "es": "Juegos arcade y de monedas"
+ },
+ "/Games/Board Games": {
+  "pt-BR": "Jogos de tabuleiro",
+  "es": "Juegos de mesa"
+ },
+ "/Games/Board Games/Chess & Abstract Strategy Games": {
+  "pt-BR": "Xadrez e jogos de estratégia abstrata",
+  "es": "Ajedrez y juegos de estrategia abstracta"
+ },
+ "/Games/Board Games/Miniatures & Wargaming": {
+  "pt-BR": "Miniaturas e wargames",
+  "es": "Miniaturas y juegos de guerra"
+ },
+ "/Games/Board Games/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Card Games": {
+  "pt-BR": "Jogos de cartas",
+  "es": "Juegos de cartas"
+ },
+ "/Games/Card Games/Collectible Card Games": {
+  "pt-BR": "Jogos de cartas colecionáveis",
+  "es": "Juegos de cartas coleccionables"
+ },
+ "/Games/Card Games/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Card Games/Poker & Casino Games": {
+  "pt-BR": "Pôquer e jogos de cassino",
+  "es": "Póquer y juegos de casino"
+ },
+ "/Games/Computer & Video Games": {
+  "pt-BR": "Jogos de computador e videogames",
+  "es": "Juegos de computadora y videojuegos"
+ },
+ "/Games/Computer & Video Games/Action & Platform Games": {
+  "pt-BR": "Jogos de ação e plataforma",
+  "es": "Juegos de acción y plataformas"
+ },
+ "/Games/Computer & Video Games/Adventure Games": {
+  "pt-BR": "Jogos de aventura",
+  "es": "Juegos de aventura"
+ },
+ "/Games/Computer & Video Games/Browser Games": {
+  "pt-BR": "Jogos de navegador",
+  "es": "Juegos de navegador"
+ },
+ "/Games/Computer & Video Games/Casual Games": {
+  "pt-BR": "Jogos casuais",
+  "es": "Juegos casuales"
+ },
+ "/Games/Computer & Video Games/Competitive Video Gaming": {
+  "pt-BR": "Esports",
+  "es": "Deportes electrónicos"
+ },
+ "/Games/Computer & Video Games/Driving & Racing Games": {
+  "pt-BR": "Jogos de corrida",
+  "es": "Juegos de carreras"
+ },
+ "/Games/Computer & Video Games/Fighting Games": {
+  "pt-BR": "Jogos de luta",
+  "es": "Juegos de lucha"
+ },
+ "/Games/Computer & Video Games/Gaming Reference & Reviews": {
+  "pt-BR": "Guias e análises de jogos",
+  "es": "Guías y reseñas de videojuegos"
+ },
+ "/Games/Computer & Video Games/Massively Multiplayer Games": {
+  "pt-BR": "Jogos multijogador massivos",
+  "es": "Juegos multijugador masivos"
+ },
+ "/Games/Computer & Video Games/Music & Dance Games": {
+  "pt-BR": "Jogos de música e dança",
+  "es": "Juegos de música y baile"
+ },
+ "/Games/Computer & Video Games/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Computer & Video Games/Sandbox Games": {
+  "pt-BR": "Jogos de mundo aberto",
+  "es": "Juegos de mundo abierto"
+ },
+ "/Games/Computer & Video Games/Shooter Games": {
+  "pt-BR": "Jogos de tiro",
+  "es": "Juegos de disparos"
+ },
+ "/Games/Computer & Video Games/Simulation Games": {
+  "pt-BR": "Jogos de simulação",
+  "es": "Juegos de simulación"
+ },
+ "/Games/Computer & Video Games/Sports Games": {
+  "pt-BR": "Jogos de esporte",
+  "es": "Juegos de deportes"
+ },
+ "/Games/Computer & Video Games/Strategy Games": {
+  "pt-BR": "Jogos de estratégia",
+  "es": "Juegos de estrategia"
+ },
+ "/Games/Computer & Video Games/Video Game Development": {
+  "pt-BR": "Desenvolvimento de jogos",
+  "es": "Desarrollo de videojuegos"
+ },
+ "/Games/Computer & Video Games/Video Game Emulation": {
+  "pt-BR": "Emuladores de videogame",
+  "es": "Emulación de videojuegos"
+ },
+ "/Games/Computer & Video Games/Video Game Mods & Add-Ons": {
+  "pt-BR": "Mods e complementos de jogos",
+  "es": "Mods y complementos de videojuegos"
+ },
+ "/Games/Computer & Video Games/Video Game Retailers": {
+  "pt-BR": "Lojas de games",
+  "es": "Tiendas de videojuegos"
+ },
+ "/Games/Dice Games": {
+  "pt-BR": "Jogos de dados",
+  "es": "Juegos de dados"
+ },
+ "/Games/Educational Games": {
+  "pt-BR": "Jogos educativos",
+  "es": "Juegos educativos"
+ },
+ "/Games/Family-Oriented Games & Activities": {
+  "pt-BR": "Jogos e atividades para a família",
+  "es": "Juegos y actividades para la familia"
+ },
+ "/Games/Family-Oriented Games & Activities/Drawing & Coloring": {
+  "pt-BR": "Desenho e colorir",
+  "es": "Dibujo y colorear"
+ },
+ "/Games/Family-Oriented Games & Activities/Dress-Up & Fashion Games": {
+  "pt-BR": "Jogos de vestir e moda",
+  "es": "Juegos de vestir y moda"
+ },
+ "/Games/Family-Oriented Games & Activities/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Gambling": {
+  "pt-BR": "Jogos de azar",
+  "es": "Juegos de azar"
+ },
+ "/Games/Gambling/Lottery": {
+  "pt-BR": "Loterias",
+  "es": "Loterías"
+ },
+ "/Games/Gambling/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Gambling/Sports Betting": {
+  "pt-BR": "Apostas esportivas",
+  "es": "Apuestas deportivas"
+ },
+ "/Games/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Party Games": {
+  "pt-BR": "Jogos para festas",
+  "es": "Juegos para fiestas"
+ },
+ "/Games/Puzzles & Brainteasers": {
+  "pt-BR": "Quebra-cabeças e desafios mentais",
+  "es": "Rompecabezas y acertijos"
+ },
+ "/Games/Roleplaying Games": {
+  "pt-BR": "RPG",
+  "es": "Juegos de rol"
+ },
+ "/Games/Table Games": {
+  "pt-BR": "Jogos de salão",
+  "es": "Juegos de salón"
+ },
+ "/Games/Table Games/Billiards": {
+  "pt-BR": "Bilhar e sinuca",
+  "es": "Billar"
+ },
+ "/Games/Table Games/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Games/Table Games/Table Tennis": {
+  "pt-BR": "Tênis de mesa",
+  "es": "Tenis de mesa"
+ },
+ "/Games/Tile Games": {
+  "pt-BR": "Jogos de peças",
+  "es": "Juegos de fichas"
+ },
+ "/Games/Word Games": {
+  "pt-BR": "Jogos de palavras",
+  "es": "Juegos de palabras"
+ },
+ "/Health": {
+  "pt-BR": "Saúde",
+  "es": "Salud"
+ },
+ "/Health/Aging & Geriatrics": {
+  "pt-BR": "Envelhecimento e geriatria",
+  "es": "Envejecimiento y geriatría"
+ },
+ "/Health/Aging & Geriatrics/Alzheimer's Disease": {
+  "pt-BR": "Doença de Alzheimer",
+  "es": "Enfermedad de Alzheimer"
+ },
+ "/Health/Aging & Geriatrics/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Alternative & Natural Medicine": {
+  "pt-BR": "Medicina alternativa e natural",
+  "es": "Medicina alternativa y natural"
+ },
+ "/Health/Alternative & Natural Medicine/Acupuncture & Chinese Medicine": {
+  "pt-BR": "Acupuntura e medicina chinesa",
+  "es": "Acupuntura y medicina china"
+ },
+ "/Health/Alternative & Natural Medicine/Cleansing & Detoxification": {
+  "pt-BR": "Limpeza e desintoxicação",
+  "es": "Limpieza y desintoxicación"
+ },
+ "/Health/Alternative & Natural Medicine/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Health Conditions": {
+  "pt-BR": "Doenças e condições de saúde",
+  "es": "Enfermedades y afecciones"
+ },
+ "/Health/Health Conditions/AIDS & HIV": {
+  "pt-BR": "Aids e HIV",
+  "es": "Sida y VIH"
+ },
+ "/Health/Health Conditions/Allergies": {
+  "pt-BR": "Alergias",
+  "es": "Alergias"
+ },
+ "/Health/Health Conditions/Allergies/Environmental Allergies": {
+  "pt-BR": "Alergias ambientais",
+  "es": "Alergias ambientales"
+ },
+ "/Health/Health Conditions/Allergies/Food Allergies": {
+  "pt-BR": "Alergias alimentares",
+  "es": "Alergias alimentarias"
+ },
+ "/Health/Health Conditions/Allergies/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Health Conditions/Arthritis": {
+  "pt-BR": "Artrite",
+  "es": "Artritis"
+ },
+ "/Health/Health Conditions/Blood Sugar & Diabetes": {
+  "pt-BR": "Glicemia e diabetes",
+  "es": "Glucosa y diabetes"
+ },
+ "/Health/Health Conditions/Cancer": {
+  "pt-BR": "Câncer",
+  "es": "Cáncer"
+ },
+ "/Health/Health Conditions/Ear Nose & Throat": {
+  "pt-BR": "Otorrinolaringologia",
+  "es": "Otorrinolaringología"
+ },
+ "/Health/Health Conditions/Eating Disorders": {
+  "pt-BR": "Transtornos alimentares",
+  "es": "Trastornos alimentarios"
+ },
+ "/Health/Health Conditions/Endocrine Conditions": {
+  "pt-BR": "Doenças endócrinas",
+  "es": "Trastornos endocrinos"
+ },
+ "/Health/Health Conditions/GERD & Digestive Disorders": {
+  "pt-BR": "Refluxo e distúrbios digestivos",
+  "es": "Reflujo y trastornos digestivos"
+ },
+ "/Health/Health Conditions/Genetic Disorders": {
+  "pt-BR": "Doenças genéticas",
+  "es": "Trastornos genéticos"
+ },
+ "/Health/Health Conditions/Heart & Hypertension": {
+  "pt-BR": "Coração e hipertensão",
+  "es": "Corazón e hipertensión"
+ },
+ "/Health/Health Conditions/Infectious Diseases": {
+  "pt-BR": "Doenças infecciosas",
+  "es": "Enfermedades infecciosas"
+ },
+ "/Health/Health Conditions/Infectious Diseases/Covid-19": {
+  "pt-BR": "Covid-19",
+  "es": "COVID-19"
+ },
+ "/Health/Health Conditions/Infectious Diseases/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Health Conditions/Infectious Diseases/Vaccines & Immunizations": {
+  "pt-BR": "Vacinas e imunização",
+  "es": "Vacunas e inmunización"
+ },
+ "/Health/Health Conditions/Injury": {
+  "pt-BR": "Lesões",
+  "es": "Lesiones"
+ },
+ "/Health/Health Conditions/Neurological Conditions": {
+  "pt-BR": "Doenças neurológicas",
+  "es": "Trastornos neurológicos"
+ },
+ "/Health/Health Conditions/Obesity": {
+  "pt-BR": "Obesidade",
+  "es": "Obesidad"
+ },
+ "/Health/Health Conditions/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Health Conditions/Pain Management": {
+  "pt-BR": "Tratamento da dor",
+  "es": "Manejo del dolor"
+ },
+ "/Health/Health Conditions/Respiratory Conditions": {
+  "pt-BR": "Doenças respiratórias",
+  "es": "Enfermedades respiratorias"
+ },
+ "/Health/Health Conditions/Skin Conditions": {
+  "pt-BR": "Doenças de pele",
+  "es": "Enfermedades de la piel"
+ },
+ "/Health/Health Conditions/Sleep Disorders": {
+  "pt-BR": "Distúrbios do sono",
+  "es": "Trastornos del sueño"
+ },
+ "/Health/Health Education & Medical Training": {
+  "pt-BR": "Educação em saúde e formação médica",
+  "es": "Educación en salud y formación médica"
+ },
+ "/Health/Health Foundations & Medical Research": {
+  "pt-BR": "Fundações de saúde e pesquisa médica",
+  "es": "Fundaciones de salud e investigación médica"
+ },
+ "/Health/Medical Devices & Equipment": {
+  "pt-BR": "Dispositivos e equipamentos médicos",
+  "es": "Dispositivos y equipos médicos"
+ },
+ "/Health/Medical Devices & Equipment/Assistive Technology": {
+  "pt-BR": "Tecnologia assistiva",
+  "es": "Tecnología de asistencia"
+ },
+ "/Health/Medical Devices & Equipment/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Medical Facilities & Services": {
+  "pt-BR": "Estabelecimentos e serviços médicos",
+  "es": "Centros y servicios médicos"
+ },
+ "/Health/Medical Facilities & Services/Doctors' Offices": {
+  "pt-BR": "Consultórios médicos",
+  "es": "Consultorios médicos"
+ },
+ "/Health/Medical Facilities & Services/Hospitals & Treatment Centers": {
+  "pt-BR": "Hospitais e centros de tratamento",
+  "es": "Hospitales y centros de tratamiento"
+ },
+ "/Health/Medical Facilities & Services/Medical Procedures": {
+  "pt-BR": "Procedimentos médicos",
+  "es": "Procedimientos médicos"
+ },
+ "/Health/Medical Facilities & Services/Medical Procedures/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Medical Facilities & Services/Medical Procedures/Surgery": {
+  "pt-BR": "Cirurgia",
+  "es": "Cirugía"
+ },
+ "/Health/Medical Facilities & Services/Medical Procedures/Surgery/Cosmetic Surgery": {
+  "pt-BR": "Cirurgia plástica",
+  "es": "Cirugía estética"
+ },
+ "/Health/Medical Facilities & Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Medical Facilities & Services/Physical Therapy": {
+  "pt-BR": "Fisioterapia",
+  "es": "Fisioterapia"
+ },
+ "/Health/Medical Literature & Resources": {
+  "pt-BR": "Literatura e recursos médicos",
+  "es": "Literatura y recursos médicos"
+ },
+ "/Health/Medical Literature & Resources/Medical Photos & Illustration": {
+  "pt-BR": "Fotos e ilustrações médicas",
+  "es": "Fotos e ilustraciones médicas"
+ },
+ "/Health/Medical Literature & Resources/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Men's Health": {
+  "pt-BR": "Saúde do homem",
+  "es": "Salud masculina"
+ },
+ "/Health/Mental Health": {
+  "pt-BR": "Saúde mental",
+  "es": "Salud mental"
+ },
+ "/Health/Mental Health/Anxiety & Stress": {
+  "pt-BR": "Ansiedade e estresse",
+  "es": "Ansiedad y estrés"
+ },
+ "/Health/Mental Health/Compulsive Gambling": {
+  "pt-BR": "Jogo compulsivo",
+  "es": "Ludopatía"
+ },
+ "/Health/Mental Health/Counseling Services": {
+  "pt-BR": "Aconselhamento e psicoterapia",
+  "es": "Servicios de orientación psicológica"
+ },
+ "/Health/Mental Health/Depression": {
+  "pt-BR": "Depressão",
+  "es": "Depresión"
+ },
+ "/Health/Mental Health/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Nursing": {
+  "pt-BR": "Enfermagem",
+  "es": "Enfermería"
+ },
+ "/Health/Nursing/Assisted Living & Long Term Care": {
+  "pt-BR": "Residências assistidas e cuidados de longa duração",
+  "es": "Residencias asistidas y cuidados a largo plazo"
+ },
+ "/Health/Nursing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Nutrition": {
+  "pt-BR": "Nutrição",
+  "es": "Nutrición"
+ },
+ "/Health/Nutrition/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Nutrition/Special & Restricted Diets": {
+  "pt-BR": "Dietas especiais e restritivas",
+  "es": "Dietas especiales y restrictivas"
+ },
+ "/Health/Nutrition/Vitamins & Supplements": {
+  "pt-BR": "Vitaminas e suplementos",
+  "es": "Vitaminas y suplementos"
+ },
+ "/Health/Oral & Dental Care": {
+  "pt-BR": "Saúde bucal",
+  "es": "Salud bucodental"
+ },
+ "/Health/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Pediatrics": {
+  "pt-BR": "Pediatria",
+  "es": "Pediatría"
+ },
+ "/Health/Pharmacy": {
+  "pt-BR": "Farmácia",
+  "es": "Farmacia"
+ },
+ "/Health/Pharmacy/Drugs & Medications": {
+  "pt-BR": "Remédios e medicamentos",
+  "es": "Fármacos y medicamentos"
+ },
+ "/Health/Pharmacy/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Public Health": {
+  "pt-BR": "Saúde pública",
+  "es": "Salud pública"
+ },
+ "/Health/Public Health/Health Policy": {
+  "pt-BR": "Políticas de saúde",
+  "es": "Políticas de salud"
+ },
+ "/Health/Public Health/Occupational Health & Safety": {
+  "pt-BR": "Saúde e segurança do trabalho",
+  "es": "Seguridad y salud en el trabajo"
+ },
+ "/Health/Public Health/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Public Health/Toxic Substances & Poisoning": {
+  "pt-BR": "Substâncias tóxicas e intoxicação",
+  "es": "Sustancias tóxicas e intoxicaciones"
+ },
+ "/Health/Reproductive Health": {
+  "pt-BR": "Saúde reprodutiva",
+  "es": "Salud reproductiva"
+ },
+ "/Health/Reproductive Health/Birth Control": {
+  "pt-BR": "Métodos contraceptivos",
+  "es": "Métodos anticonceptivos"
+ },
+ "/Health/Reproductive Health/Infertility": {
+  "pt-BR": "Infertilidade",
+  "es": "Infertilidad"
+ },
+ "/Health/Reproductive Health/Male Impotence": {
+  "pt-BR": "Impotência sexual masculina",
+  "es": "Impotencia masculina"
+ },
+ "/Health/Reproductive Health/OBGYN": {
+  "pt-BR": "Ginecologia e obstetrícia",
+  "es": "Ginecología y obstetricia"
+ },
+ "/Health/Reproductive Health/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Reproductive Health/Sex Education & Counseling": {
+  "pt-BR": "Educação e orientação sexual",
+  "es": "Educación y orientación sexual"
+ },
+ "/Health/Substance Abuse": {
+  "pt-BR": "Dependência química",
+  "es": "Abuso de sustancias"
+ },
+ "/Health/Substance Abuse/Drug & Alcohol Testing": {
+  "pt-BR": "Exames toxicológicos e de álcool",
+  "es": "Pruebas de drogas y alcohol"
+ },
+ "/Health/Substance Abuse/Drug & Alcohol Treatment": {
+  "pt-BR": "Tratamento de dependência de drogas e álcool",
+  "es": "Tratamiento de adicciones a drogas y alcohol"
+ },
+ "/Health/Substance Abuse/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Substance Abuse/Smoking & Smoking Cessation": {
+  "pt-BR": "Tabagismo e como parar de fumar",
+  "es": "Tabaquismo y dejar de fumar"
+ },
+ "/Health/Substance Abuse/Steroids & Performance-Enhancing Drugs": {
+  "pt-BR": "Esteroides e substâncias para melhorar o desempenho",
+  "es": "Esteroides y sustancias para mejorar el rendimiento"
+ },
+ "/Health/Vision Care": {
+  "pt-BR": "Cuidados com a visão",
+  "es": "Cuidado de la vista"
+ },
+ "/Health/Vision Care/Eye Exams & Optometry": {
+  "pt-BR": "Exames de vista e optometria",
+  "es": "Exámenes de la vista y optometría"
+ },
+ "/Health/Vision Care/Eyeglasses & Contacts": {
+  "pt-BR": "Óculos e lentes de contato",
+  "es": "Anteojos y lentes de contacto"
+ },
+ "/Health/Vision Care/Laser Vision Correction": {
+  "pt-BR": "Cirurgia refrativa a laser",
+  "es": "Cirugía refractiva láser"
+ },
+ "/Health/Vision Care/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Health/Women's Health": {
+  "pt-BR": "Saúde da mulher",
+  "es": "Salud de la mujer"
+ },
+ "/Hobbies & Leisure": {
+  "pt-BR": "Hobbies e lazer",
+  "es": "Pasatiempos y ocio"
+ },
+ "/Hobbies & Leisure/Clubs & Organizations": {
+  "pt-BR": "Clubes e associações",
+  "es": "Clubes y organizaciones"
+ },
+ "/Hobbies & Leisure/Clubs & Organizations/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Clubs & Organizations/Youth Organizations & Resources": {
+  "pt-BR": "Organizações e recursos para jovens",
+  "es": "Organizaciones y recursos para jóvenes"
+ },
+ "/Hobbies & Leisure/Crafts": {
+  "pt-BR": "Artesanato",
+  "es": "Manualidades"
+ },
+ "/Hobbies & Leisure/Crafts/Art & Craft Supplies": {
+  "pt-BR": "Materiais de arte e artesanato",
+  "es": "Materiales de arte y manualidades"
+ },
+ "/Hobbies & Leisure/Crafts/Ceramics & Pottery": {
+  "pt-BR": "Cerâmica",
+  "es": "Cerámica y alfarería"
+ },
+ "/Hobbies & Leisure/Crafts/Fiber & Textile Arts": {
+  "pt-BR": "Artes têxteis",
+  "es": "Artes textiles"
+ },
+ "/Hobbies & Leisure/Crafts/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Merit Prizes & Contests": {
+  "pt-BR": "Prêmios e concursos",
+  "es": "Premios y concursos"
+ },
+ "/Hobbies & Leisure/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Outdoors": {
+  "pt-BR": "Atividades ao ar livre",
+  "es": "Actividades al aire libre"
+ },
+ "/Hobbies & Leisure/Outdoors/Fishing": {
+  "pt-BR": "Pesca",
+  "es": "Pesca"
+ },
+ "/Hobbies & Leisure/Outdoors/Hiking & Camping": {
+  "pt-BR": "Trilhas e camping",
+  "es": "Senderismo y campamentos"
+ },
+ "/Hobbies & Leisure/Outdoors/Hunting & Shooting": {
+  "pt-BR": "Caça e tiro",
+  "es": "Caza y tiro"
+ },
+ "/Hobbies & Leisure/Outdoors/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Paintball": {
+  "pt-BR": "Paintball",
+  "es": "Paintball"
+ },
+ "/Hobbies & Leisure/Radio Control & Modeling": {
+  "pt-BR": "Radiocontrole e modelismo",
+  "es": "Radiocontrol y modelismo"
+ },
+ "/Hobbies & Leisure/Radio Control & Modeling/Model Trains & Railroads": {
+  "pt-BR": "Ferromodelismo",
+  "es": "Ferromodelismo"
+ },
+ "/Hobbies & Leisure/Radio Control & Modeling/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Recreational Aviation": {
+  "pt-BR": "Aviação recreativa",
+  "es": "Aviación recreativa"
+ },
+ "/Hobbies & Leisure/Special Occasions": {
+  "pt-BR": "Datas especiais",
+  "es": "Ocasiones especiales"
+ },
+ "/Hobbies & Leisure/Special Occasions/Anniversaries": {
+  "pt-BR": "Aniversários de casamento e datas comemorativas",
+  "es": "Aniversarios"
+ },
+ "/Hobbies & Leisure/Special Occasions/Holidays & Seasonal Events": {
+  "pt-BR": "Feriados e datas sazonais",
+  "es": "Días festivos y eventos de temporada"
+ },
+ "/Hobbies & Leisure/Special Occasions/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Special Occasions/Weddings": {
+  "pt-BR": "Casamentos",
+  "es": "Bodas"
+ },
+ "/Hobbies & Leisure/Sweepstakes & Promotional Giveaways": {
+  "pt-BR": "Sorteios e brindes promocionais",
+  "es": "Sorteos y obsequios promocionales"
+ },
+ "/Hobbies & Leisure/Water Activities": {
+  "pt-BR": "Atividades aquáticas",
+  "es": "Actividades acuáticas"
+ },
+ "/Hobbies & Leisure/Water Activities/Boating": {
+  "pt-BR": "Náutica",
+  "es": "Navegación recreativa"
+ },
+ "/Hobbies & Leisure/Water Activities/Diving & Underwater Activities": {
+  "pt-BR": "Mergulho e atividades subaquáticas",
+  "es": "Buceo y actividades subacuáticas"
+ },
+ "/Hobbies & Leisure/Water Activities/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Hobbies & Leisure/Water Activities/Surf & Swim": {
+  "pt-BR": "Surfe e natação",
+  "es": "Surf y natación"
+ },
+ "/Home & Garden": {
+  "pt-BR": "Casa e jardim",
+  "es": "Hogar y jardín"
+ },
+ "/Home & Garden/Bed & Bath": {
+  "pt-BR": "Cama e banho",
+  "es": "Cama y baño"
+ },
+ "/Home & Garden/Bed & Bath/Bathroom": {
+  "pt-BR": "Banheiro",
+  "es": "Baño"
+ },
+ "/Home & Garden/Bed & Bath/Bedroom": {
+  "pt-BR": "Quarto",
+  "es": "Dormitorio"
+ },
+ "/Home & Garden/Bed & Bath/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Domestic Services": {
+  "pt-BR": "Serviços domésticos",
+  "es": "Servicios domésticos"
+ },
+ "/Home & Garden/Domestic Services/Cleaning Services": {
+  "pt-BR": "Serviços de limpeza",
+  "es": "Servicios de limpieza"
+ },
+ "/Home & Garden/Domestic Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/HVAC & Climate Control": {
+  "pt-BR": "Climatização e ar-condicionado",
+  "es": "Climatización y aire acondicionado"
+ },
+ "/Home & Garden/HVAC & Climate Control/Air Conditioners": {
+  "pt-BR": "Aparelhos de ar-condicionado",
+  "es": "Aires acondicionados"
+ },
+ "/Home & Garden/HVAC & Climate Control/Air Filters & Purifiers": {
+  "pt-BR": "Filtros e purificadores de ar",
+  "es": "Filtros y purificadores de aire"
+ },
+ "/Home & Garden/HVAC & Climate Control/Fireplaces & Stoves": {
+  "pt-BR": "Lareiras e fogões a lenha",
+  "es": "Chimeneas y estufas"
+ },
+ "/Home & Garden/HVAC & Climate Control/Heaters": {
+  "pt-BR": "Aquecedores",
+  "es": "Calefactores"
+ },
+ "/Home & Garden/HVAC & Climate Control/Household Fans": {
+  "pt-BR": "Ventiladores",
+  "es": "Ventiladores"
+ },
+ "/Home & Garden/HVAC & Climate Control/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Home & Interior Decor": {
+  "pt-BR": "Decoração de interiores",
+  "es": "Decoración de interiores"
+ },
+ "/Home & Garden/Home Appliances": {
+  "pt-BR": "Eletrodomésticos",
+  "es": "Electrodomésticos"
+ },
+ "/Home & Garden/Home Appliances/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Home Appliances/Vacuums & Floor Care": {
+  "pt-BR": "Aspiradores e limpeza de pisos",
+  "es": "Aspiradoras y cuidado de pisos"
+ },
+ "/Home & Garden/Home Appliances/Water Filters & Purifiers": {
+  "pt-BR": "Filtros e purificadores de água",
+  "es": "Filtros y purificadores de agua"
+ },
+ "/Home & Garden/Home Furnishings": {
+  "pt-BR": "Móveis e decoração",
+  "es": "Muebles y decoración"
+ },
+ "/Home & Garden/Home Furnishings/Clocks": {
+  "pt-BR": "Relógios de parede e de mesa",
+  "es": "Relojes de pared y de mesa"
+ },
+ "/Home & Garden/Home Furnishings/Countertops": {
+  "pt-BR": "Bancadas",
+  "es": "Encimeras"
+ },
+ "/Home & Garden/Home Furnishings/Curtains & Window Treatments": {
+  "pt-BR": "Cortinas e persianas",
+  "es": "Cortinas y persianas"
+ },
+ "/Home & Garden/Home Furnishings/Kitchen & Dining Furniture": {
+  "pt-BR": "Móveis para cozinha e sala de jantar",
+  "es": "Muebles de cocina y comedor"
+ },
+ "/Home & Garden/Home Furnishings/Lamps & Lighting": {
+  "pt-BR": "Luminárias e iluminação",
+  "es": "Lámparas e iluminación"
+ },
+ "/Home & Garden/Home Furnishings/Living Room Furniture": {
+  "pt-BR": "Móveis para sala de estar",
+  "es": "Muebles de sala"
+ },
+ "/Home & Garden/Home Furnishings/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Home Furnishings/Outdoor Furniture": {
+  "pt-BR": "Móveis para área externa",
+  "es": "Muebles de exterior"
+ },
+ "/Home & Garden/Home Furnishings/Rugs & Carpets": {
+  "pt-BR": "Tapetes e carpetes",
+  "es": "Tapetes y alfombras"
+ },
+ "/Home & Garden/Home Improvement": {
+  "pt-BR": "Reforma e construção",
+  "es": "Mejoras para el hogar"
+ },
+ "/Home & Garden/Home Improvement/Construction & Power Tools": {
+  "pt-BR": "Ferramentas manuais e elétricas",
+  "es": "Herramientas manuales y eléctricas"
+ },
+ "/Home & Garden/Home Improvement/Doors & Windows": {
+  "pt-BR": "Portas e janelas",
+  "es": "Puertas y ventanas"
+ },
+ "/Home & Garden/Home Improvement/Flooring": {
+  "pt-BR": "Pisos e revestimentos",
+  "es": "Pisos y revestimientos"
+ },
+ "/Home & Garden/Home Improvement/House Painting & Finishing": {
+  "pt-BR": "Pintura e acabamento residencial",
+  "es": "Pintura y acabados para el hogar"
+ },
+ "/Home & Garden/Home Improvement/Locks & Locksmiths": {
+  "pt-BR": "Fechaduras e chaveiros",
+  "es": "Cerraduras y cerrajeros"
+ },
+ "/Home & Garden/Home Improvement/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Home Improvement/Plumbing": {
+  "pt-BR": "Encanamento",
+  "es": "Plomería"
+ },
+ "/Home & Garden/Home Improvement/Roofing": {
+  "pt-BR": "Telhados e coberturas",
+  "es": "Techos y cubiertas"
+ },
+ "/Home & Garden/Home Safety & Security": {
+  "pt-BR": "Segurança residencial",
+  "es": "Seguridad del hogar"
+ },
+ "/Home & Garden/Home Safety & Security/Home Alarm & Security Systems": {
+  "pt-BR": "Alarmes e sistemas de segurança residencial",
+  "es": "Alarmas y sistemas de seguridad para el hogar"
+ },
+ "/Home & Garden/Home Safety & Security/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Home Storage & Shelving": {
+  "pt-BR": "Organização e prateleiras",
+  "es": "Almacenamiento y estanterías para el hogar"
+ },
+ "/Home & Garden/Home Storage & Shelving/Cabinetry": {
+  "pt-BR": "Armários",
+  "es": "Gabinetes y armarios"
+ },
+ "/Home & Garden/Home Storage & Shelving/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Home Swimming Pools, Saunas & Spas": {
+  "pt-BR": "Piscinas, saunas e spas residenciais",
+  "es": "Piscinas, saunas y spas residenciales"
+ },
+ "/Home & Garden/Household Supplies": {
+  "pt-BR": "Utilidades domésticas",
+  "es": "Artículos para el hogar"
+ },
+ "/Home & Garden/Household Supplies/Household Batteries": {
+  "pt-BR": "Pilhas e baterias",
+  "es": "Pilas y baterías"
+ },
+ "/Home & Garden/Household Supplies/Household Cleaning Supplies": {
+  "pt-BR": "Produtos de limpeza doméstica",
+  "es": "Productos de limpieza para el hogar"
+ },
+ "/Home & Garden/Household Supplies/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Kitchen & Dining": {
+  "pt-BR": "Cozinha e mesa",
+  "es": "Cocina y comedor"
+ },
+ "/Home & Garden/Kitchen & Dining/Cookware & Diningware": {
+  "pt-BR": "Panelas e utensílios de mesa",
+  "es": "Utensilios de cocina y vajilla"
+ },
+ "/Home & Garden/Kitchen & Dining/Major Kitchen Appliances": {
+  "pt-BR": "Eletrodomésticos de grande porte para cozinha",
+  "es": "Electrodomésticos grandes de cocina"
+ },
+ "/Home & Garden/Kitchen & Dining/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Kitchen & Dining/Small Kitchen Appliances": {
+  "pt-BR": "Eletroportáteis para cozinha",
+  "es": "Pequeños electrodomésticos de cocina"
+ },
+ "/Home & Garden/Laundry": {
+  "pt-BR": "Lavanderia",
+  "es": "Lavandería"
+ },
+ "/Home & Garden/Laundry/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Laundry/Washers & Dryers": {
+  "pt-BR": "Lavadoras e secadoras",
+  "es": "Lavadoras y secadoras"
+ },
+ "/Home & Garden/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Patio, Lawn & Garden": {
+  "pt-BR": "Quintal, gramado e jardim",
+  "es": "Patio, césped y jardín"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Barbecues & Grills": {
+  "pt-BR": "Churrasqueiras e grelhas",
+  "es": "Parrillas y asadores"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Garden Structures": {
+  "pt-BR": "Estruturas para jardim",
+  "es": "Estructuras de jardín"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Gardening": {
+  "pt-BR": "Jardinagem",
+  "es": "Jardinería"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Landscape Design": {
+  "pt-BR": "Paisagismo",
+  "es": "Paisajismo"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Yard Maintenance": {
+  "pt-BR": "Manutenção de jardim",
+  "es": "Mantenimiento de jardines"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Yard Maintenance/Lawn Mowers": {
+  "pt-BR": "Cortadores de grama",
+  "es": "Cortadoras de césped"
+ },
+ "/Home & Garden/Patio, Lawn & Garden/Yard Maintenance/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Home & Garden/Pest Control": {
+  "pt-BR": "Controle de pragas",
+  "es": "Control de plagas"
+ },
+ "/Internet & Telecom": {
+  "pt-BR": "Internet e telecomunicações",
+  "es": "Internet y telecomunicaciones"
+ },
+ "/Internet & Telecom/Communications Equipment": {
+  "pt-BR": "Equipamentos de comunicação",
+  "es": "Equipos de comunicación"
+ },
+ "/Internet & Telecom/Communications Equipment/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Communications Equipment/Radio Equipment": {
+  "pt-BR": "Equipamentos de rádio",
+  "es": "Equipos de radio"
+ },
+ "/Internet & Telecom/Email & Messaging": {
+  "pt-BR": "E-mail e mensagens",
+  "es": "Correo electrónico y mensajería"
+ },
+ "/Internet & Telecom/Email & Messaging/Electronic Spam": {
+  "pt-BR": "Spam",
+  "es": "Spam"
+ },
+ "/Internet & Telecom/Email & Messaging/Email": {
+  "pt-BR": "E-mail",
+  "es": "Correo electrónico"
+ },
+ "/Internet & Telecom/Email & Messaging/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Email & Messaging/Text & Instant Messaging": {
+  "pt-BR": "SMS e mensagens instantâneas",
+  "es": "SMS y mensajería instantánea"
+ },
+ "/Internet & Telecom/Email & Messaging/Voice & Video Chat": {
+  "pt-BR": "Chamadas de voz e vídeo",
+  "es": "Llamadas de voz y video"
+ },
+ "/Internet & Telecom/Mobile & Wireless": {
+  "pt-BR": "Celulares e redes sem fio",
+  "es": "Telefonía móvil e inalámbrica"
+ },
+ "/Internet & Telecom/Mobile & Wireless/Mobile & Wireless Accessories": {
+  "pt-BR": "Acessórios para celular e dispositivos sem fio",
+  "es": "Accesorios para celulares y dispositivos inalámbricos"
+ },
+ "/Internet & Telecom/Mobile & Wireless/Mobile Apps & Add-Ons": {
+  "pt-BR": "Aplicativos e complementos para celular",
+  "es": "Aplicaciones y complementos para celulares"
+ },
+ "/Internet & Telecom/Mobile & Wireless/Mobile Phones": {
+  "pt-BR": "Celulares",
+  "es": "Teléfonos celulares"
+ },
+ "/Internet & Telecom/Mobile & Wireless/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Search Engines": {
+  "pt-BR": "Mecanismos de busca",
+  "es": "Motores de búsqueda"
+ },
+ "/Internet & Telecom/Search Engines/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Search Engines/People Search": {
+  "pt-BR": "Busca de pessoas",
+  "es": "Búsqueda de personas"
+ },
+ "/Internet & Telecom/Service Providers": {
+  "pt-BR": "Provedores de serviços",
+  "es": "Proveedores de servicios"
+ },
+ "/Internet & Telecom/Service Providers/Cable & Satellite Providers": {
+  "pt-BR": "Operadoras de TV a cabo e por satélite",
+  "es": "Proveedores de cable y satélite"
+ },
+ "/Internet & Telecom/Service Providers/ISPs": {
+  "pt-BR": "Provedores de internet",
+  "es": "Proveedores de internet"
+ },
+ "/Internet & Telecom/Service Providers/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Service Providers/Phone Service Providers": {
+  "pt-BR": "Operadoras de telefonia",
+  "es": "Proveedores de telefonía"
+ },
+ "/Internet & Telecom/Teleconferencing": {
+  "pt-BR": "Teleconferência",
+  "es": "Teleconferencias"
+ },
+ "/Internet & Telecom/Web Services": {
+  "pt-BR": "Serviços web",
+  "es": "Servicios web"
+ },
+ "/Internet & Telecom/Web Services/Affiliate Programs": {
+  "pt-BR": "Programas de afiliados",
+  "es": "Programas de afiliados"
+ },
+ "/Internet & Telecom/Web Services/Cloud Storage": {
+  "pt-BR": "Armazenamento em nuvem",
+  "es": "Almacenamiento en la nube"
+ },
+ "/Internet & Telecom/Web Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Internet & Telecom/Web Services/Search Engine Optimization & Marketing": {
+  "pt-BR": "SEO e marketing de busca",
+  "es": "SEO y marketing en buscadores"
+ },
+ "/Internet & Telecom/Web Services/Web Design & Development": {
+  "pt-BR": "Web design e desenvolvimento",
+  "es": "Diseño y desarrollo web"
+ },
+ "/Internet & Telecom/Web Services/Web Stats & Analytics": {
+  "pt-BR": "Estatísticas e análise da web",
+  "es": "Estadísticas y analítica web"
+ },
+ "/Jobs & Education": {
+  "pt-BR": "Empregos e educação",
+  "es": "Empleo y educación"
+ },
+ "/Jobs & Education/Education": {
+  "pt-BR": "Educação",
+  "es": "Educación"
+ },
+ "/Jobs & Education/Education/Academic Conferences & Publications": {
+  "pt-BR": "Congressos e publicações acadêmicas",
+  "es": "Congresos y publicaciones académicas"
+ },
+ "/Jobs & Education/Education/Alumni & Reunions": {
+  "pt-BR": "Ex-alunos e reencontros",
+  "es": "Exalumnos y reencuentros"
+ },
+ "/Jobs & Education/Education/Colleges & Universities": {
+  "pt-BR": "Faculdades e universidades",
+  "es": "Universidades e institutos de educación superior"
+ },
+ "/Jobs & Education/Education/Computer Education": {
+  "pt-BR": "Cursos de informática",
+  "es": "Cursos de computación"
+ },
+ "/Jobs & Education/Education/Distance Learning": {
+  "pt-BR": "Ensino a distância",
+  "es": "Educación a distancia"
+ },
+ "/Jobs & Education/Education/Early Childhood Education": {
+  "pt-BR": "Educação infantil",
+  "es": "Educación inicial"
+ },
+ "/Jobs & Education/Education/Homeschooling": {
+  "pt-BR": "Educação domiciliar",
+  "es": "Educación en casa"
+ },
+ "/Jobs & Education/Education/Open Online Courses": {
+  "pt-BR": "Cursos online abertos",
+  "es": "Cursos en línea abiertos"
+ },
+ "/Jobs & Education/Education/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Jobs & Education/Education/Primary & Secondary Schooling (K-12)": {
+  "pt-BR": "Ensino fundamental e médio",
+  "es": "Educación primaria y secundaria"
+ },
+ "/Jobs & Education/Education/Private Tutoring Services": {
+  "pt-BR": "Aulas particulares",
+  "es": "Clases particulares"
+ },
+ "/Jobs & Education/Education/Special Education": {
+  "pt-BR": "Educação especial",
+  "es": "Educación especial"
+ },
+ "/Jobs & Education/Education/Standardized & Admissions Tests": {
+  "pt-BR": "Vestibulares e exames padronizados",
+  "es": "Exámenes estandarizados y de admisión"
+ },
+ "/Jobs & Education/Education/Study Abroad": {
+  "pt-BR": "Intercâmbio e estudo no exterior",
+  "es": "Estudiar en el extranjero"
+ },
+ "/Jobs & Education/Education/Teaching & Classroom Resources": {
+  "pt-BR": "Recursos para professores e sala de aula",
+  "es": "Recursos didácticos y para el aula"
+ },
+ "/Jobs & Education/Education/Training & Certification": {
+  "pt-BR": "Treinamentos e certificações",
+  "es": "Capacitación y certificación"
+ },
+ "/Jobs & Education/Education/Vocational & Continuing Education": {
+  "pt-BR": "Ensino técnico e educação continuada",
+  "es": "Formación profesional y educación continua"
+ },
+ "/Jobs & Education/Internships": {
+  "pt-BR": "Estágios",
+  "es": "Pasantías"
+ },
+ "/Jobs & Education/Jobs": {
+  "pt-BR": "Empregos",
+  "es": "Empleos"
+ },
+ "/Jobs & Education/Jobs/Career Resources & Planning": {
+  "pt-BR": "Recursos e planejamento de carreira",
+  "es": "Recursos y planificación profesional"
+ },
+ "/Jobs & Education/Jobs/Job Listings": {
+  "pt-BR": "Vagas de emprego",
+  "es": "Ofertas de empleo"
+ },
+ "/Jobs & Education/Jobs/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Jobs & Education/Jobs/Resumes & Portfolios": {
+  "pt-BR": "Currículos e portfólios",
+  "es": "Currículums y portafolios"
+ },
+ "/Jobs & Education/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government": {
+  "pt-BR": "Direito e governo",
+  "es": "Derecho y gobierno"
+ },
+ "/Law & Government/Government": {
+  "pt-BR": "Governo",
+  "es": "Gobierno"
+ },
+ "/Law & Government/Government/Courts & Judiciary": {
+  "pt-BR": "Tribunais e Judiciário",
+  "es": "Tribunales y Poder Judicial"
+ },
+ "/Law & Government/Government/Embassies & Consulates": {
+  "pt-BR": "Embaixadas e consulados",
+  "es": "Embajadas y consulados"
+ },
+ "/Law & Government/Government/Executive Branch": {
+  "pt-BR": "Poder Executivo",
+  "es": "Poder Ejecutivo"
+ },
+ "/Law & Government/Government/Government Contracting & Procurement": {
+  "pt-BR": "Licitações e contratos públicos",
+  "es": "Licitaciones y contrataciones públicas"
+ },
+ "/Law & Government/Government/Intelligence & Counterterrorism": {
+  "pt-BR": "Inteligência e contraterrorismo",
+  "es": "Inteligencia y antiterrorismo"
+ },
+ "/Law & Government/Government/Legislative Branch": {
+  "pt-BR": "Poder Legislativo",
+  "es": "Poder Legislativo"
+ },
+ "/Law & Government/Government/Lobbying": {
+  "pt-BR": "Lobby",
+  "es": "Cabildeo"
+ },
+ "/Law & Government/Government/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government/Government/Public Policy": {
+  "pt-BR": "Políticas públicas",
+  "es": "Políticas públicas"
+ },
+ "/Law & Government/Government/Royalty": {
+  "pt-BR": "Realeza",
+  "es": "Realeza"
+ },
+ "/Law & Government/Government/Visa & Immigration": {
+  "pt-BR": "Vistos e imigração",
+  "es": "Visas e inmigración"
+ },
+ "/Law & Government/Legal": {
+  "pt-BR": "Jurídico",
+  "es": "Legal"
+ },
+ "/Law & Government/Legal/Accident & Personal Injury Law": {
+  "pt-BR": "Direito de acidentes e danos pessoais",
+  "es": "Derecho de accidentes y lesiones personales"
+ },
+ "/Law & Government/Legal/Bankruptcy": {
+  "pt-BR": "Falência e recuperação judicial",
+  "es": "Quiebras e insolvencia"
+ },
+ "/Law & Government/Legal/Business & Corporate Law": {
+  "pt-BR": "Direito empresarial e societário",
+  "es": "Derecho mercantil y corporativo"
+ },
+ "/Law & Government/Legal/Constitutional Law & Civil Rights": {
+  "pt-BR": "Direito constitucional e direitos civis",
+  "es": "Derecho constitucional y derechos civiles"
+ },
+ "/Law & Government/Legal/Family Law": {
+  "pt-BR": "Direito de família",
+  "es": "Derecho de familia"
+ },
+ "/Law & Government/Legal/Intellectual Property": {
+  "pt-BR": "Propriedade intelectual",
+  "es": "Propiedad intelectual"
+ },
+ "/Law & Government/Legal/Labor & Employment Law": {
+  "pt-BR": "Direito do trabalho",
+  "es": "Derecho laboral"
+ },
+ "/Law & Government/Legal/Legal Education": {
+  "pt-BR": "Ensino jurídico",
+  "es": "Educación jurídica"
+ },
+ "/Law & Government/Legal/Legal Services": {
+  "pt-BR": "Serviços jurídicos",
+  "es": "Servicios jurídicos"
+ },
+ "/Law & Government/Legal/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government/Legal/Product Liability": {
+  "pt-BR": "Responsabilidade pelo produto",
+  "es": "Responsabilidad por productos"
+ },
+ "/Law & Government/Legal/Real Estate Law": {
+  "pt-BR": "Direito imobiliário",
+  "es": "Derecho inmobiliario"
+ },
+ "/Law & Government/Military": {
+  "pt-BR": "Forças armadas",
+  "es": "Fuerzas armadas"
+ },
+ "/Law & Government/Military/Air Force": {
+  "pt-BR": "Força aérea",
+  "es": "Fuerza aérea"
+ },
+ "/Law & Government/Military/Army": {
+  "pt-BR": "Exército",
+  "es": "Ejército"
+ },
+ "/Law & Government/Military/Marines": {
+  "pt-BR": "Fuzileiros navais",
+  "es": "Infantería de marina"
+ },
+ "/Law & Government/Military/Navy": {
+  "pt-BR": "Marinha",
+  "es": "Armada"
+ },
+ "/Law & Government/Military/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government/Military/Veterans": {
+  "pt-BR": "Veteranos",
+  "es": "Veteranos"
+ },
+ "/Law & Government/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government/Public Safety": {
+  "pt-BR": "Segurança pública",
+  "es": "Seguridad pública"
+ },
+ "/Law & Government/Public Safety/Crime & Justice": {
+  "pt-BR": "Crime e justiça",
+  "es": "Crimen y justicia"
+ },
+ "/Law & Government/Public Safety/Emergency Services": {
+  "pt-BR": "Serviços de emergência",
+  "es": "Servicios de emergencia"
+ },
+ "/Law & Government/Public Safety/Law Enforcement": {
+  "pt-BR": "Policiamento e forças de segurança",
+  "es": "Fuerzas del orden"
+ },
+ "/Law & Government/Public Safety/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government/Public Safety/Security Products & Services": {
+  "pt-BR": "Produtos e serviços de segurança",
+  "es": "Productos y servicios de seguridad"
+ },
+ "/Law & Government/Social Services": {
+  "pt-BR": "Serviços sociais",
+  "es": "Servicios sociales"
+ },
+ "/Law & Government/Social Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Law & Government/Social Services/Welfare & Unemployment": {
+  "pt-BR": "Assistência social e seguro-desemprego",
+  "es": "Asistencia social y desempleo"
+ },
+ "/News": {
+  "pt-BR": "Notícias",
+  "es": "Noticias"
+ },
+ "/News/Business News": {
+  "pt-BR": "Notícias de negócios",
+  "es": "Noticias de negocios"
+ },
+ "/News/Business News/Company News": {
+  "pt-BR": "Notícias de empresas",
+  "es": "Noticias de empresas"
+ },
+ "/News/Business News/Economy News": {
+  "pt-BR": "Notícias de economia",
+  "es": "Noticias de economía"
+ },
+ "/News/Business News/Financial Markets News": {
+  "pt-BR": "Notícias do mercado financeiro",
+  "es": "Noticias de mercados financieros"
+ },
+ "/News/Business News/Fiscal Policy News": {
+  "pt-BR": "Notícias de política fiscal",
+  "es": "Noticias de política fiscal"
+ },
+ "/News/Business News/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/News/Gossip & Tabloid News": {
+  "pt-BR": "Fofocas e imprensa sensacionalista",
+  "es": "Chismes y prensa sensacionalista"
+ },
+ "/News/Gossip & Tabloid News/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/News/Gossip & Tabloid News/Scandals & Investigations": {
+  "pt-BR": "Escândalos e investigações",
+  "es": "Escándalos e investigaciones"
+ },
+ "/News/Health News": {
+  "pt-BR": "Notícias de saúde",
+  "es": "Noticias de salud"
+ },
+ "/News/Local News": {
+  "pt-BR": "Notícias locais",
+  "es": "Noticias locales"
+ },
+ "/News/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/News/Politics": {
+  "pt-BR": "Política",
+  "es": "Política"
+ },
+ "/News/Politics/Campaigns & Elections": {
+  "pt-BR": "Campanhas e eleições",
+  "es": "Campañas y elecciones"
+ },
+ "/News/Politics/Media Critics & Watchdogs": {
+  "pt-BR": "Crítica e observatórios de mídia",
+  "es": "Crítica y observatorios de medios"
+ },
+ "/News/Politics/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/News/Politics/Political Polls & Surveys": {
+  "pt-BR": "Pesquisas eleitorais e de opinião",
+  "es": "Encuestas políticas y de opinión"
+ },
+ "/News/Sports News": {
+  "pt-BR": "Notícias de esportes",
+  "es": "Noticias deportivas"
+ },
+ "/News/Technology News": {
+  "pt-BR": "Notícias de tecnologia",
+  "es": "Noticias de tecnología"
+ },
+ "/News/Weather": {
+  "pt-BR": "Previsão do tempo",
+  "es": "Pronóstico del tiempo"
+ },
+ "/News/World News": {
+  "pt-BR": "Notícias internacionais",
+  "es": "Noticias internacionales"
+ },
+ "/Online Communities": {
+  "pt-BR": "Comunidades online",
+  "es": "Comunidades en línea"
+ },
+ "/Online Communities/Blogging Resources & Services": {
+  "pt-BR": "Recursos e serviços para blogs",
+  "es": "Recursos y servicios para blogs"
+ },
+ "/Online Communities/Dating & Personals": {
+  "pt-BR": "Namoro e relacionamentos",
+  "es": "Citas y relaciones"
+ },
+ "/Online Communities/Dating & Personals/Matrimonial Services": {
+  "pt-BR": "Agências matrimoniais",
+  "es": "Agencias matrimoniales"
+ },
+ "/Online Communities/Dating & Personals/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Online Communities/Dating & Personals/Personals": {
+  "pt-BR": "Anúncios pessoais",
+  "es": "Anuncios personales"
+ },
+ "/Online Communities/Dating & Personals/Photo Rating Sites": {
+  "pt-BR": "Sites de avaliação de fotos",
+  "es": "Sitios de calificación de fotos"
+ },
+ "/Online Communities/File Sharing & Hosting": {
+  "pt-BR": "Compartilhamento e hospedagem de arquivos",
+  "es": "Intercambio y alojamiento de archivos"
+ },
+ "/Online Communities/Online Goodies": {
+  "pt-BR": "Extras online",
+  "es": "Extras en línea"
+ },
+ "/Online Communities/Online Goodies/Clip Art & Animated GIFs": {
+  "pt-BR": "Clip-art e GIFs animados",
+  "es": "Clipart y GIF animados"
+ },
+ "/Online Communities/Online Goodies/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Online Communities/Online Goodies/Skins, Themes & Wallpapers": {
+  "pt-BR": "Skins, temas e papéis de parede",
+  "es": "Skins, temas y fondos de pantalla"
+ },
+ "/Online Communities/Online Goodies/Social Network Apps & Add-Ons": {
+  "pt-BR": "Aplicativos e complementos para redes sociais",
+  "es": "Aplicaciones y complementos para redes sociales"
+ },
+ "/Online Communities/Online Journals & Personal Sites": {
+  "pt-BR": "Diários online e sites pessoais",
+  "es": "Diarios en línea y sitios personales"
+ },
+ "/Online Communities/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Online Communities/Photo & Video Sharing": {
+  "pt-BR": "Compartilhamento de fotos e vídeos",
+  "es": "Compartir fotos y videos"
+ },
+ "/Online Communities/Photo & Video Sharing/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Online Communities/Photo & Video Sharing/Photo & Image Sharing": {
+  "pt-BR": "Compartilhamento de fotos e imagens",
+  "es": "Compartir fotos e imágenes"
+ },
+ "/Online Communities/Photo & Video Sharing/Video Sharing": {
+  "pt-BR": "Compartilhamento de vídeos",
+  "es": "Compartir videos"
+ },
+ "/Online Communities/Social Networks": {
+  "pt-BR": "Redes sociais",
+  "es": "Redes sociales"
+ },
+ "/Online Communities/Virtual Worlds": {
+  "pt-BR": "Mundos virtuais",
+  "es": "Mundos virtuales"
+ },
+ "/People & Society": {
+  "pt-BR": "Pessoas e sociedade",
+  "es": "Personas y sociedad"
+ },
+ "/People & Society/Family & Relationships": {
+  "pt-BR": "Família e relacionamentos",
+  "es": "Familia y relaciones"
+ },
+ "/People & Society/Family & Relationships/Etiquette": {
+  "pt-BR": "Etiqueta",
+  "es": "Etiqueta"
+ },
+ "/People & Society/Family & Relationships/Family": {
+  "pt-BR": "Família",
+  "es": "Familia"
+ },
+ "/People & Society/Family & Relationships/Family/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/People & Society/Family & Relationships/Family/Parenting": {
+  "pt-BR": "Criação de filhos",
+  "es": "Crianza"
+ },
+ "/People & Society/Family & Relationships/Family/Parenting/Babies & Toddlers": {
+  "pt-BR": "Bebês e crianças pequenas",
+  "es": "Bebés y niños pequeños"
+ },
+ "/People & Society/Family & Relationships/Family/Parenting/Babies & Toddlers/Nursery & Playroom": {
+  "pt-BR": "Quarto de bebê e brinquedoteca",
+  "es": "Habitación del bebé y cuarto de juegos"
+ },
+ "/People & Society/Family & Relationships/Marriage": {
+  "pt-BR": "Casamento",
+  "es": "Matrimonio"
+ },
+ "/People & Society/Family & Relationships/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/People & Society/Family & Relationships/Romance": {
+  "pt-BR": "Romance",
+  "es": "Romance"
+ },
+ "/People & Society/Family & Relationships/Troubled Relationships": {
+  "pt-BR": "Relacionamentos em crise",
+  "es": "Relaciones en crisis"
+ },
+ "/People & Society/Kids & Teens": {
+  "pt-BR": "Crianças e adolescentes",
+  "es": "Niños y adolescentes"
+ },
+ "/People & Society/Kids & Teens/Children's Interests": {
+  "pt-BR": "Interesses infantis",
+  "es": "Intereses infantiles"
+ },
+ "/People & Society/Kids & Teens/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/People & Society/Kids & Teens/Teen Interests": {
+  "pt-BR": "Interesses dos adolescentes",
+  "es": "Intereses de los adolescentes"
+ },
+ "/People & Society/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/People & Society/Religion & Belief": {
+  "pt-BR": "Religião e crenças",
+  "es": "Religión y creencias"
+ },
+ "/People & Society/Self-Help & Motivational": {
+  "pt-BR": "Autoajuda e motivação",
+  "es": "Autoayuda y motivación"
+ },
+ "/People & Society/Seniors & Retirement": {
+  "pt-BR": "Terceira idade e aposentadoria",
+  "es": "Personas mayores y jubilación"
+ },
+ "/People & Society/Social Issues & Advocacy": {
+  "pt-BR": "Questões sociais e ativismo",
+  "es": "Problemas sociales y activismo"
+ },
+ "/People & Society/Social Issues & Advocacy/Charity & Philanthropy": {
+  "pt-BR": "Caridade e filantropia",
+  "es": "Caridad y filantropía"
+ },
+ "/People & Society/Social Issues & Advocacy/Discrimination & Identity Relations": {
+  "pt-BR": "Discriminação e relações identitárias",
+  "es": "Discriminación y relaciones de identidad"
+ },
+ "/People & Society/Social Issues & Advocacy/Drug Laws & Policy": {
+  "pt-BR": "Leis e políticas sobre drogas",
+  "es": "Leyes y políticas de drogas"
+ },
+ "/People & Society/Social Issues & Advocacy/Ethics": {
+  "pt-BR": "Ética",
+  "es": "Ética"
+ },
+ "/People & Society/Social Issues & Advocacy/Green Living & Environmental Issues": {
+  "pt-BR": "Vida sustentável e questões ambientais",
+  "es": "Vida sostenible y problemas ambientales"
+ },
+ "/People & Society/Social Issues & Advocacy/Housing & Development": {
+  "pt-BR": "Habitação e desenvolvimento urbano",
+  "es": "Vivienda y desarrollo urbano"
+ },
+ "/People & Society/Social Issues & Advocacy/Human Rights & Liberties": {
+  "pt-BR": "Direitos humanos e liberdades",
+  "es": "Derechos humanos y libertades"
+ },
+ "/People & Society/Social Issues & Advocacy/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/People & Society/Social Issues & Advocacy/Poverty & Hunger": {
+  "pt-BR": "Pobreza e fome",
+  "es": "Pobreza y hambre"
+ },
+ "/People & Society/Social Issues & Advocacy/Work & Labor Issues": {
+  "pt-BR": "Questões trabalhistas",
+  "es": "Cuestiones laborales"
+ },
+ "/People & Society/Social Sciences": {
+  "pt-BR": "Ciências sociais",
+  "es": "Ciencias sociales"
+ },
+ "/People & Society/Social Sciences/Anthropology": {
+  "pt-BR": "Antropologia",
+  "es": "Antropología"
+ },
+ "/People & Society/Social Sciences/Archaeology": {
+  "pt-BR": "Arqueologia",
+  "es": "Arqueología"
+ },
+ "/People & Society/Social Sciences/Communications & Media Studies": {
+  "pt-BR": "Comunicação e estudos de mídia",
+  "es": "Comunicación y estudios de medios"
+ },
+ "/People & Society/Social Sciences/Demographics": {
+  "pt-BR": "Demografia",
+  "es": "Demografía"
+ },
+ "/People & Society/Social Sciences/Economics": {
+  "pt-BR": "Economia",
+  "es": "Economía"
+ },
+ "/People & Society/Social Sciences/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/People & Society/Social Sciences/Political Science": {
+  "pt-BR": "Ciência política",
+  "es": "Ciencia política"
+ },
+ "/People & Society/Social Sciences/Psychology": {
+  "pt-BR": "Psicologia",
+  "es": "Psicología"
+ },
+ "/People & Society/Subcultures & Niche Interests": {
+  "pt-BR": "Subculturas e interesses de nicho",
+  "es": "Subculturas e intereses de nicho"
+ },
+ "/Pets & Animals": {
+  "pt-BR": "Animais de estimação e animais",
+  "es": "Mascotas y animales"
+ },
+ "/Pets & Animals/Animal Products & Services": {
+  "pt-BR": "Produtos e serviços para animais",
+  "es": "Productos y servicios para animales"
+ },
+ "/Pets & Animals/Animal Products & Services/Animal Welfare": {
+  "pt-BR": "Bem-estar animal",
+  "es": "Bienestar animal"
+ },
+ "/Pets & Animals/Animal Products & Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Pets & Animals/Animal Products & Services/Pet Food & Pet Care Supplies": {
+  "pt-BR": "Ração e produtos para pets",
+  "es": "Alimento y productos para mascotas"
+ },
+ "/Pets & Animals/Animal Products & Services/Veterinarians": {
+  "pt-BR": "Veterinários",
+  "es": "Veterinarios"
+ },
+ "/Pets & Animals/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Pets & Animals/Pets": {
+  "pt-BR": "Animais de estimação",
+  "es": "Mascotas"
+ },
+ "/Pets & Animals/Pets/Birds": {
+  "pt-BR": "Aves",
+  "es": "Aves"
+ },
+ "/Pets & Animals/Pets/Cats": {
+  "pt-BR": "Gatos",
+  "es": "Gatos"
+ },
+ "/Pets & Animals/Pets/Dogs": {
+  "pt-BR": "Cães",
+  "es": "Perros"
+ },
+ "/Pets & Animals/Pets/Exotic Pets": {
+  "pt-BR": "Animais exóticos",
+  "es": "Mascotas exóticas"
+ },
+ "/Pets & Animals/Pets/Fish & Aquaria": {
+  "pt-BR": "Peixes e aquários",
+  "es": "Peces y acuarios"
+ },
+ "/Pets & Animals/Pets/Horses": {
+  "pt-BR": "Cavalos",
+  "es": "Caballos"
+ },
+ "/Pets & Animals/Pets/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Pets & Animals/Pets/Rabbits & Rodents": {
+  "pt-BR": "Coelhos e roedores",
+  "es": "Conejos y roedores"
+ },
+ "/Pets & Animals/Pets/Reptiles & Amphibians": {
+  "pt-BR": "Répteis e anfíbios",
+  "es": "Reptiles y anfibios"
+ },
+ "/Pets & Animals/Wildlife": {
+  "pt-BR": "Vida selvagem",
+  "es": "Vida silvestre"
+ },
+ "/Real Estate": {
+  "pt-BR": "Imóveis",
+  "es": "Bienes raíces"
+ },
+ "/Real Estate/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Real Estate/Property Development": {
+  "pt-BR": "Incorporação imobiliária",
+  "es": "Desarrollo inmobiliario"
+ },
+ "/Real Estate/Real Estate Listings": {
+  "pt-BR": "Anúncios de imóveis",
+  "es": "Anuncios inmobiliarios"
+ },
+ "/Real Estate/Real Estate Listings/Bank-Owned & Foreclosed Properties": {
+  "pt-BR": "Imóveis retomados e de leilão",
+  "es": "Propiedades embargadas y adjudicadas por bancos"
+ },
+ "/Real Estate/Real Estate Listings/Commercial Properties": {
+  "pt-BR": "Imóveis comerciais",
+  "es": "Propiedades comerciales"
+ },
+ "/Real Estate/Real Estate Listings/Lots & Land": {
+  "pt-BR": "Lotes e terrenos",
+  "es": "Lotes y terrenos"
+ },
+ "/Real Estate/Real Estate Listings/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Real Estate/Real Estate Listings/Residential Rentals": {
+  "pt-BR": "Aluguel de imóveis residenciais",
+  "es": "Alquiler de viviendas"
+ },
+ "/Real Estate/Real Estate Listings/Residential Sales": {
+  "pt-BR": "Venda de imóveis residenciais",
+  "es": "Venta de viviendas"
+ },
+ "/Real Estate/Real Estate Listings/Timeshares & Vacation Properties": {
+  "pt-BR": "Multipropriedade e imóveis de temporada",
+  "es": "Tiempo compartido y propiedades vacacionales"
+ },
+ "/Real Estate/Real Estate Services": {
+  "pt-BR": "Serviços imobiliários",
+  "es": "Servicios inmobiliarios"
+ },
+ "/Real Estate/Real Estate Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Real Estate/Real Estate Services/Property Inspections & Appraisals": {
+  "pt-BR": "Vistoria e avaliação de imóveis",
+  "es": "Inspección y tasación de propiedades"
+ },
+ "/Real Estate/Real Estate Services/Property Management": {
+  "pt-BR": "Administração de imóveis",
+  "es": "Administración de propiedades"
+ },
+ "/Real Estate/Real Estate Services/Real Estate Agencies": {
+  "pt-BR": "Imobiliárias",
+  "es": "Agencias inmobiliarias"
+ },
+ "/Real Estate/Real Estate Services/Real Estate Title & Escrow": {
+  "pt-BR": "Escrituras e registro de imóveis",
+  "es": "Títulos de propiedad y depósito en garantía"
+ },
+ "/Reference": {
+  "pt-BR": "Referência",
+  "es": "Referencia"
+ },
+ "/Reference/Directories & Listings": {
+  "pt-BR": "Diretórios e listas",
+  "es": "Directorios y listados"
+ },
+ "/Reference/Directories & Listings/Business & Personal Listings": {
+  "pt-BR": "Guias de empresas e pessoas",
+  "es": "Directorios de empresas y personas"
+ },
+ "/Reference/Directories & Listings/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/General Reference": {
+  "pt-BR": "Referência geral",
+  "es": "Referencia general"
+ },
+ "/Reference/General Reference/Biographies & Quotations": {
+  "pt-BR": "Biografias e citações",
+  "es": "Biografías y citas"
+ },
+ "/Reference/General Reference/Calculators & Reference Tools": {
+  "pt-BR": "Calculadoras e ferramentas de consulta",
+  "es": "Calculadoras y herramientas de consulta"
+ },
+ "/Reference/General Reference/Dictionaries & Encyclopedias": {
+  "pt-BR": "Dicionários e enciclopédias",
+  "es": "Diccionarios y enciclopedias"
+ },
+ "/Reference/General Reference/Educational Resources": {
+  "pt-BR": "Recursos educacionais",
+  "es": "Recursos educativos"
+ },
+ "/Reference/General Reference/Forms Guides & Templates": {
+  "pt-BR": "Formulários, guias e modelos",
+  "es": "Formularios, guías y plantillas"
+ },
+ "/Reference/General Reference/How-To, DIY & Expert Content": {
+  "pt-BR": "Tutoriais, faça você mesmo e conteúdo especializado",
+  "es": "Tutoriales, bricolaje y contenido especializado"
+ },
+ "/Reference/General Reference/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/General Reference/Public Records": {
+  "pt-BR": "Registros públicos",
+  "es": "Registros públicos"
+ },
+ "/Reference/General Reference/Time & Calendars": {
+  "pt-BR": "Hora e calendários",
+  "es": "Hora y calendarios"
+ },
+ "/Reference/Geographic Reference": {
+  "pt-BR": "Referência geográfica",
+  "es": "Referencia geográfica"
+ },
+ "/Reference/Geographic Reference/Maps": {
+  "pt-BR": "Mapas",
+  "es": "Mapas"
+ },
+ "/Reference/Geographic Reference/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/Humanities": {
+  "pt-BR": "Ciências humanas",
+  "es": "Humanidades"
+ },
+ "/Reference/Humanities/History": {
+  "pt-BR": "História",
+  "es": "Historia"
+ },
+ "/Reference/Humanities/Myth & Folklore": {
+  "pt-BR": "Mitologia e folclore",
+  "es": "Mitología y folclore"
+ },
+ "/Reference/Humanities/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/Humanities/Philosophy": {
+  "pt-BR": "Filosofia",
+  "es": "Filosofía"
+ },
+ "/Reference/Language Resources": {
+  "pt-BR": "Recursos de idiomas",
+  "es": "Recursos de idiomas"
+ },
+ "/Reference/Language Resources/Foreign Language Resources": {
+  "pt-BR": "Recursos para línguas estrangeiras",
+  "es": "Recursos para idiomas extranjeros"
+ },
+ "/Reference/Language Resources/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/Libraries & Museums": {
+  "pt-BR": "Bibliotecas e museus",
+  "es": "Bibliotecas y museos"
+ },
+ "/Reference/Libraries & Museums/Libraries": {
+  "pt-BR": "Bibliotecas",
+  "es": "Bibliotecas"
+ },
+ "/Reference/Libraries & Museums/Museums": {
+  "pt-BR": "Museus",
+  "es": "Museos"
+ },
+ "/Reference/Libraries & Museums/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Reference/Technical Reference": {
+  "pt-BR": "Referência técnica",
+  "es": "Referencia técnica"
+ },
+ "/Science": {
+  "pt-BR": "Ciência",
+  "es": "Ciencia"
+ },
+ "/Science/Astronomy": {
+  "pt-BR": "Astronomia",
+  "es": "Astronomía"
+ },
+ "/Science/Biological Sciences": {
+  "pt-BR": "Ciências biológicas",
+  "es": "Ciencias biológicas"
+ },
+ "/Science/Biological Sciences/Genetics": {
+  "pt-BR": "Genética",
+  "es": "Genética"
+ },
+ "/Science/Biological Sciences/Neuroscience": {
+  "pt-BR": "Neurociência",
+  "es": "Neurociencia"
+ },
+ "/Science/Biological Sciences/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Chemistry": {
+  "pt-BR": "Química",
+  "es": "Química"
+ },
+ "/Science/Computer Science": {
+  "pt-BR": "Ciência da computação",
+  "es": "Informática"
+ },
+ "/Science/Computer Science/Machine Learning & Artificial Intelligence": {
+  "pt-BR": "Machine learning e inteligência artificial",
+  "es": "Aprendizaje automático e inteligencia artificial"
+ },
+ "/Science/Computer Science/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Earth Sciences": {
+  "pt-BR": "Ciências da Terra",
+  "es": "Ciencias de la Tierra"
+ },
+ "/Science/Earth Sciences/Atmospheric Science": {
+  "pt-BR": "Ciências atmosféricas",
+  "es": "Ciencias atmosféricas"
+ },
+ "/Science/Earth Sciences/Geology": {
+  "pt-BR": "Geologia",
+  "es": "Geología"
+ },
+ "/Science/Earth Sciences/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Earth Sciences/Paleontology": {
+  "pt-BR": "Paleontologia",
+  "es": "Paleontología"
+ },
+ "/Science/Ecology & Environment": {
+  "pt-BR": "Ecologia e meio ambiente",
+  "es": "Ecología y medio ambiente"
+ },
+ "/Science/Ecology & Environment/Climate Change & Global Warming": {
+  "pt-BR": "Mudanças climáticas e aquecimento global",
+  "es": "Cambio climático y calentamiento global"
+ },
+ "/Science/Ecology & Environment/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Engineering & Technology": {
+  "pt-BR": "Engenharia e tecnologia",
+  "es": "Ingeniería y tecnología"
+ },
+ "/Science/Engineering & Technology/Augmented & Virtual Reality": {
+  "pt-BR": "Realidade aumentada e virtual",
+  "es": "Realidad aumentada y virtual"
+ },
+ "/Science/Engineering & Technology/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Engineering & Technology/Robotics": {
+  "pt-BR": "Robótica",
+  "es": "Robótica"
+ },
+ "/Science/Mathematics": {
+  "pt-BR": "Matemática",
+  "es": "Matemáticas"
+ },
+ "/Science/Mathematics/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Mathematics/Statistics": {
+  "pt-BR": "Estatística",
+  "es": "Estadística"
+ },
+ "/Science/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Science/Physics": {
+  "pt-BR": "Física",
+  "es": "Física"
+ },
+ "/Science/Scientific Equipment": {
+  "pt-BR": "Equipamentos científicos",
+  "es": "Equipos científicos"
+ },
+ "/Science/Scientific Institutions": {
+  "pt-BR": "Instituições científicas",
+  "es": "Instituciones científicas"
+ },
+ "/Sensitive Subjects": {
+  "pt-BR": "Assuntos sensíveis",
+  "es": "Temas delicados"
+ },
+ "/Sensitive Subjects/Accidents & Disasters": {
+  "pt-BR": "Acidentes e desastres",
+  "es": "Accidentes y desastres"
+ },
+ "/Sensitive Subjects/Death & Tragedy": {
+  "pt-BR": "Morte e tragédia",
+  "es": "Muerte y tragedia"
+ },
+ "/Sensitive Subjects/Firearms & Weapons": {
+  "pt-BR": "Armas de fogo e armamentos",
+  "es": "Armas de fuego y armamento"
+ },
+ "/Sensitive Subjects/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sensitive Subjects/Recreational Drugs": {
+  "pt-BR": "Drogas recreativas",
+  "es": "Drogas recreativas"
+ },
+ "/Sensitive Subjects/Self-Harm": {
+  "pt-BR": "Automutilação",
+  "es": "Autolesiones"
+ },
+ "/Sensitive Subjects/Violence & Abuse": {
+  "pt-BR": "Violência e abuso",
+  "es": "Violencia y abuso"
+ },
+ "/Sensitive Subjects/War & Conflict": {
+  "pt-BR": "Guerras e conflitos",
+  "es": "Guerras y conflictos"
+ },
+ "/Shopping": {
+  "pt-BR": "Compras",
+  "es": "Compras"
+ },
+ "/Shopping/Antiques & Collectibles": {
+  "pt-BR": "Antiguidades e colecionáveis",
+  "es": "Antigüedades y objetos de colección"
+ },
+ "/Shopping/Apparel": {
+  "pt-BR": "Vestuário",
+  "es": "Ropa"
+ },
+ "/Shopping/Apparel/Apparel Services": {
+  "pt-BR": "Serviços de vestuário",
+  "es": "Servicios de confección y arreglo de ropa"
+ },
+ "/Shopping/Apparel/Athletic Apparel": {
+  "pt-BR": "Roupas esportivas",
+  "es": "Ropa deportiva"
+ },
+ "/Shopping/Apparel/Casual Apparel": {
+  "pt-BR": "Roupas casuais",
+  "es": "Ropa casual"
+ },
+ "/Shopping/Apparel/Children's Clothing": {
+  "pt-BR": "Roupas infantis",
+  "es": "Ropa infantil"
+ },
+ "/Shopping/Apparel/Clothing Accessories": {
+  "pt-BR": "Acessórios de moda",
+  "es": "Accesorios de moda"
+ },
+ "/Shopping/Apparel/Costumes": {
+  "pt-BR": "Fantasias",
+  "es": "Disfraces"
+ },
+ "/Shopping/Apparel/Eyewear": {
+  "pt-BR": "Óculos",
+  "es": "Anteojos"
+ },
+ "/Shopping/Apparel/Footwear": {
+  "pt-BR": "Calçados",
+  "es": "Calzado"
+ },
+ "/Shopping/Apparel/Formal Wear": {
+  "pt-BR": "Roupas de festa e trajes formais",
+  "es": "Ropa formal"
+ },
+ "/Shopping/Apparel/Headwear": {
+  "pt-BR": "Chapéus e bonés",
+  "es": "Sombreros y gorras"
+ },
+ "/Shopping/Apparel/Men's Clothing": {
+  "pt-BR": "Roupas masculinas",
+  "es": "Ropa para hombre"
+ },
+ "/Shopping/Apparel/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Apparel/Outerwear": {
+  "pt-BR": "Casacos e jaquetas",
+  "es": "Abrigos y chaquetas"
+ },
+ "/Shopping/Apparel/Pants & Shorts": {
+  "pt-BR": "Calças e bermudas",
+  "es": "Pantalones y shorts"
+ },
+ "/Shopping/Apparel/Shirts & Tops": {
+  "pt-BR": "Camisas e blusas",
+  "es": "Camisas y blusas"
+ },
+ "/Shopping/Apparel/Sleepwear": {
+  "pt-BR": "Pijamas e roupas de dormir",
+  "es": "Pijamas y ropa de dormir"
+ },
+ "/Shopping/Apparel/Suits & Business Attire": {
+  "pt-BR": "Ternos e roupa social",
+  "es": "Trajes y ropa de oficina"
+ },
+ "/Shopping/Apparel/Swimwear": {
+  "pt-BR": "Moda praia",
+  "es": "Trajes de baño"
+ },
+ "/Shopping/Apparel/Undergarments": {
+  "pt-BR": "Roupas íntimas",
+  "es": "Ropa interior"
+ },
+ "/Shopping/Apparel/Uniforms & Workwear": {
+  "pt-BR": "Uniformes e roupas de trabalho",
+  "es": "Uniformes y ropa de trabajo"
+ },
+ "/Shopping/Apparel/Women's Clothing": {
+  "pt-BR": "Roupas femininas",
+  "es": "Ropa para mujer"
+ },
+ "/Shopping/Auctions": {
+  "pt-BR": "Leilões",
+  "es": "Subastas"
+ },
+ "/Shopping/Classifieds": {
+  "pt-BR": "Classificados",
+  "es": "Clasificados"
+ },
+ "/Shopping/Consumer Resources": {
+  "pt-BR": "Recursos para o consumidor",
+  "es": "Recursos para el consumidor"
+ },
+ "/Shopping/Consumer Resources/Consumer Advocacy & Protection": {
+  "pt-BR": "Defesa e proteção do consumidor",
+  "es": "Defensa y protección del consumidor"
+ },
+ "/Shopping/Consumer Resources/Coupons & Discount Offers": {
+  "pt-BR": "Cupons e ofertas de desconto",
+  "es": "Cupones y ofertas de descuento"
+ },
+ "/Shopping/Consumer Resources/Customer Services": {
+  "pt-BR": "Atendimento ao cliente",
+  "es": "Atención al cliente"
+ },
+ "/Shopping/Consumer Resources/Identity Theft Protection": {
+  "pt-BR": "Proteção contra roubo de identidade",
+  "es": "Protección contra el robo de identidad"
+ },
+ "/Shopping/Consumer Resources/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Consumer Resources/Product Reviews & Price Comparisons": {
+  "pt-BR": "Avaliações de produtos e comparação de preços",
+  "es": "Reseñas de productos y comparación de precios"
+ },
+ "/Shopping/Discount & Outlet Stores": {
+  "pt-BR": "Lojas de descontos e outlets",
+  "es": "Tiendas de descuento y outlets"
+ },
+ "/Shopping/Entertainment Media": {
+  "pt-BR": "Mídia de entretenimento",
+  "es": "Medios de entretenimiento"
+ },
+ "/Shopping/Entertainment Media/Entertainment Media Rentals": {
+  "pt-BR": "Locação de mídia de entretenimento",
+  "es": "Alquiler de medios de entretenimiento"
+ },
+ "/Shopping/Entertainment Media/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Gifts & Special Event Items": {
+  "pt-BR": "Presentes e artigos para ocasiões especiais",
+  "es": "Regalos y artículos para ocasiones especiales"
+ },
+ "/Shopping/Gifts & Special Event Items/Custom & Personalized Items": {
+  "pt-BR": "Produtos personalizados",
+  "es": "Artículos personalizados"
+ },
+ "/Shopping/Gifts & Special Event Items/Flowers": {
+  "pt-BR": "Flores",
+  "es": "Flores"
+ },
+ "/Shopping/Gifts & Special Event Items/Gifts": {
+  "pt-BR": "Presentes",
+  "es": "Regalos"
+ },
+ "/Shopping/Gifts & Special Event Items/Greeting Cards": {
+  "pt-BR": "Cartões comemorativos",
+  "es": "Tarjetas de felicitación"
+ },
+ "/Shopping/Gifts & Special Event Items/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Gifts & Special Event Items/Party & Holiday Supplies": {
+  "pt-BR": "Artigos para festas e datas comemorativas",
+  "es": "Artículos para fiestas y celebraciones"
+ },
+ "/Shopping/Green & Eco-Friendly Shopping": {
+  "pt-BR": "Compras sustentáveis",
+  "es": "Compras sostenibles"
+ },
+ "/Shopping/Luxury Goods": {
+  "pt-BR": "Artigos de luxo",
+  "es": "Artículos de lujo"
+ },
+ "/Shopping/Mass Merchants & Department Stores": {
+  "pt-BR": "Hipermercados e lojas de departamento",
+  "es": "Hipermercados y tiendas departamentales"
+ },
+ "/Shopping/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Photo & Video Services": {
+  "pt-BR": "Serviços de foto e vídeo",
+  "es": "Servicios de foto y video"
+ },
+ "/Shopping/Photo & Video Services/Event & Studio Photography": {
+  "pt-BR": "Fotografia de eventos e estúdio",
+  "es": "Fotografía de eventos y de estudio"
+ },
+ "/Shopping/Photo & Video Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Photo & Video Services/Photo Printing Services": {
+  "pt-BR": "Revelação e impressão de fotos",
+  "es": "Servicios de impresión de fotos"
+ },
+ "/Shopping/Photo & Video Services/Stock Photography": {
+  "pt-BR": "Banco de imagens",
+  "es": "Bancos de imágenes"
+ },
+ "/Shopping/Shopping Portals": {
+  "pt-BR": "Portais de compras",
+  "es": "Portales de compras"
+ },
+ "/Shopping/Swap Meets & Outdoor Markets": {
+  "pt-BR": "Feiras livres e mercados de rua",
+  "es": "Tianguis y mercados al aire libre"
+ },
+ "/Shopping/Tobacco & Vaping Products": {
+  "pt-BR": "Produtos de tabaco e vape",
+  "es": "Productos de tabaco y vapeo"
+ },
+ "/Shopping/Toys": {
+  "pt-BR": "Brinquedos",
+  "es": "Juguetes"
+ },
+ "/Shopping/Toys/Action Figures": {
+  "pt-BR": "Bonecos de ação",
+  "es": "Figuras de acción"
+ },
+ "/Shopping/Toys/Building Toys": {
+  "pt-BR": "Brinquedos de montar",
+  "es": "Juguetes de construcción"
+ },
+ "/Shopping/Toys/Die-cast & Toy Vehicles": {
+  "pt-BR": "Miniaturas e carrinhos de brinquedo",
+  "es": "Autos de juguete y modelos a escala"
+ },
+ "/Shopping/Toys/Dolls & Accessories": {
+  "pt-BR": "Bonecas e acessórios",
+  "es": "Muñecas y accesorios"
+ },
+ "/Shopping/Toys/Educational Toys": {
+  "pt-BR": "Brinquedos educativos",
+  "es": "Juguetes educativos"
+ },
+ "/Shopping/Toys/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Shopping/Toys/Outdoor Toys & Play Equipment": {
+  "pt-BR": "Brinquedos para área externa e playgrounds",
+  "es": "Juguetes de exterior y juegos infantiles"
+ },
+ "/Shopping/Toys/Puppets": {
+  "pt-BR": "Fantoches",
+  "es": "Títeres"
+ },
+ "/Shopping/Toys/Ride-On Toys & Wagons": {
+  "pt-BR": "Brinquedos de montar e carrinhos de puxar",
+  "es": "Juguetes montables y carritos"
+ },
+ "/Shopping/Toys/Stuffed Toys": {
+  "pt-BR": "Bichos de pelúcia",
+  "es": "Peluches"
+ },
+ "/Shopping/Wholesalers & Liquidators": {
+  "pt-BR": "Atacadistas e liquidadoras",
+  "es": "Mayoristas y liquidadores"
+ },
+ "/Sports": {
+  "pt-BR": "Esportes",
+  "es": "Deportes"
+ },
+ "/Sports/Animal Sports": {
+  "pt-BR": "Esportes com animais",
+  "es": "Deportes con animales"
+ },
+ "/Sports/Animal Sports/Equestrian": {
+  "pt-BR": "Hipismo",
+  "es": "Equitación"
+ },
+ "/Sports/Animal Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/College Sports": {
+  "pt-BR": "Esportes universitários",
+  "es": "Deportes universitarios"
+ },
+ "/Sports/Combat Sports": {
+  "pt-BR": "Esportes de combate",
+  "es": "Deportes de combate"
+ },
+ "/Sports/Combat Sports/Boxing": {
+  "pt-BR": "Boxe",
+  "es": "Boxeo"
+ },
+ "/Sports/Combat Sports/Fencing": {
+  "pt-BR": "Esgrima",
+  "es": "Esgrima"
+ },
+ "/Sports/Combat Sports/Martial Arts": {
+  "pt-BR": "Artes marciais",
+  "es": "Artes marciales"
+ },
+ "/Sports/Combat Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Combat Sports/Wrestling": {
+  "pt-BR": "Luta livre",
+  "es": "Lucha libre"
+ },
+ "/Sports/Extreme Sports": {
+  "pt-BR": "Esportes radicais",
+  "es": "Deportes extremos"
+ },
+ "/Sports/Extreme Sports/Climbing & Mountaineering": {
+  "pt-BR": "Escalada e montanhismo",
+  "es": "Escalada y montañismo"
+ },
+ "/Sports/Extreme Sports/Drag & Street Racing": {
+  "pt-BR": "Arrancada e rachas",
+  "es": "Arrancones y carreras callejeras"
+ },
+ "/Sports/Extreme Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Extreme Sports/Stunts & Dangerous Feats": {
+  "pt-BR": "Acrobacias e façanhas perigosas",
+  "es": "Acrobacias y hazañas peligrosas"
+ },
+ "/Sports/Fantasy Sports": {
+  "pt-BR": "Fantasy sports",
+  "es": "Deportes de fantasía"
+ },
+ "/Sports/Individual Sports": {
+  "pt-BR": "Esportes individuais",
+  "es": "Deportes individuales"
+ },
+ "/Sports/Individual Sports/Bowling": {
+  "pt-BR": "Boliche",
+  "es": "Bolos"
+ },
+ "/Sports/Individual Sports/Cycling": {
+  "pt-BR": "Ciclismo",
+  "es": "Ciclismo"
+ },
+ "/Sports/Individual Sports/Golf": {
+  "pt-BR": "Golfe",
+  "es": "Golf"
+ },
+ "/Sports/Individual Sports/Gymnastics": {
+  "pt-BR": "Ginástica",
+  "es": "Gimnasia"
+ },
+ "/Sports/Individual Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Individual Sports/Racquet Sports": {
+  "pt-BR": "Esportes de raquete",
+  "es": "Deportes de raqueta"
+ },
+ "/Sports/Individual Sports/Running & Walking": {
+  "pt-BR": "Corrida e caminhada",
+  "es": "Correr y caminar"
+ },
+ "/Sports/Individual Sports/Skate Sports": {
+  "pt-BR": "Esportes sobre rodas e patins",
+  "es": "Deportes de patinaje"
+ },
+ "/Sports/Individual Sports/Track & Field": {
+  "pt-BR": "Atletismo",
+  "es": "Atletismo"
+ },
+ "/Sports/International Sports Competitions": {
+  "pt-BR": "Competições esportivas internacionais",
+  "es": "Competencias deportivas internacionales"
+ },
+ "/Sports/International Sports Competitions/Olympics": {
+  "pt-BR": "Jogos Olímpicos",
+  "es": "Juegos Olímpicos"
+ },
+ "/Sports/International Sports Competitions/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Motor Sports": {
+  "pt-BR": "Esportes a motor",
+  "es": "Deportes de motor"
+ },
+ "/Sports/Motor Sports/Auto Racing": {
+  "pt-BR": "Automobilismo",
+  "es": "Automovilismo"
+ },
+ "/Sports/Motor Sports/Motorcycle Racing": {
+  "pt-BR": "Motociclismo",
+  "es": "Motociclismo"
+ },
+ "/Sports/Motor Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Sport Scores & Statistics": {
+  "pt-BR": "Resultados e estatísticas esportivas",
+  "es": "Resultados y estadísticas deportivas"
+ },
+ "/Sports/Sporting Goods": {
+  "pt-BR": "Artigos esportivos",
+  "es": "Artículos deportivos"
+ },
+ "/Sports/Sporting Goods/American Football Equipment": {
+  "pt-BR": "Equipamentos de futebol americano",
+  "es": "Equipo de fútbol americano"
+ },
+ "/Sports/Sporting Goods/Baseball Equipment": {
+  "pt-BR": "Equipamentos de beisebol",
+  "es": "Equipo de béisbol"
+ },
+ "/Sports/Sporting Goods/Basketball Equipment": {
+  "pt-BR": "Equipamentos de basquete",
+  "es": "Equipo de baloncesto"
+ },
+ "/Sports/Sporting Goods/Bowling Equipment": {
+  "pt-BR": "Equipamentos de boliche",
+  "es": "Equipo de bolos"
+ },
+ "/Sports/Sporting Goods/Combat Sports Equipment": {
+  "pt-BR": "Equipamentos de esportes de combate",
+  "es": "Equipo para deportes de combate"
+ },
+ "/Sports/Sporting Goods/Cricket Equipment": {
+  "pt-BR": "Equipamentos de críquete",
+  "es": "Equipo de críquet"
+ },
+ "/Sports/Sporting Goods/Electric Skateboards & Scooters": {
+  "pt-BR": "Skates e patinetes elétricos",
+  "es": "Patinetas y scooters eléctricos"
+ },
+ "/Sports/Sporting Goods/Equestrian Equipment & Tack": {
+  "pt-BR": "Equipamentos de hipismo e selaria",
+  "es": "Equipo ecuestre y talabartería"
+ },
+ "/Sports/Sporting Goods/Golf Equipment": {
+  "pt-BR": "Equipamentos de golfe",
+  "es": "Equipo de golf"
+ },
+ "/Sports/Sporting Goods/Gymnastics Equipment": {
+  "pt-BR": "Equipamentos de ginástica",
+  "es": "Equipo de gimnasia"
+ },
+ "/Sports/Sporting Goods/Hockey Equipment": {
+  "pt-BR": "Equipamentos de hóquei",
+  "es": "Equipo de hockey"
+ },
+ "/Sports/Sporting Goods/Ice Skating Equipment": {
+  "pt-BR": "Equipamentos de patinação no gelo",
+  "es": "Equipo de patinaje sobre hielo"
+ },
+ "/Sports/Sporting Goods/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Sporting Goods/Roller Skating & Rollerblading Equipment": {
+  "pt-BR": "Equipamentos de patinação e patins inline",
+  "es": "Equipo de patinaje sobre ruedas y en línea"
+ },
+ "/Sports/Sporting Goods/Skateboarding Equipment": {
+  "pt-BR": "Equipamentos de skate",
+  "es": "Equipo de skateboarding"
+ },
+ "/Sports/Sporting Goods/Soccer Equipment": {
+  "pt-BR": "Equipamentos de futebol",
+  "es": "Equipo de fútbol"
+ },
+ "/Sports/Sporting Goods/Sports Memorabilia": {
+  "pt-BR": "Colecionáveis esportivos",
+  "es": "Objetos de colección deportivos"
+ },
+ "/Sports/Sporting Goods/Squash & Racquetball Equipment": {
+  "pt-BR": "Equipamentos de squash e raquetebol",
+  "es": "Equipo de squash y ráquetbol"
+ },
+ "/Sports/Sporting Goods/Table Tennis Equipment": {
+  "pt-BR": "Equipamentos de tênis de mesa",
+  "es": "Equipo de tenis de mesa"
+ },
+ "/Sports/Sporting Goods/Tennis Equipment": {
+  "pt-BR": "Equipamentos de tênis",
+  "es": "Equipo de tenis"
+ },
+ "/Sports/Sporting Goods/Volleyball Equipment": {
+  "pt-BR": "Equipamentos de vôlei",
+  "es": "Equipo de voleibol"
+ },
+ "/Sports/Sporting Goods/Water Sports Equipment": {
+  "pt-BR": "Equipamentos de esportes aquáticos",
+  "es": "Equipo para deportes acuáticos"
+ },
+ "/Sports/Sporting Goods/Winter Sports Equipment": {
+  "pt-BR": "Equipamentos de esportes de inverno",
+  "es": "Equipo para deportes de invierno"
+ },
+ "/Sports/Sports Coaching & Training": {
+  "pt-BR": "Treinamento esportivo",
+  "es": "Entrenamiento deportivo"
+ },
+ "/Sports/Sports Fan Gear & Apparel": {
+  "pt-BR": "Produtos e roupas para torcedores",
+  "es": "Artículos y ropa para aficionados"
+ },
+ "/Sports/Team Sports": {
+  "pt-BR": "Esportes coletivos",
+  "es": "Deportes de equipo"
+ },
+ "/Sports/Team Sports/American Football": {
+  "pt-BR": "Futebol americano",
+  "es": "Fútbol americano"
+ },
+ "/Sports/Team Sports/Australian Football": {
+  "pt-BR": "Futebol australiano",
+  "es": "Fútbol australiano"
+ },
+ "/Sports/Team Sports/Baseball": {
+  "pt-BR": "Beisebol",
+  "es": "Béisbol"
+ },
+ "/Sports/Team Sports/Basketball": {
+  "pt-BR": "Basquete",
+  "es": "Baloncesto"
+ },
+ "/Sports/Team Sports/Cheerleading": {
+  "pt-BR": "Cheerleading",
+  "es": "Porrismo"
+ },
+ "/Sports/Team Sports/Cricket": {
+  "pt-BR": "Críquete",
+  "es": "Críquet"
+ },
+ "/Sports/Team Sports/Handball": {
+  "pt-BR": "Handebol",
+  "es": "Balonmano"
+ },
+ "/Sports/Team Sports/Hockey": {
+  "pt-BR": "Hóquei",
+  "es": "Hockey"
+ },
+ "/Sports/Team Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Team Sports/Rugby": {
+  "pt-BR": "Rúgbi",
+  "es": "Rugby"
+ },
+ "/Sports/Team Sports/Soccer": {
+  "pt-BR": "Futebol",
+  "es": "Fútbol"
+ },
+ "/Sports/Team Sports/Volleyball": {
+  "pt-BR": "Vôlei",
+  "es": "Voleibol"
+ },
+ "/Sports/Water Sports": {
+  "pt-BR": "Esportes aquáticos",
+  "es": "Deportes acuáticos"
+ },
+ "/Sports/Water Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Water Sports/Surfing": {
+  "pt-BR": "Surfe",
+  "es": "Surf"
+ },
+ "/Sports/Water Sports/Swimming": {
+  "pt-BR": "Natação",
+  "es": "Natación"
+ },
+ "/Sports/Winter Sports": {
+  "pt-BR": "Esportes de inverno",
+  "es": "Deportes de invierno"
+ },
+ "/Sports/Winter Sports/Ice Skating": {
+  "pt-BR": "Patinação no gelo",
+  "es": "Patinaje sobre hielo"
+ },
+ "/Sports/Winter Sports/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Sports/Winter Sports/Skiing & Snowboarding": {
+  "pt-BR": "Esqui e snowboard",
+  "es": "Esquí y snowboard"
+ },
+ "/Travel & Transportation": {
+  "pt-BR": "Viagens e transporte",
+  "es": "Viajes y transporte"
+ },
+ "/Travel & Transportation/Hotels & Accommodations": {
+  "pt-BR": "Hotéis e hospedagem",
+  "es": "Hoteles y alojamiento"
+ },
+ "/Travel & Transportation/Hotels & Accommodations/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Hotels & Accommodations/Vacation Rentals & Short-Term Stays": {
+  "pt-BR": "Aluguel por temporada",
+  "es": "Alquileres vacacionales y estancias cortas"
+ },
+ "/Travel & Transportation/Luggage & Travel Accessories": {
+  "pt-BR": "Malas e acessórios de viagem",
+  "es": "Equipaje y accesorios de viaje"
+ },
+ "/Travel & Transportation/Luggage & Travel Accessories/Backpacks & Utility Bags": {
+  "pt-BR": "Mochilas e bolsas utilitárias",
+  "es": "Mochilas y bolsos utilitarios"
+ },
+ "/Travel & Transportation/Luggage & Travel Accessories/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Specialty Travel": {
+  "pt-BR": "Viagens temáticas",
+  "es": "Viajes especializados"
+ },
+ "/Travel & Transportation/Specialty Travel/Adventure Travel": {
+  "pt-BR": "Turismo de aventura",
+  "es": "Turismo de aventura"
+ },
+ "/Travel & Transportation/Specialty Travel/Agritourism": {
+  "pt-BR": "Turismo rural",
+  "es": "Agroturismo"
+ },
+ "/Travel & Transportation/Specialty Travel/Business Travel": {
+  "pt-BR": "Viagens a negócios",
+  "es": "Viajes de negocios"
+ },
+ "/Travel & Transportation/Specialty Travel/Ecotourism": {
+  "pt-BR": "Ecoturismo",
+  "es": "Ecoturismo"
+ },
+ "/Travel & Transportation/Specialty Travel/Family Travel": {
+  "pt-BR": "Viagens em família",
+  "es": "Viajes en familia"
+ },
+ "/Travel & Transportation/Specialty Travel/Honeymoons & Romantic Getaways": {
+  "pt-BR": "Lua de mel e viagens românticas",
+  "es": "Lunas de miel y escapadas románticas"
+ },
+ "/Travel & Transportation/Specialty Travel/Low Cost & Last Minute Travel": {
+  "pt-BR": "Viagens baratas e de última hora",
+  "es": "Viajes económicos y de último minuto"
+ },
+ "/Travel & Transportation/Specialty Travel/Luxury Travel": {
+  "pt-BR": "Viagens de luxo",
+  "es": "Viajes de lujo"
+ },
+ "/Travel & Transportation/Specialty Travel/Medical Tourism": {
+  "pt-BR": "Turismo médico",
+  "es": "Turismo médico"
+ },
+ "/Travel & Transportation/Specialty Travel/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Specialty Travel/Religious Travel": {
+  "pt-BR": "Turismo religioso",
+  "es": "Turismo religioso"
+ },
+ "/Travel & Transportation/Tourist Destinations": {
+  "pt-BR": "Destinos turísticos",
+  "es": "Destinos turísticos"
+ },
+ "/Travel & Transportation/Tourist Destinations/Beaches & Islands": {
+  "pt-BR": "Praias e ilhas",
+  "es": "Playas e islas"
+ },
+ "/Travel & Transportation/Tourist Destinations/Historical Sites & Buildings": {
+  "pt-BR": "Locais e edifícios históricos",
+  "es": "Sitios y edificios históricos"
+ },
+ "/Travel & Transportation/Tourist Destinations/Mountain & Ski Resorts": {
+  "pt-BR": "Destinos de montanha e estações de esqui",
+  "es": "Destinos de montaña y centros de esquí"
+ },
+ "/Travel & Transportation/Tourist Destinations/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Tourist Destinations/Regional Parks & Gardens": {
+  "pt-BR": "Parques e jardins",
+  "es": "Parques y jardines"
+ },
+ "/Travel & Transportation/Tourist Destinations/Theme Parks": {
+  "pt-BR": "Parques temáticos",
+  "es": "Parques temáticos"
+ },
+ "/Travel & Transportation/Tourist Destinations/Vineyards & Wine Tourism": {
+  "pt-BR": "Vinícolas e enoturismo",
+  "es": "Viñedos y enoturismo"
+ },
+ "/Travel & Transportation/Tourist Destinations/Zoos, Aquariums & Preserves": {
+  "pt-BR": "Zoológicos, aquários e reservas",
+  "es": "Zoológicos, acuarios y reservas"
+ },
+ "/Travel & Transportation/Transportation": {
+  "pt-BR": "Transporte",
+  "es": "Transporte"
+ },
+ "/Travel & Transportation/Transportation/Air Travel": {
+  "pt-BR": "Viagens aéreas",
+  "es": "Viajes en avión"
+ },
+ "/Travel & Transportation/Transportation/Car Rentals": {
+  "pt-BR": "Aluguel de carros",
+  "es": "Alquiler de autos"
+ },
+ "/Travel & Transportation/Transportation/Carpooling": {
+  "pt-BR": "Carona compartilhada",
+  "es": "Viajes compartidos"
+ },
+ "/Travel & Transportation/Transportation/Chartered Transportation Rentals": {
+  "pt-BR": "Fretamento de transporte",
+  "es": "Alquiler de transporte chárter"
+ },
+ "/Travel & Transportation/Transportation/Cruises & Charters": {
+  "pt-BR": "Cruzeiros e fretamentos",
+  "es": "Cruceros y chárteres"
+ },
+ "/Travel & Transportation/Transportation/Long Distance Bus & Rail": {
+  "pt-BR": "Ônibus e trens de longa distância",
+  "es": "Autobuses y trenes de larga distancia"
+ },
+ "/Travel & Transportation/Transportation/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Transportation/Parking": {
+  "pt-BR": "Estacionamento",
+  "es": "Estacionamiento"
+ },
+ "/Travel & Transportation/Transportation/Parking/Airport Parking & Transportation": {
+  "pt-BR": "Estacionamento e transporte em aeroportos",
+  "es": "Estacionamiento y transporte en aeropuertos"
+ },
+ "/Travel & Transportation/Transportation/Parking/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Transportation/Scooter & Bike Rentals": {
+  "pt-BR": "Aluguel de patinetes e bicicletas",
+  "es": "Alquiler de scooters y bicicletas"
+ },
+ "/Travel & Transportation/Transportation/Taxi & Ride Hail Services": {
+  "pt-BR": "Táxis e transporte por aplicativo",
+  "es": "Taxis y transporte por aplicación"
+ },
+ "/Travel & Transportation/Transportation/Traffic & Route Planners": {
+  "pt-BR": "Trânsito e planejadores de rotas",
+  "es": "Tráfico y planificadores de rutas"
+ },
+ "/Travel & Transportation/Transportation/Urban Transit": {
+  "pt-BR": "Transporte público urbano",
+  "es": "Transporte público urbano"
+ },
+ "/Travel & Transportation/Travel Agencies & Services": {
+  "pt-BR": "Agências e serviços de viagem",
+  "es": "Agencias y servicios de viaje"
+ },
+ "/Travel & Transportation/Travel Agencies & Services/Guided Tours & Escorted Vacations": {
+  "pt-BR": "Excursões guiadas e pacotes acompanhados",
+  "es": "Visitas guiadas y viajes acompañados"
+ },
+ "/Travel & Transportation/Travel Agencies & Services/Other": {
+  "pt-BR": "Outros",
+  "es": "Otros"
+ },
+ "/Travel & Transportation/Travel Agencies & Services/Sightseeing Tours": {
+  "pt-BR": "Passeios turísticos",
+  "es": "Recorridos turísticos"
+ },
+ "/Travel & Transportation/Travel Agencies & Services/Vacation Offers": {
+  "pt-BR": "Ofertas de viagem",
+  "es": "Ofertas de vacaciones"
+ },
+ "/Travel & Transportation/Travel Guides & Travelogues": {
+  "pt-BR": "Guias e relatos de viagem",
+  "es": "Guías y relatos de viaje"
+ }
+}

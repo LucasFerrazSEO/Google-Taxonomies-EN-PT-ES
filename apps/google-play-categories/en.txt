@@ -1,0 +1,52 @@
+Apps
+Games
+Apps > Art and Design
+Apps > Auto and Vehicles
+Apps > Beauty
+Apps > Books and Reference
+Apps > Business
+Apps > Comics
+Apps > Communications
+Apps > Dating
+Apps > Education
+Apps > Entertainment
+Apps > Events
+Apps > Finance
+Apps > Food and Drink
+Apps > Health and Fitness
+Apps > House and Home
+Apps > Libraries and Demo
+Apps > Lifestyle
+Apps > Maps and Navigation
+Apps > Medical
+Apps > Music and Audio
+Apps > News and Magazines
+Apps > Important: You must let us know if your app is a News app by declaring the News apps declaration. Learn more about requirements for news and news-related apps.
+Apps > Pregnancy, infant care and monitoring, childcare
+Apps > Wallpapers, live wallpapers, home screen, lock screen, ringtones
+Apps > Cameras, photo editing tools, photo management, and sharing
+Apps > Notepad, to-do list, keyboard, printing, calendar, backup, calculator, conversion
+Apps > Online shopping, auctions, coupons, price comparison, grocery lists, product reviews
+Apps > Social networking, check-in
+Apps > Sports news and commentary, score tracking, fantasy team management, game coverage
+Apps > Tools for Android devices
+Apps > Trip booking tools, ride-sharing, taxis, city guides, local business information, trip management tools, tour booking
+Apps > Video players, video editors, media storage
+Apps > Weather reports
+Games > Action
+Games > Adventure
+Games > Arcade
+Games > Board
+Games > Card
+Games > Casino
+Games > Casual
+Games > Educational
+Games > Music
+Games > Puzzle
+Games > Racing
+Games > Role playing
+Games > Simulation
+Games > Sports
+Games > Strategy
+Games > Trivia
+Games > Word

@@ -1,0 +1,8556 @@
+{
+ "0111-3/01": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0111-3/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0111-3/03": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0111-3/99": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0112-1/01": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0112-1/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0112-1/99": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0113-0/00": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0114-8/00": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0115-6/00": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0116-4/01": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0116-4/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0116-4/03": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0116-4/99": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0119-9/01": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:truck_farmer",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/03": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:truck_farmer",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/04": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:truck_farmer",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/05": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/06": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/07": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/08": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/09": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:truck_farmer",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0119-9/99": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0121-1/01": {
+  "gcids": [
+   "gcid:truck_farmer",
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0121-1/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:pick_your_own_farm_produce",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0122-9/00": {
+  "gcids": [
+   "gcid:plant_nursery",
+   "gcid:greenhouse",
+   "gcid:orchid_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0131-8/00": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0132-6/00": {
+  "gcids": [
+   "gcid:vineyard"
+  ],
+  "confidence": "high"
+ },
+ "0133-4/01": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/03": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/04": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/05": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/06": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/07": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/08": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/09": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/10": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/11": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0133-4/99": {
+  "gcids": [
+   "gcid:orchard",
+   "gcid:crop_grower"
+  ],
+  "confidence": "medium"
+ },
+ "0134-2/00": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0135-1/00": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0139-3/01": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0139-3/02": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0139-3/03": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0139-3/04": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0139-3/05": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0139-3/06": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0139-3/99": {
+  "gcids": [
+   "gcid:crop_grower",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0141-5/01": {
+  "gcids": [
+   "gcid:seed_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "0141-5/02": {
+  "gcids": [
+   "gcid:seed_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "0142-3/00": {
+  "gcids": [
+   "gcid:plant_nursery"
+  ],
+  "confidence": "high"
+ },
+ "0151-2/01": {
+  "gcids": [
+   "gcid:cattle_farm",
+   "gcid:ranch"
+  ],
+  "confidence": "high"
+ },
+ "0151-2/02": {
+  "gcids": [
+   "gcid:dairy_farm"
+  ],
+  "confidence": "high"
+ },
+ "0151-2/03": {
+  "gcids": [
+   "gcid:cattle_farm",
+   "gcid:livestock_breeder"
+  ],
+  "confidence": "medium"
+ },
+ "0152-1/01": {
+  "gcids": [
+   "gcid:livestock_producer",
+   "gcid:cattle_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0152-1/02": {
+  "gcids": [
+   "gcid:horse_breeder",
+   "gcid:horsestable_studfarm"
+  ],
+  "confidence": "high"
+ },
+ "0152-1/03": {
+  "gcids": [
+   "gcid:livestock_breeder"
+  ],
+  "confidence": "medium"
+ },
+ "0153-9/01": {
+  "gcids": [
+   "gcid:livestock_producer",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0153-9/02": {
+  "gcids": [
+   "gcid:livestock_producer",
+   "gcid:farm"
+  ],
+  "confidence": "medium"
+ },
+ "0154-7/00": {
+  "gcids": [
+   "gcid:pig_farm"
+  ],
+  "confidence": "high"
+ },
+ "0155-5/01": {
+  "gcids": [
+   "gcid:poultry_farm"
+  ],
+  "confidence": "high"
+ },
+ "0155-5/02": {
+  "gcids": [
+   "gcid:poultry_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0155-5/03": {
+  "gcids": [
+   "gcid:poultry_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0155-5/04": {
+  "gcids": [
+   "gcid:poultry_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0155-5/05": {
+  "gcids": [
+   "gcid:poultry_farm",
+   "gcid:egg_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "0159-8/01": {
+  "gcids": [
+   "gcid:honey_farm"
+  ],
+  "confidence": "high"
+ },
+ "0159-8/02": {
+  "gcids": [
+   "gcid:dog_breeder",
+   "gcid:cat_breeder"
+  ],
+  "confidence": "medium"
+ },
+ "0159-8/03": {
+  "gcids": [
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0159-8/04": {
+  "gcids": [
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0159-8/99": {
+  "gcids": [
+   "gcid:livestock_breeder",
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0161-0/01": {
+  "gcids": [
+   "gcid:agricultural_service",
+   "gcid:pest_control_service"
+  ],
+  "confidence": "medium"
+ },
+ "0161-0/02": {
+  "gcids": [
+   "gcid:agricultural_service",
+   "gcid:arborist_and_tree_surgeon"
+  ],
+  "confidence": "medium"
+ },
+ "0161-0/03": {
+  "gcids": [
+   "gcid:agricultural_service"
+  ],
+  "confidence": "medium"
+ },
+ "0161-0/99": {
+  "gcids": [
+   "gcid:agricultural_service"
+  ],
+  "confidence": "medium"
+ },
+ "0162-8/01": {
+  "gcids": [
+   "gcid:agricultural_service",
+   "gcid:livestock_breeder"
+  ],
+  "confidence": "low"
+ },
+ "0162-8/02": {
+  "gcids": [
+   "gcid:sheep_shearer"
+  ],
+  "confidence": "high"
+ },
+ "0162-8/03": {
+  "gcids": [
+   "gcid:agricultural_service"
+  ],
+  "confidence": "low"
+ },
+ "0162-8/99": {
+  "gcids": [
+   "gcid:agricultural_service"
+  ],
+  "confidence": "low"
+ },
+ "0163-6/00": {
+  "gcids": [
+   "gcid:agricultural_service",
+   "gcid:grain_elevator"
+  ],
+  "confidence": "low"
+ },
+ "0170-9/00": {
+  "gcids": [
+   "gcid:hunting_preserve"
+  ],
+  "confidence": "low"
+ },
+ "0210-1/01": {
+  "gcids": [
+   "gcid:tree_farm",
+   "gcid:forestry_service"
+  ],
+  "confidence": "medium"
+ },
+ "0210-1/02": {
+  "gcids": [
+   "gcid:tree_farm",
+   "gcid:forestry_service"
+  ],
+  "confidence": "medium"
+ },
+ "0210-1/03": {
+  "gcids": [
+   "gcid:tree_farm",
+   "gcid:forestry_service"
+  ],
+  "confidence": "medium"
+ },
+ "0210-1/04": {
+  "gcids": [
+   "gcid:tree_farm",
+   "gcid:forestry_service"
+  ],
+  "confidence": "medium"
+ },
+ "0210-1/05": {
+  "gcids": [
+   "gcid:tree_farm",
+   "gcid:forestry_service"
+  ],
+  "confidence": "medium"
+ },
+ "0210-1/06": {
+  "gcids": [
+   "gcid:plant_nursery",
+   "gcid:tree_farm"
+  ],
+  "confidence": "high"
+ },
+ "0210-1/07": {
+  "gcids": [
+   "gcid:logging_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "0210-1/08": {
+  "gcids": [
+   "gcid:solid_fuel_company"
+  ],
+  "confidence": "low"
+ },
+ "0210-1/09": {
+  "gcids": [
+   "gcid:forestry_service"
+  ],
+  "confidence": "low"
+ },
+ "0210-1/99": {
+  "gcids": [
+   "gcid:forestry_service"
+  ],
+  "confidence": "low"
+ },
+ "0220-9/01": {
+  "gcids": [
+   "gcid:logging_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "0220-9/02": {
+  "gcids": [
+   "gcid:solid_fuel_company"
+  ],
+  "confidence": "low"
+ },
+ "0220-9/03": {
+  "gcids": [
+   "gcid:agricultural_production"
+  ],
+  "confidence": "low"
+ },
+ "0220-9/04": {
+  "gcids": [
+   "gcid:agricultural_production"
+  ],
+  "confidence": "low"
+ },
+ "0220-9/05": {
+  "gcids": [
+   "gcid:agricultural_production"
+  ],
+  "confidence": "low"
+ },
+ "0220-9/06": {
+  "gcids": [
+   "gcid:nature_preserve",
+   "gcid:forestry_service"
+  ],
+  "confidence": "low"
+ },
+ "0220-9/99": {
+  "gcids": [
+   "gcid:agricultural_production"
+  ],
+  "confidence": "low"
+ },
+ "0230-6/00": {
+  "gcids": [
+   "gcid:forestry_service"
+  ],
+  "confidence": "high"
+ },
+ "0311-6/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0311-6/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0311-6/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0311-6/04": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0312-4/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0312-4/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0312-4/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0312-4/04": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0321-3/01": {
+  "gcids": [
+   "gcid:fish_farm",
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "high"
+ },
+ "0321-3/02": {
+  "gcids": [
+   "gcid:shrimp_farm"
+  ],
+  "confidence": "high"
+ },
+ "0321-3/03": {
+  "gcids": [
+   "gcid:seafood_farm",
+   "gcid:oyster_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "0321-3/04": {
+  "gcids": [
+   "gcid:fish_farm",
+   "gcid:tropical_fish_store"
+  ],
+  "confidence": "medium"
+ },
+ "0321-3/05": {
+  "gcids": [
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "low"
+ },
+ "0321-3/99": {
+  "gcids": [
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0322-1/01": {
+  "gcids": [
+   "gcid:fish_farm",
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "high"
+ },
+ "0322-1/02": {
+  "gcids": [
+   "gcid:shrimp_farm"
+  ],
+  "confidence": "high"
+ },
+ "0322-1/03": {
+  "gcids": [
+   "gcid:seafood_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0322-1/04": {
+  "gcids": [
+   "gcid:fish_farm",
+   "gcid:tropical_fish_store"
+  ],
+  "confidence": "medium"
+ },
+ "0322-1/05": {
+  "gcids": [
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "low"
+ },
+ "0322-1/06": {
+  "gcids": [
+   "gcid:farm"
+  ],
+  "confidence": "low"
+ },
+ "0322-1/07": {
+  "gcids": [
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "low"
+ },
+ "0322-1/99": {
+  "gcids": [
+   "gcid:aquaculture_farm"
+  ],
+  "confidence": "medium"
+ },
+ "0500-3/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0500-3/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0600-0/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0600-0/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0600-0/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0710-3/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0710-3/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0721-9/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0721-9/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0722-7/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0722-7/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0723-5/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0723-5/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0724-3/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0724-3/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0725-1/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0729-4/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0729-4/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0729-4/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0729-4/04": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0729-4/05": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/04": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/05": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/06": {
+  "gcids": [
+   "gcid:quarry",
+   "gcid:sand_and_gravel_supplier",
+   "gcid:gravel_pit"
+  ],
+  "confidence": "medium"
+ },
+ "0810-0/07": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/08": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/09": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/10": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0810-0/99": {
+  "gcids": [
+   "gcid:quarry",
+   "gcid:sand_and_gravel_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "0891-6/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0892-4/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0892-4/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0892-4/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0893-2/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0899-1/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0899-1/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0899-1/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0899-1/99": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "0910-6/00": {
+  "gcids": [
+   "gcid:oil_and_gas_exploration_service",
+   "gcid:oil_field_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "0990-4/01": {
+  "gcids": [
+   "gcid:mining_company",
+   "gcid:mining_consultant"
+  ],
+  "confidence": "low"
+ },
+ "0990-4/02": {
+  "gcids": [
+   "gcid:mining_company",
+   "gcid:mining_consultant"
+  ],
+  "confidence": "low"
+ },
+ "0990-4/03": {
+  "gcids": [
+   "gcid:mining_company",
+   "gcid:mining_consultant"
+  ],
+  "confidence": "low"
+ },
+ "1011-2/01": {
+  "gcids": [
+   "gcid:slaughterhouse",
+   "gcid:meat_packer"
+  ],
+  "confidence": "high"
+ },
+ "1011-2/02": {
+  "gcids": [
+   "gcid:slaughterhouse",
+   "gcid:meat_packer"
+  ],
+  "confidence": "medium"
+ },
+ "1011-2/03": {
+  "gcids": [
+   "gcid:slaughterhouse",
+   "gcid:meat_packer"
+  ],
+  "confidence": "medium"
+ },
+ "1011-2/04": {
+  "gcids": [
+   "gcid:slaughterhouse",
+   "gcid:meat_packer"
+  ],
+  "confidence": "medium"
+ },
+ "1011-2/05": {
+  "gcids": [
+   "gcid:slaughterhouse"
+  ],
+  "confidence": "high"
+ },
+ "1012-1/01": {
+  "gcids": [
+   "gcid:slaughterhouse",
+   "gcid:meat_processor"
+  ],
+  "confidence": "medium"
+ },
+ "1012-1/02": {
+  "gcids": [
+   "gcid:slaughterhouse"
+  ],
+  "confidence": "medium"
+ },
+ "1012-1/03": {
+  "gcids": [
+   "gcid:slaughterhouse",
+   "gcid:meat_packer"
+  ],
+  "confidence": "medium"
+ },
+ "1012-1/04": {
+  "gcids": [
+   "gcid:slaughterhouse"
+  ],
+  "confidence": "high"
+ },
+ "1013-9/01": {
+  "gcids": [
+   "gcid:meat_processor"
+  ],
+  "confidence": "high"
+ },
+ "1013-9/02": {
+  "gcids": [
+   "gcid:meat_processor"
+  ],
+  "confidence": "low"
+ },
+ "1020-1/01": {
+  "gcids": [
+   "gcid:fish_processing"
+  ],
+  "confidence": "high"
+ },
+ "1020-1/02": {
+  "gcids": [
+   "gcid:fish_processing",
+   "gcid:cannery"
+  ],
+  "confidence": "high"
+ },
+ "1031-7/00": {
+  "gcids": [
+   "gcid:cannery",
+   "gcid:fruit_and_vegetable_processing"
+  ],
+  "confidence": "medium"
+ },
+ "1032-5/01": {
+  "gcids": [
+   "gcid:cannery",
+   "gcid:fruit_and_vegetable_processing"
+  ],
+  "confidence": "medium"
+ },
+ "1032-5/99": {
+  "gcids": [
+   "gcid:cannery",
+   "gcid:fruit_and_vegetable_processing"
+  ],
+  "confidence": "medium"
+ },
+ "1033-3/01": {
+  "gcids": [
+   "gcid:fruit_and_vegetable_processing",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1033-3/02": {
+  "gcids": [
+   "gcid:fruit_and_vegetable_processing",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1041-4/00": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1042-2/00": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1043-1/00": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1051-1/00": {
+  "gcids": [
+   "gcid:dairy",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1052-0/00": {
+  "gcids": [
+   "gcid:dairy",
+   "gcid:cheese_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1053-8/00": {
+  "gcids": [
+   "gcid:frozen_dessert_supplier",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1061-9/01": {
+  "gcids": [
+   "gcid:rice_mill"
+  ],
+  "confidence": "high"
+ },
+ "1061-9/02": {
+  "gcids": [
+   "gcid:rice_mill",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1062-7/00": {
+  "gcids": [
+   "gcid:flour_mill"
+  ],
+  "confidence": "high"
+ },
+ "1063-5/00": {
+  "gcids": [
+   "gcid:flour_mill",
+   "gcid:mill"
+  ],
+  "confidence": "medium"
+ },
+ "1064-3/00": {
+  "gcids": [
+   "gcid:flour_mill",
+   "gcid:mill"
+  ],
+  "confidence": "medium"
+ },
+ "1065-1/01": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1065-1/02": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1065-1/03": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1066-0/00": {
+  "gcids": [
+   "gcid:feed_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "1069-4/00": {
+  "gcids": [
+   "gcid:mill",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1071-6/00": {
+  "gcids": [
+   "gcid:sugar_factory"
+  ],
+  "confidence": "high"
+ },
+ "1072-4/01": {
+  "gcids": [
+   "gcid:sugar_factory"
+  ],
+  "confidence": "high"
+ },
+ "1072-4/02": {
+  "gcids": [
+   "gcid:sugar_factory"
+  ],
+  "confidence": "medium"
+ },
+ "1081-3/01": {
+  "gcids": [
+   "gcid:food_processing_company",
+   "gcid:coffee_wholesaler"
+  ],
+  "confidence": "low"
+ },
+ "1081-3/02": {
+  "gcids": [
+   "gcid:coffee_roasters"
+  ],
+  "confidence": "high"
+ },
+ "1082-1/00": {
+  "gcids": [
+   "gcid:coffee_roasters",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1091-1/01": {
+  "gcids": [
+   "gcid:wholesale_bakery",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1091-1/02": {
+  "gcids": [
+   "gcid:bakery",
+   "gcid:cake_shop"
+  ],
+  "confidence": "high"
+ },
+ "1092-9/00": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1093-7/01": {
+  "gcids": [
+   "gcid:chocolate_factory",
+   "gcid:chocolate_artisan"
+  ],
+  "confidence": "high"
+ },
+ "1093-7/02": {
+  "gcids": [
+   "gcid:confectionery",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1094-5/00": {
+  "gcids": [
+   "gcid:pasta_shop",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1095-3/00": {
+  "gcids": [
+   "gcid:food_seasoning_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "1096-1/00": {
+  "gcids": [
+   "gcid:frozen_food_manufacturer",
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1099-6/01": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1099-6/02": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1099-6/03": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1099-6/04": {
+  "gcids": [
+   "gcid:ice_supplier"
+  ],
+  "confidence": "high"
+ },
+ "1099-6/05": {
+  "gcids": [
+   "gcid:tea_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "1099-6/06": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1099-6/07": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1099-6/99": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1111-9/01": {
+  "gcids": [
+   "gcid:distillery"
+  ],
+  "confidence": "high"
+ },
+ "1111-9/02": {
+  "gcids": [
+   "gcid:distillery"
+  ],
+  "confidence": "high"
+ },
+ "1112-7/00": {
+  "gcids": [
+   "gcid:winery"
+  ],
+  "confidence": "high"
+ },
+ "1113-5/01": {
+  "gcids": [
+   "gcid:brewery"
+  ],
+  "confidence": "low"
+ },
+ "1113-5/02": {
+  "gcids": [
+   "gcid:brewery"
+  ],
+  "confidence": "high"
+ },
+ "1121-6/00": {
+  "gcids": [
+   "gcid:mineral_water_company",
+   "gcid:bottled_water_supplier"
+  ],
+  "confidence": "high"
+ },
+ "1122-4/01": {
+  "gcids": [
+   "gcid:aerated_drinks_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "1122-4/02": {
+  "gcids": [
+   "gcid:tea_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1122-4/03": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1122-4/04": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1122-4/99": {
+  "gcids": [
+   "gcid:food_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1210-7/00": {
+  "gcids": [
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "low"
+ },
+ "1220-4/01": {
+  "gcids": [
+   "gcid:manufacturer",
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "low"
+ },
+ "1220-4/02": {
+  "gcids": [
+   "gcid:manufacturer",
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "low"
+ },
+ "1220-4/03": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1220-4/99": {
+  "gcids": [
+   "gcid:manufacturer",
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "low"
+ },
+ "1311-1/00": {
+  "gcids": [
+   "gcid:cotton_mill"
+  ],
+  "confidence": "high"
+ },
+ "1312-0/00": {
+  "gcids": [
+   "gcid:textile_mill"
+  ],
+  "confidence": "medium"
+ },
+ "1313-8/00": {
+  "gcids": [
+   "gcid:textile_mill"
+  ],
+  "confidence": "medium"
+ },
+ "1314-6/00": {
+  "gcids": [
+   "gcid:thread_supplier",
+   "gcid:textile_mill"
+  ],
+  "confidence": "medium"
+ },
+ "1321-9/00": {
+  "gcids": [
+   "gcid:weaving_mill",
+   "gcid:cotton_mill"
+  ],
+  "confidence": "high"
+ },
+ "1322-7/00": {
+  "gcids": [
+   "gcid:weaving_mill"
+  ],
+  "confidence": "high"
+ },
+ "1323-5/00": {
+  "gcids": [
+   "gcid:weaving_mill"
+  ],
+  "confidence": "high"
+ },
+ "1330-8/00": {
+  "gcids": [
+   "gcid:knitwear_manufacturer",
+   "gcid:textile_mill"
+  ],
+  "confidence": "medium"
+ },
+ "1340-5/01": {
+  "gcids": [
+   "gcid:screen_printer",
+   "gcid:textile_mill"
+  ],
+  "confidence": "medium"
+ },
+ "1340-5/02": {
+  "gcids": [
+   "gcid:dyeworks"
+  ],
+  "confidence": "high"
+ },
+ "1340-5/99": {
+  "gcids": [
+   "gcid:textile_mill"
+  ],
+  "confidence": "low"
+ },
+ "1351-1/00": {
+  "gcids": [
+   "gcid:fabric_product_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1352-9/00": {
+  "gcids": [
+   "gcid:carpet_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1353-7/00": {
+  "gcids": [
+   "gcid:fabric_product_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1354-5/00": {
+  "gcids": [
+   "gcid:textile_mill",
+   "gcid:fabric_product_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1359-6/00": {
+  "gcids": [
+   "gcid:fabric_product_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1411-8/01": {
+  "gcids": [
+   "gcid:lingerie_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "1411-8/02": {
+  "gcids": [
+   "gcid:lingerie_manufacturer",
+   "gcid:sewing_company"
+  ],
+  "confidence": "medium"
+ },
+ "1412-6/01": {
+  "gcids": [
+   "gcid:clothes_and_fabric_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "1412-6/02": {
+  "gcids": [
+   "gcid:custom_tailor",
+   "gcid:tailor",
+   "gcid:dressmaker"
+  ],
+  "confidence": "high"
+ },
+ "1412-6/03": {
+  "gcids": [
+   "gcid:sewing_company",
+   "gcid:clothes_and_fabric_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1413-4/01": {
+  "gcids": [
+   "gcid:clothes_and_fabric_manufacturer",
+   "gcid:uniform_store"
+  ],
+  "confidence": "medium"
+ },
+ "1413-4/02": {
+  "gcids": [
+   "gcid:custom_tailor",
+   "gcid:uniform_store"
+  ],
+  "confidence": "medium"
+ },
+ "1413-4/03": {
+  "gcids": [
+   "gcid:sewing_company"
+  ],
+  "confidence": "medium"
+ },
+ "1414-2/00": {
+  "gcids": [
+   "gcid:clothes_and_fabric_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1421-5/00": {
+  "gcids": [
+   "gcid:knitwear_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1422-3/00": {
+  "gcids": [
+   "gcid:knitwear_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "1510-6/00": {
+  "gcids": [
+   "gcid:tannery"
+  ],
+  "confidence": "high"
+ },
+ "1521-1/00": {
+  "gcids": [
+   "gcid:leather_goods_manufacturer",
+   "gcid:bag_shop"
+  ],
+  "confidence": "medium"
+ },
+ "1529-7/00": {
+  "gcids": [
+   "gcid:leather_goods_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1531-9/01": {
+  "gcids": [
+   "gcid:shoe_factory"
+  ],
+  "confidence": "high"
+ },
+ "1531-9/02": {
+  "gcids": [
+   "gcid:shoe_factory"
+  ],
+  "confidence": "medium"
+ },
+ "1532-7/00": {
+  "gcids": [
+   "gcid:shoe_factory"
+  ],
+  "confidence": "high"
+ },
+ "1533-5/00": {
+  "gcids": [
+   "gcid:shoe_factory"
+  ],
+  "confidence": "high"
+ },
+ "1539-4/00": {
+  "gcids": [
+   "gcid:shoe_factory"
+  ],
+  "confidence": "high"
+ },
+ "1540-8/00": {
+  "gcids": [
+   "gcid:shoe_factory"
+  ],
+  "confidence": "low"
+ },
+ "1610-2/03": {
+  "gcids": [
+   "gcid:saw_mill"
+  ],
+  "confidence": "high"
+ },
+ "1610-2/04": {
+  "gcids": [
+   "gcid:saw_mill"
+  ],
+  "confidence": "high"
+ },
+ "1610-2/05": {
+  "gcids": [
+   "gcid:saw_mill",
+   "gcid:wood_supplier"
+  ],
+  "confidence": "low"
+ },
+ "1621-8/00": {
+  "gcids": [
+   "gcid:plywood_supplier",
+   "gcid:manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1622-6/01": {
+  "gcids": [
+   "gcid:log_home_builder",
+   "gcid:modular_home_builder"
+  ],
+  "confidence": "medium"
+ },
+ "1622-6/02": {
+  "gcids": [
+   "gcid:door_manufacturer",
+   "gcid:carpenter",
+   "gcid:joiner"
+  ],
+  "confidence": "medium"
+ },
+ "1622-6/99": {
+  "gcids": [
+   "gcid:carpenter",
+   "gcid:joiner"
+  ],
+  "confidence": "medium"
+ },
+ "1623-4/00": {
+  "gcids": [
+   "gcid:barrel_supplier",
+   "gcid:pallet_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "1629-3/01": {
+  "gcids": [
+   "gcid:woodworker"
+  ],
+  "confidence": "medium"
+ },
+ "1629-3/02": {
+  "gcids": [
+   "gcid:willow_basket_manufacturer",
+   "gcid:wicker_store"
+  ],
+  "confidence": "medium"
+ },
+ "1710-9/00": {
+  "gcids": [
+   "gcid:paper_mill"
+  ],
+  "confidence": "medium"
+ },
+ "1721-4/00": {
+  "gcids": [
+   "gcid:paper_mill"
+  ],
+  "confidence": "high"
+ },
+ "1722-2/00": {
+  "gcids": [
+   "gcid:paper_mill"
+  ],
+  "confidence": "high"
+ },
+ "1731-1/00": {
+  "gcids": [
+   "gcid:packaging_company",
+   "gcid:paper_bag_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "1732-0/00": {
+  "gcids": [
+   "gcid:packaging_company"
+  ],
+  "confidence": "medium"
+ },
+ "1733-8/00": {
+  "gcids": [
+   "gcid:packaging_company"
+  ],
+  "confidence": "medium"
+ },
+ "1741-9/01": {
+  "gcids": [
+   "gcid:commercial_printer",
+   "gcid:stationery_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1741-9/02": {
+  "gcids": [
+   "gcid:stationery_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1742-7/01": {
+  "gcids": [
+   "gcid:fmcg_manufacturer",
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1742-7/02": {
+  "gcids": [
+   "gcid:fmcg_manufacturer",
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1742-7/99": {
+  "gcids": [
+   "gcid:fmcg_manufacturer",
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1749-4/00": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "1811-3/01": {
+  "gcids": [
+   "gcid:commercial_printer"
+  ],
+  "confidence": "medium"
+ },
+ "1811-3/02": {
+  "gcids": [
+   "gcid:commercial_printer"
+  ],
+  "confidence": "medium"
+ },
+ "1812-1/00": {
+  "gcids": [
+   "gcid:commercial_printer"
+  ],
+  "confidence": "low"
+ },
+ "1813-0/01": {
+  "gcids": [
+   "gcid:commercial_printer",
+   "gcid:print_shop",
+   "gcid:digital_printer"
+  ],
+  "confidence": "high"
+ },
+ "1813-0/99": {
+  "gcids": [
+   "gcid:print_shop",
+   "gcid:commercial_printer"
+  ],
+  "confidence": "medium"
+ },
+ "1821-1/00": {
+  "gcids": [
+   "gcid:commercial_printer",
+   "gcid:desktop_publishing_service"
+  ],
+  "confidence": "medium"
+ },
+ "1822-9/01": {
+  "gcids": [
+   "gcid:bookbinder",
+   "gcid:lamination_service"
+  ],
+  "confidence": "high"
+ },
+ "1822-9/99": {
+  "gcids": [
+   "gcid:commercial_printer",
+   "gcid:embossing_service"
+  ],
+  "confidence": "medium"
+ },
+ "1830-0/01": {
+  "gcids": [
+   "gcid:recording_studio"
+  ],
+  "confidence": "low"
+ },
+ "1830-0/02": {
+  "gcids": [
+   "gcid:video_duplication_service"
+  ],
+  "confidence": "high"
+ },
+ "1830-0/03": {
+  "gcids": [
+   "gcid:software_company"
+  ],
+  "confidence": "low"
+ },
+ "1910-1/00": {
+  "gcids": [
+   "gcid:solid_fuel_company"
+  ],
+  "confidence": "low"
+ },
+ "1921-7/00": {
+  "gcids": [
+   "gcid:oil_refinery"
+  ],
+  "confidence": "high"
+ },
+ "1922-5/01": {
+  "gcids": [
+   "gcid:petroleum_products_company"
+  ],
+  "confidence": "medium"
+ },
+ "1922-5/02": {
+  "gcids": [
+   "gcid:petroleum_products_company"
+  ],
+  "confidence": "low"
+ },
+ "1922-5/99": {
+  "gcids": [
+   "gcid:petroleum_products_company"
+  ],
+  "confidence": "medium"
+ },
+ "1931-4/00": {
+  "gcids": [
+   "gcid:alcohol_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "1932-2/00": {
+  "gcids": [
+   "gcid:fuel_supplier"
+  ],
+  "confidence": "low"
+ },
+ "2011-8/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer",
+   "gcid:chemical_plant"
+  ],
+  "confidence": "medium"
+ },
+ "2012-6/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2013-4/01": {
+  "gcids": [
+   "gcid:fertilizer_supplier",
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2013-4/02": {
+  "gcids": [
+   "gcid:fertilizer_supplier",
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2014-2/00": {
+  "gcids": [
+   "gcid:industrial_gas_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2019-3/01": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2019-3/99": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2021-5/00": {
+  "gcids": [
+   "gcid:chemical_plant",
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2022-3/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2029-1/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2031-2/00": {
+  "gcids": [
+   "gcid:plastic_resin_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2032-1/00": {
+  "gcids": [
+   "gcid:plastic_resin_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2033-9/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer",
+   "gcid:rubber_products_supplier"
+  ],
+  "confidence": "low"
+ },
+ "2040-1/00": {
+  "gcids": [
+   "gcid:textile_mill",
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2051-7/00": {
+  "gcids": [
+   "gcid:agrochemicals_supplier",
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2052-5/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer",
+   "gcid:household_chemicals_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2061-4/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer",
+   "gcid:cleaning_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2062-2/00": {
+  "gcids": [
+   "gcid:cleaning_products_supplier",
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2063-1/00": {
+  "gcids": [
+   "gcid:cosmetic_products_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2071-1/00": {
+  "gcids": [
+   "gcid:paint_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2072-0/00": {
+  "gcids": [
+   "gcid:paint_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2073-8/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2091-6/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2092-4/01": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2092-4/02": {
+  "gcids": [
+   "gcid:fireworks_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2092-4/03": {
+  "gcids": [
+   "gcid:match_box_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2093-2/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2094-1/00": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2099-1/01": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2099-1/99": {
+  "gcids": [
+   "gcid:chemical_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2110-6/00": {
+  "gcids": [
+   "gcid:pharmaceutical_company"
+  ],
+  "confidence": "medium"
+ },
+ "2121-1/01": {
+  "gcids": [
+   "gcid:pharmaceutical_company",
+   "gcid:pharmaceutical_lab"
+  ],
+  "confidence": "high"
+ },
+ "2121-1/02": {
+  "gcids": [
+   "gcid:pharmaceutical_lab",
+   "gcid:pharmaceutical_company"
+  ],
+  "confidence": "medium"
+ },
+ "2121-1/03": {
+  "gcids": [
+   "gcid:pharmaceutical_company",
+   "gcid:pharmaceutical_lab"
+  ],
+  "confidence": "medium"
+ },
+ "2122-0/00": {
+  "gcids": [
+   "gcid:pharmaceutical_company"
+  ],
+  "confidence": "medium"
+ },
+ "2123-8/00": {
+  "gcids": [
+   "gcid:pharmaceutical_lab",
+   "gcid:pharmaceutical_company"
+  ],
+  "confidence": "medium"
+ },
+ "2211-1/00": {
+  "gcids": [
+   "gcid:tire_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2212-9/00": {
+  "gcids": [
+   "gcid:tire_service",
+   "gcid:used_tire_shop"
+  ],
+  "confidence": "medium"
+ },
+ "2219-6/00": {
+  "gcids": [
+   "gcid:rubber_products_supplier",
+   "gcid:gasket_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2221-8/00": {
+  "gcids": [
+   "gcid:plastic_fabrication_company"
+  ],
+  "confidence": "medium"
+ },
+ "2222-6/00": {
+  "gcids": [
+   "gcid:packaging_company",
+   "gcid:plastic_bag_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2223-4/00": {
+  "gcids": [
+   "gcid:plastic_fabrication_company",
+   "gcid:pipe_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2229-3/01": {
+  "gcids": [
+   "gcid:plastic_fabrication_company"
+  ],
+  "confidence": "medium"
+ },
+ "2229-3/02": {
+  "gcids": [
+   "gcid:plastic_injection_molding_service",
+   "gcid:plastic_fabrication_company"
+  ],
+  "confidence": "medium"
+ },
+ "2229-3/03": {
+  "gcids": [
+   "gcid:plastic_fabrication_company"
+  ],
+  "confidence": "medium"
+ },
+ "2229-3/99": {
+  "gcids": [
+   "gcid:plastic_fabrication_company"
+  ],
+  "confidence": "medium"
+ },
+ "2311-7/00": {
+  "gcids": [
+   "gcid:glass_manufacturer",
+   "gcid:glass_industry"
+  ],
+  "confidence": "high"
+ },
+ "2312-5/00": {
+  "gcids": [
+   "gcid:glass_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2319-2/00": {
+  "gcids": [
+   "gcid:glassware_manufacturer",
+   "gcid:glass_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2320-6/00": {
+  "gcids": [
+   "gcid:cement_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2330-3/01": {
+  "gcids": [
+   "gcid:concrete_factory",
+   "gcid:concrete_product_supplier"
+  ],
+  "confidence": "high"
+ },
+ "2330-3/02": {
+  "gcids": [
+   "gcid:concrete_product_supplier",
+   "gcid:concrete_factory"
+  ],
+  "confidence": "medium"
+ },
+ "2330-3/03": {
+  "gcids": [
+   "gcid:concrete_product_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2330-3/04": {
+  "gcids": [
+   "gcid:modular_home_builder",
+   "gcid:portable_building_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2330-3/05": {
+  "gcids": [
+   "gcid:ready_mix_concrete_supplier",
+   "gcid:concrete_factory"
+  ],
+  "confidence": "high"
+ },
+ "2330-3/99": {
+  "gcids": [
+   "gcid:concrete_product_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2341-9/00": {
+  "gcids": [
+   "gcid:ceramic_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2342-7/01": {
+  "gcids": [
+   "gcid:tile_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2342-7/02": {
+  "gcids": [
+   "gcid:brick_manufacturer",
+   "gcid:ceramic_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2349-4/01": {
+  "gcids": [
+   "gcid:ceramic_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2349-4/99": {
+  "gcids": [
+   "gcid:ceramic_manufacturer",
+   "gcid:pottery_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2391-5/01": {
+  "gcids": [
+   "gcid:crushed_stone_supplier",
+   "gcid:aggregate_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2391-5/02": {
+  "gcids": [
+   "gcid:stone_cutter",
+   "gcid:natural_stone_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2391-5/03": {
+  "gcids": [
+   "gcid:marble_contractor",
+   "gcid:granite_supplier",
+   "gcid:countertop_contractor"
+  ],
+  "confidence": "high"
+ },
+ "2392-3/00": {
+  "gcids": [
+   "gcid:gypsum_product_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2399-1/01": {
+  "gcids": [
+   "gcid:glass_engraving",
+   "gcid:glass_etching_service",
+   "gcid:engraver"
+  ],
+  "confidence": "medium"
+ },
+ "2399-1/02": {
+  "gcids": [
+   "gcid:abrasives_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2399-1/99": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2411-3/00": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "medium"
+ },
+ "2412-1/00": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "medium"
+ },
+ "2421-1/00": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:steel_distributor"
+  ],
+  "confidence": "medium"
+ },
+ "2422-9/01": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:rolled_metal_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2422-9/02": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:rolled_metal_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2423-7/01": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:pipe_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2423-7/02": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:rolled_metal_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2424-5/01": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "medium"
+ },
+ "2424-5/02": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:rolled_metal_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2431-8/00": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:pipe_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2439-3/00": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:pipe_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2441-5/01": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:aluminium_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2441-5/02": {
+  "gcids": [
+   "gcid:aluminium_supplier",
+   "gcid:rolled_metal_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2442-3/00": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "low"
+ },
+ "2443-1/00": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:copper_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2449-1/01": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "low"
+ },
+ "2449-1/02": {
+  "gcids": [
+   "gcid:metallurgy_company",
+   "gcid:rolled_metal_products_supplier"
+  ],
+  "confidence": "low"
+ },
+ "2449-1/03": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "low"
+ },
+ "2449-1/99": {
+  "gcids": [
+   "gcid:metallurgy_company"
+  ],
+  "confidence": "medium"
+ },
+ "2451-2/00": {
+  "gcids": [
+   "gcid:foundry"
+  ],
+  "confidence": "high"
+ },
+ "2452-1/00": {
+  "gcids": [
+   "gcid:foundry"
+  ],
+  "confidence": "high"
+ },
+ "2511-0/00": {
+  "gcids": [
+   "gcid:steel_fabricator",
+   "gcid:metal_construction_company",
+   "gcid:steel_construction_company"
+  ],
+  "confidence": "high"
+ },
+ "2512-8/00": {
+  "gcids": [
+   "gcid:aluminum_window",
+   "gcid:window_supplier",
+   "gcid:door_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2513-6/00": {
+  "gcids": [
+   "gcid:boiler_manufacturer",
+   "gcid:metal_fabricator"
+  ],
+  "confidence": "medium"
+ },
+ "2521-7/00": {
+  "gcids": [
+   "gcid:metal_fabricator",
+   "gcid:boiler_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2522-5/00": {
+  "gcids": [
+   "gcid:boiler_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2531-4/01": {
+  "gcids": [
+   "gcid:metal_processing_company",
+   "gcid:iron_works"
+  ],
+  "confidence": "medium"
+ },
+ "2531-4/02": {
+  "gcids": [
+   "gcid:metal_processing_company"
+  ],
+  "confidence": "medium"
+ },
+ "2532-2/01": {
+  "gcids": [
+   "gcid:metal_stamping_service"
+  ],
+  "confidence": "high"
+ },
+ "2532-2/02": {
+  "gcids": [
+   "gcid:metal_processing_company"
+  ],
+  "confidence": "low"
+ },
+ "2539-0/01": {
+  "gcids": [
+   "gcid:machine_shop",
+   "gcid:welder",
+   "gcid:turnery"
+  ],
+  "confidence": "high"
+ },
+ "2539-0/02": {
+  "gcids": [
+   "gcid:metal_finisher",
+   "gcid:plating_service",
+   "gcid:powder_coating_service"
+  ],
+  "confidence": "high"
+ },
+ "2541-1/00": {
+  "gcids": [
+   "gcid:knife_manufacturing"
+  ],
+  "confidence": "high"
+ },
+ "2542-0/00": {
+  "gcids": [
+   "gcid:metal_workshop",
+   "gcid:iron_works",
+   "gcid:metal_fabricator"
+  ],
+  "confidence": "medium"
+ },
+ "2543-8/00": {
+  "gcids": [
+   "gcid:tool_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2550-1/01": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2550-1/02": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2591-8/00": {
+  "gcids": [
+   "gcid:packaging_company"
+  ],
+  "confidence": "medium"
+ },
+ "2592-6/01": {
+  "gcids": [
+   "gcid:metalware_producer"
+  ],
+  "confidence": "medium"
+ },
+ "2592-6/02": {
+  "gcids": [
+   "gcid:metalware_producer"
+  ],
+  "confidence": "medium"
+ },
+ "2593-4/00": {
+  "gcids": [
+   "gcid:metalware_producer"
+  ],
+  "confidence": "medium"
+ },
+ "2599-3/01": {
+  "gcids": [
+   "gcid:steel_framework_contractor",
+   "gcid:concrete_metal_framework_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2599-3/02": {
+  "gcids": [
+   "gcid:metal_fabricator",
+   "gcid:laser_cutting_service"
+  ],
+  "confidence": "medium"
+ },
+ "2599-3/99": {
+  "gcids": [
+   "gcid:metal_fabricator",
+   "gcid:metalware_producer"
+  ],
+  "confidence": "medium"
+ },
+ "2610-8/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2621-3/00": {
+  "gcids": [
+   "gcid:computer_hardware_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2622-1/00": {
+  "gcids": [
+   "gcid:computer_hardware_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2631-1/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2632-9/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2640-0/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2651-5/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer",
+   "gcid:measuring_instruments_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2652-3/00": {
+  "gcids": [
+   "gcid:watch_manufacturer",
+   "gcid:clock_watch_maker"
+  ],
+  "confidence": "high"
+ },
+ "2660-4/00": {
+  "gcids": [
+   "gcid:medical_technology_manufacturer",
+   "gcid:medical_equipment_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2670-1/01": {
+  "gcids": [
+   "gcid:optical_products_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2670-1/02": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2680-9/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2710-4/01": {
+  "gcids": [
+   "gcid:energy_equipment_and_solutions",
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2710-4/02": {
+  "gcids": [
+   "gcid:energy_equipment_and_solutions",
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2710-4/03": {
+  "gcids": [
+   "gcid:electronics_manufacturer",
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2721-0/00": {
+  "gcids": [
+   "gcid:battery_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2722-8/01": {
+  "gcids": [
+   "gcid:battery_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2722-8/02": {
+  "gcids": [
+   "gcid:car_battery_store",
+   "gcid:battery_store"
+  ],
+  "confidence": "medium"
+ },
+ "2731-7/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer",
+   "gcid:electrical_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2732-5/00": {
+  "gcids": [
+   "gcid:electrical_equipment_supplier",
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2733-3/00": {
+  "gcids": [
+   "gcid:wire_and_cable_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2740-6/01": {
+  "gcids": [
+   "gcid:lighting_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2740-6/02": {
+  "gcids": [
+   "gcid:lighting_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2751-1/00": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2759-7/01": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2759-7/99": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2790-2/01": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2790-2/02": {
+  "gcids": [
+   "gcid:fire_alarm_supplier",
+   "gcid:security_system_supplier",
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2790-2/99": {
+  "gcids": [
+   "gcid:electronics_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2811-9/00": {
+  "gcids": [
+   "gcid:machine_construction",
+   "gcid:machinery_parts_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2812-7/00": {
+  "gcids": [
+   "gcid:hydraulic_equipment_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2813-5/00": {
+  "gcids": [
+   "gcid:machinery_parts_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2814-3/01": {
+  "gcids": [
+   "gcid:air_compressor_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2814-3/02": {
+  "gcids": [
+   "gcid:air_compressor_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2815-1/01": {
+  "gcids": [
+   "gcid:bearing_supplier",
+   "gcid:machinery_parts_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2815-1/02": {
+  "gcids": [
+   "gcid:machinery_parts_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2821-6/01": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "low"
+ },
+ "2821-6/02": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "low"
+ },
+ "2822-4/01": {
+  "gcids": [
+   "gcid:elevator_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2822-4/02": {
+  "gcids": [
+   "gcid:material_handling_equipment_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2823-2/00": {
+  "gcids": [
+   "gcid:ventilating_equipment_manufacturer",
+   "gcid:commercial_refrigerator_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "2824-1/01": {
+  "gcids": [
+   "gcid:air_conditioning_system_supplier",
+   "gcid:ventilating_equipment_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2824-1/02": {
+  "gcids": [
+   "gcid:air_conditioning_system_supplier",
+   "gcid:ventilating_equipment_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2825-9/00": {
+  "gcids": [
+   "gcid:water_treatment_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2829-1/01": {
+  "gcids": [
+   "gcid:office_equipment_supplier"
+  ],
+  "confidence": "low"
+ },
+ "2829-1/99": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2831-3/00": {
+  "gcids": [
+   "gcid:agricultural_machinery_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2832-1/00": {
+  "gcids": [
+   "gcid:irrigation_equipment_supplier",
+   "gcid:agricultural_machinery_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2833-0/00": {
+  "gcids": [
+   "gcid:agricultural_machinery_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2840-2/00": {
+  "gcids": [
+   "gcid:machine_construction",
+   "gcid:tool_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2851-8/00": {
+  "gcids": [
+   "gcid:oil_field_equipment_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2852-6/00": {
+  "gcids": [
+   "gcid:mining_equipment",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2853-4/00": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2854-2/00": {
+  "gcids": [
+   "gcid:construction_equipment_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2861-5/00": {
+  "gcids": [
+   "gcid:metal_machinery_supplier",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2862-3/00": {
+  "gcids": [
+   "gcid:food_processing_equipment",
+   "gcid:food_machinery_supplier"
+  ],
+  "confidence": "high"
+ },
+ "2863-1/00": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "low"
+ },
+ "2864-0/00": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "low"
+ },
+ "2865-8/00": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "low"
+ },
+ "2866-6/00": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "low"
+ },
+ "2869-1/00": {
+  "gcids": [
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "2910-7/01": {
+  "gcids": [
+   "gcid:car_manufacturer",
+   "gcid:car_factory"
+  ],
+  "confidence": "high"
+ },
+ "2910-7/02": {
+  "gcids": [
+   "gcid:car_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2910-7/03": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer",
+   "gcid:car_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2920-4/01": {
+  "gcids": [
+   "gcid:car_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2920-4/02": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2930-1/01": {
+  "gcids": [
+   "gcid:trailer_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2930-1/02": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "2930-1/03": {
+  "gcids": [
+   "gcid:trailer_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "2941-7/00": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2942-5/00": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2943-3/00": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2944-1/00": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2945-0/00": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2949-2/01": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer",
+   "gcid:auto_upholsterer"
+  ],
+  "confidence": "medium"
+ },
+ "2949-2/99": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "2950-6/00": {
+  "gcids": [
+   "gcid:engine_rebuilding_service",
+   "gcid:auto_machine_shop"
+  ],
+  "confidence": "high"
+ },
+ "3011-3/01": {
+  "gcids": [
+   "gcid:shipbuilding_and_repair_company",
+   "gcid:shipyard"
+  ],
+  "confidence": "high"
+ },
+ "3011-3/02": {
+  "gcids": [
+   "gcid:shipbuilding_and_repair_company",
+   "gcid:boat_builder"
+  ],
+  "confidence": "high"
+ },
+ "3012-1/00": {
+  "gcids": [
+   "gcid:boat_builder"
+  ],
+  "confidence": "high"
+ },
+ "3031-8/00": {
+  "gcids": [
+   "gcid:railroad_equipment_supplier"
+  ],
+  "confidence": "low"
+ },
+ "3032-6/00": {
+  "gcids": [
+   "gcid:railroad_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "3041-5/00": {
+  "gcids": [
+   "gcid:aircraft_manufacturer",
+   "gcid:aerospace_company"
+  ],
+  "confidence": "high"
+ },
+ "3042-3/00": {
+  "gcids": [
+   "gcid:aerospace_company"
+  ],
+  "confidence": "medium"
+ },
+ "3050-4/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "3091-1/01": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3091-1/02": {
+  "gcids": [
+   "gcid:auto_parts_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3092-0/00": {
+  "gcids": [
+   "gcid:manufacturer",
+   "gcid:bicycle_wholesale"
+  ],
+  "confidence": "low"
+ },
+ "3099-7/00": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3101-2/00": {
+  "gcids": [
+   "gcid:furniture_manufacturer",
+   "gcid:furniture_maker",
+   "gcid:cabinet_maker"
+  ],
+  "confidence": "high"
+ },
+ "3102-1/00": {
+  "gcids": [
+   "gcid:furniture_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "3103-9/00": {
+  "gcids": [
+   "gcid:furniture_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3104-7/00": {
+  "gcids": [
+   "gcid:mattress_store",
+   "gcid:furniture_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3211-6/01": {
+  "gcids": [
+   "gcid:lapidary",
+   "gcid:gemstone_dealer"
+  ],
+  "confidence": "high"
+ },
+ "3211-6/02": {
+  "gcids": [
+   "gcid:jewelry_manufacturer",
+   "gcid:goldsmith",
+   "gcid:jeweler"
+  ],
+  "confidence": "high"
+ },
+ "3211-6/03": {
+  "gcids": [
+   "gcid:trophy_shop"
+  ],
+  "confidence": "low"
+ },
+ "3212-4/00": {
+  "gcids": [
+   "gcid:jewelry_manufacturer",
+   "gcid:costume_jewelry_shop"
+  ],
+  "confidence": "medium"
+ },
+ "3220-5/00": {
+  "gcids": [
+   "gcid:musical_instrument_manufacturer",
+   "gcid:stringed_intrument_maker"
+  ],
+  "confidence": "high"
+ },
+ "3230-2/00": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3240-0/01": {
+  "gcids": [
+   "gcid:toy_manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3240-0/02": {
+  "gcids": [
+   "gcid:billiards_supply_store",
+   "gcid:manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3240-0/03": {
+  "gcids": [
+   "gcid:billiards_supply_store"
+  ],
+  "confidence": "medium"
+ },
+ "3240-0/99": {
+  "gcids": [
+   "gcid:toy_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "3250-7/01": {
+  "gcids": [
+   "gcid:medical_equipment_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "3250-7/02": {
+  "gcids": [
+   "gcid:medical_equipment_manufacturer",
+   "gcid:furniture_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3250-7/03": {
+  "gcids": [
+   "gcid:orthotics_and_prosthetics_service",
+   "gcid:orthopedic_supplies_store"
+  ],
+  "confidence": "high"
+ },
+ "3250-7/04": {
+  "gcids": [
+   "gcid:medical_equipment_manufacturer",
+   "gcid:orthopedic_supplies_store"
+  ],
+  "confidence": "medium"
+ },
+ "3250-7/05": {
+  "gcids": [
+   "gcid:medical_equipment_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3250-7/06": {
+  "gcids": [
+   "gcid:dental_lab"
+  ],
+  "confidence": "high"
+ },
+ "3250-7/07": {
+  "gcids": [
+   "gcid:optical_products_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "3250-7/09": {
+  "gcids": [
+   "gcid:optician",
+   "gcid:optical_products_manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3291-4/00": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3292-2/01": {
+  "gcids": [
+   "gcid:protective_clothing_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "3292-2/02": {
+  "gcids": [
+   "gcid:safety_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "3299-0/01": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3299-0/02": {
+  "gcids": [
+   "gcid:stationery_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "3299-0/03": {
+  "gcids": [
+   "gcid:sign_shop"
+  ],
+  "confidence": "high"
+ },
+ "3299-0/04": {
+  "gcids": [
+   "gcid:neon_sign_shop",
+   "gcid:sign_shop"
+  ],
+  "confidence": "high"
+ },
+ "3299-0/05": {
+  "gcids": [
+   "gcid:manufacturer",
+   "gcid:haberdashery"
+  ],
+  "confidence": "low"
+ },
+ "3299-0/06": {
+  "gcids": [
+   "gcid:candle_store",
+   "gcid:manufacturer"
+  ],
+  "confidence": "medium"
+ },
+ "3299-0/99": {
+  "gcids": [
+   "gcid:manufacturer"
+  ],
+  "confidence": "low"
+ },
+ "3311-2/00": {
+  "gcids": [
+   "gcid:machine_maintenance",
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3312-1/02": {
+  "gcids": [
+   "gcid:scale_repair_service",
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3312-1/03": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:medical_equipment_supplier"
+  ],
+  "confidence": "low"
+ },
+ "3312-1/04": {
+  "gcids": [
+   "gcid:optical_instrument_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "3313-9/01": {
+  "gcids": [
+   "gcid:electric_motor_repair_shop"
+  ],
+  "confidence": "high"
+ },
+ "3313-9/02": {
+  "gcids": [
+   "gcid:battery_store",
+   "gcid:repair_service"
+  ],
+  "confidence": "low"
+ },
+ "3313-9/99": {
+  "gcids": [
+   "gcid:electrical_repair_shop"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/01": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/02": {
+  "gcids": [
+   "gcid:hydraulic_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "3314-7/03": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/04": {
+  "gcids": [
+   "gcid:air_compressor_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "3314-7/05": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/06": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:furnace_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/07": {
+  "gcids": [
+   "gcid:refrigerator_repair_service",
+   "gcid:air_conditioning_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/08": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/09": {
+  "gcids": [
+   "gcid:typewriter_repair_service",
+   "gcid:office_equipment_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/10": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:machine_maintenance"
+  ],
+  "confidence": "high"
+ },
+ "3314-7/11": {
+  "gcids": [
+   "gcid:farm_equipment_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "3314-7/12": {
+  "gcids": [
+   "gcid:tractor_repair_shop"
+  ],
+  "confidence": "high"
+ },
+ "3314-7/13": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/14": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "low"
+ },
+ "3314-7/15": {
+  "gcids": [
+   "gcid:machine_repair_service"
+  ],
+  "confidence": "low"
+ },
+ "3314-7/16": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:road_construction_machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/17": {
+  "gcids": [
+   "gcid:road_construction_machine_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "3314-7/18": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:machine_maintenance"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/19": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:machine_maintenance"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/20": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:sewing_machine_repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/21": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:machine_maintenance"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/22": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:machine_maintenance"
+  ],
+  "confidence": "medium"
+ },
+ "3314-7/99": {
+  "gcids": [
+   "gcid:machine_repair_service",
+   "gcid:machine_maintenance"
+  ],
+  "confidence": "medium"
+ },
+ "3315-5/00": {
+  "gcids": [
+   "gcid:train_repairing_center"
+  ],
+  "confidence": "high"
+ },
+ "3316-3/01": {
+  "gcids": [
+   "gcid:aircraft_maintenance_company"
+  ],
+  "confidence": "high"
+ },
+ "3316-3/02": {
+  "gcids": [
+   "gcid:aircraft_maintenance_company"
+  ],
+  "confidence": "high"
+ },
+ "3317-1/01": {
+  "gcids": [
+   "gcid:shipbuilding_and_repair_company",
+   "gcid:boat_repair_shop"
+  ],
+  "confidence": "medium"
+ },
+ "3317-1/02": {
+  "gcids": [
+   "gcid:boat_repair_shop"
+  ],
+  "confidence": "high"
+ },
+ "3319-8/00": {
+  "gcids": [
+   "gcid:repair_service"
+  ],
+  "confidence": "low"
+ },
+ "3321-0/00": {
+  "gcids": [
+   "gcid:mechanical_contractor",
+   "gcid:machine_construction"
+  ],
+  "confidence": "medium"
+ },
+ "3329-5/01": {
+  "gcids": [
+   "gcid:carpenter",
+   "gcid:handyman"
+  ],
+  "confidence": "low"
+ },
+ "3329-5/99": {
+  "gcids": [
+   "gcid:contractor"
+  ],
+  "confidence": "low"
+ },
+ "3511-5/01": {
+  "gcids": [
+   "gcid:power_plant",
+   "gcid:energy_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "3511-5/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "3512-3/00": {
+  "gcids": [
+   "gcid:electric_utility_company"
+  ],
+  "confidence": "medium"
+ },
+ "3513-1/00": {
+  "gcids": [
+   "gcid:energy_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "3514-0/00": {
+  "gcids": [
+   "gcid:electric_utility_company"
+  ],
+  "confidence": "high"
+ },
+ "3520-4/01": {
+  "gcids": [
+   "gcid:gas_company"
+  ],
+  "confidence": "medium"
+ },
+ "3520-4/02": {
+  "gcids": [
+   "gcid:gas_company"
+  ],
+  "confidence": "high"
+ },
+ "3530-1/00": {
+  "gcids": [
+   "gcid:thermal_energy_company"
+  ],
+  "confidence": "medium"
+ },
+ "3600-6/01": {
+  "gcids": [
+   "gcid:water_utility_company"
+  ],
+  "confidence": "high"
+ },
+ "3600-6/02": {
+  "gcids": [
+   "gcid:drinking_water_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "3701-1/00": {
+  "gcids": [
+   "gcid:sewage_disposal_service",
+   "gcid:sanitation_service"
+  ],
+  "confidence": "medium"
+ },
+ "3702-9/00": {
+  "gcids": [
+   "gcid:septic_system_service",
+   "gcid:sewage_disposal_service"
+  ],
+  "confidence": "medium"
+ },
+ "3811-4/00": {
+  "gcids": [
+   "gcid:garbage_collection_service",
+   "gcid:waste_management_service"
+  ],
+  "confidence": "high"
+ },
+ "3812-2/00": {
+  "gcids": [
+   "gcid:waste_management_service"
+  ],
+  "confidence": "medium"
+ },
+ "3821-1/00": {
+  "gcids": [
+   "gcid:waste_management_service",
+   "gcid:garbage_dump"
+  ],
+  "confidence": "medium"
+ },
+ "3822-0/00": {
+  "gcids": [
+   "gcid:waste_management_service",
+   "gcid:incineration_plant"
+  ],
+  "confidence": "medium"
+ },
+ "3831-9/01": {
+  "gcids": [
+   "gcid:scrap_metal_dealer",
+   "gcid:recycling_center"
+  ],
+  "confidence": "high"
+ },
+ "3831-9/99": {
+  "gcids": [
+   "gcid:scrap_metal_dealer",
+   "gcid:recycling_center"
+  ],
+  "confidence": "high"
+ },
+ "3832-7/00": {
+  "gcids": [
+   "gcid:recycling_center"
+  ],
+  "confidence": "high"
+ },
+ "3839-4/01": {
+  "gcids": [
+   "gcid:recycling_center"
+  ],
+  "confidence": "low"
+ },
+ "3839-4/99": {
+  "gcids": [
+   "gcid:recycling_center"
+  ],
+  "confidence": "medium"
+ },
+ "3900-5/00": {
+  "gcids": [
+   "gcid:waste_management_service",
+   "gcid:environmental_consultant"
+  ],
+  "confidence": "low"
+ },
+ "4110-7/00": {
+  "gcids": [
+   "gcid:real_estate_developer"
+  ],
+  "confidence": "high"
+ },
+ "4120-4/00": {
+  "gcids": [
+   "gcid:construction_company",
+   "gcid:building_firm",
+   "gcid:general_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4211-1/01": {
+  "gcids": [
+   "gcid:road_construction_company"
+  ],
+  "confidence": "high"
+ },
+ "4211-1/02": {
+  "gcids": [
+   "gcid:line_marking_service"
+  ],
+  "confidence": "high"
+ },
+ "4212-0/00": {
+  "gcids": [
+   "gcid:civil_engineering_company"
+  ],
+  "confidence": "medium"
+ },
+ "4213-8/00": {
+  "gcids": [
+   "gcid:paving_contractor",
+   "gcid:civil_engineering_company"
+  ],
+  "confidence": "medium"
+ },
+ "4221-9/01": {
+  "gcids": [
+   "gcid:civil_engineering_company"
+  ],
+  "confidence": "low"
+ },
+ "4221-9/02": {
+  "gcids": [
+   "gcid:utility_contractor",
+   "gcid:electrical_installation_service"
+  ],
+  "confidence": "medium"
+ },
+ "4221-9/03": {
+  "gcids": [
+   "gcid:utility_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4221-9/04": {
+  "gcids": [
+   "gcid:telecommunications_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4221-9/05": {
+  "gcids": [
+   "gcid:telecommunications_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4222-7/01": {
+  "gcids": [
+   "gcid:utility_contractor",
+   "gcid:civil_engineering_company"
+  ],
+  "confidence": "medium"
+ },
+ "4222-7/02": {
+  "gcids": [
+   "gcid:lawn_sprinkler_system_contractor",
+   "gcid:utility_contractor"
+  ],
+  "confidence": "low"
+ },
+ "4223-5/00": {
+  "gcids": [
+   "gcid:utility_contractor"
+  ],
+  "confidence": "low"
+ },
+ "4291-0/00": {
+  "gcids": [
+   "gcid:dock_builder",
+   "gcid:civil_engineering_company"
+  ],
+  "confidence": "medium"
+ },
+ "4292-8/01": {
+  "gcids": [
+   "gcid:steel_erector",
+   "gcid:steel_construction_company"
+  ],
+  "confidence": "high"
+ },
+ "4292-8/02": {
+  "gcids": [
+   "gcid:mechanical_contractor",
+   "gcid:contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4299-5/01": {
+  "gcids": [
+   "gcid:tennis_court_construction_company",
+   "gcid:basketball_court_contractor",
+   "gcid:swimming_pool_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4299-5/99": {
+  "gcids": [
+   "gcid:civil_engineering_company"
+  ],
+  "confidence": "medium"
+ },
+ "4311-8/01": {
+  "gcids": [
+   "gcid:demolition_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4311-8/02": {
+  "gcids": [
+   "gcid:excavating_contractor",
+   "gcid:earth_works_company"
+  ],
+  "confidence": "medium"
+ },
+ "4312-6/00": {
+  "gcids": [
+   "gcid:drilling_contractor",
+   "gcid:soil_testing_service"
+  ],
+  "confidence": "high"
+ },
+ "4313-4/00": {
+  "gcids": [
+   "gcid:earth_works_company",
+   "gcid:excavating_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4319-3/00": {
+  "gcids": [
+   "gcid:excavating_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4321-5/00": {
+  "gcids": [
+   "gcid:electrician",
+   "gcid:electrical_installation_service"
+  ],
+  "confidence": "high"
+ },
+ "4322-3/01": {
+  "gcids": [
+   "gcid:plumber",
+   "gcid:gas_installation_service"
+  ],
+  "confidence": "high"
+ },
+ "4322-3/02": {
+  "gcids": [
+   "gcid:hvac_contractor",
+   "gcid:air_conditioning_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4322-3/03": {
+  "gcids": [
+   "gcid:fire_protection_service"
+  ],
+  "confidence": "high"
+ },
+ "4329-1/01": {
+  "gcids": [
+   "gcid:sign_shop"
+  ],
+  "confidence": "medium"
+ },
+ "4329-1/02": {
+  "gcids": [
+   "gcid:contractor"
+  ],
+  "confidence": "low"
+ },
+ "4329-1/03": {
+  "gcids": [
+   "gcid:elevator_service"
+  ],
+  "confidence": "high"
+ },
+ "4329-1/04": {
+  "gcids": [
+   "gcid:lighting_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4329-1/05": {
+  "gcids": [
+   "gcid:insulation_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4329-1/99": {
+  "gcids": [
+   "gcid:contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4330-4/01": {
+  "gcids": [
+   "gcid:waterproofing_company",
+   "gcid:impermeabilization_service"
+  ],
+  "confidence": "high"
+ },
+ "4330-4/02": {
+  "gcids": [
+   "gcid:window_installation_service",
+   "gcid:dry_wall_contractor",
+   "gcid:cabinet_maker"
+  ],
+  "confidence": "medium"
+ },
+ "4330-4/03": {
+  "gcids": [
+   "gcid:plaster_contractor",
+   "gcid:dry_wall_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4330-4/04": {
+  "gcids": [
+   "gcid:painter"
+  ],
+  "confidence": "high"
+ },
+ "4330-4/05": {
+  "gcids": [
+   "gcid:flooring_contractor",
+   "gcid:tile_contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4330-4/99": {
+  "gcids": [
+   "gcid:contractor",
+   "gcid:remodeler"
+  ],
+  "confidence": "medium"
+ },
+ "4391-6/00": {
+  "gcids": [
+   "gcid:concrete_contractor",
+   "gcid:pile_driver"
+  ],
+  "confidence": "medium"
+ },
+ "4399-1/01": {
+  "gcids": [
+   "gcid:general_contractor",
+   "gcid:construction_company"
+  ],
+  "confidence": "medium"
+ },
+ "4399-1/02": {
+  "gcids": [
+   "gcid:scaffolder",
+   "gcid:scaffolding_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "4399-1/03": {
+  "gcids": [
+   "gcid:masonry_contractor",
+   "gcid:bricklayer"
+  ],
+  "confidence": "high"
+ },
+ "4399-1/04": {
+  "gcids": [
+   "gcid:crane_service",
+   "gcid:crane_rental_agency"
+  ],
+  "confidence": "high"
+ },
+ "4399-1/05": {
+  "gcids": [
+   "gcid:well_drilling_contractor"
+  ],
+  "confidence": "high"
+ },
+ "4399-1/99": {
+  "gcids": [
+   "gcid:contractor"
+  ],
+  "confidence": "medium"
+ },
+ "4511-1/01": {
+  "gcids": [
+   "gcid:car_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4511-1/02": {
+  "gcids": [
+   "gcid:used_car_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4511-1/03": {
+  "gcids": [
+   "gcid:car_dealer",
+   "gcid:auto_broker"
+  ],
+  "confidence": "medium"
+ },
+ "4511-1/04": {
+  "gcids": [
+   "gcid:truck_dealer",
+   "gcid:used_truck_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4511-1/05": {
+  "gcids": [
+   "gcid:trailer_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4511-1/06": {
+  "gcids": [
+   "gcid:motor_vehicle_dealer"
+  ],
+  "confidence": "low"
+ },
+ "4512-9/01": {
+  "gcids": [
+   "gcid:auto_broker",
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4512-9/02": {
+  "gcids": [
+   "gcid:used_car_dealer",
+   "gcid:auto_broker"
+  ],
+  "confidence": "medium"
+ },
+ "4520-0/01": {
+  "gcids": [
+   "gcid:auto_repair_shop",
+   "gcid:mechanic",
+   "gcid:car_repair"
+  ],
+  "confidence": "high"
+ },
+ "4520-0/02": {
+  "gcids": [
+   "gcid:auto_body_shop",
+   "gcid:auto_painting"
+  ],
+  "confidence": "high"
+ },
+ "4520-0/03": {
+  "gcids": [
+   "gcid:auto_electrical_service"
+  ],
+  "confidence": "high"
+ },
+ "4520-0/04": {
+  "gcids": [
+   "gcid:wheel_alignment_service"
+  ],
+  "confidence": "high"
+ },
+ "4520-0/05": {
+  "gcids": [
+   "gcid:car_wash",
+   "gcid:car_detailing_service",
+   "gcid:oil_change_service"
+  ],
+  "confidence": "high"
+ },
+ "4520-0/06": {
+  "gcids": [
+   "gcid:tire_repair_shop",
+   "gcid:tire_shop"
+  ],
+  "confidence": "high"
+ },
+ "4520-0/07": {
+  "gcids": [
+   "gcid:car_accessories_store",
+   "gcid:car_stereo_store",
+   "gcid:car_security_system_installer"
+  ],
+  "confidence": "medium"
+ },
+ "4520-0/08": {
+  "gcids": [
+   "gcid:auto_upholsterer"
+  ],
+  "confidence": "high"
+ },
+ "4530-7/01": {
+  "gcids": [
+   "gcid:auto_accessories_wholesaler",
+   "gcid:auto_body_parts_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4530-7/02": {
+  "gcids": [
+   "gcid:tire_shop"
+  ],
+  "confidence": "low"
+ },
+ "4530-7/03": {
+  "gcids": [
+   "gcid:auto_parts_store"
+  ],
+  "confidence": "high"
+ },
+ "4530-7/04": {
+  "gcids": [
+   "gcid:used_auto_parts_store",
+   "gcid:auto_wrecker"
+  ],
+  "confidence": "high"
+ },
+ "4530-7/05": {
+  "gcids": [
+   "gcid:tire_shop"
+  ],
+  "confidence": "high"
+ },
+ "4530-7/06": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:auto_parts_store"
+  ],
+  "confidence": "low"
+ },
+ "4541-2/01": {
+  "gcids": [
+   "gcid:motorcycle_dealer"
+  ],
+  "confidence": "low"
+ },
+ "4541-2/02": {
+  "gcids": [
+   "gcid:motorcycle_parts_store"
+  ],
+  "confidence": "low"
+ },
+ "4541-2/03": {
+  "gcids": [
+   "gcid:motorcycle_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4541-2/04": {
+  "gcids": [
+   "gcid:used_motorcycle_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4541-2/06": {
+  "gcids": [
+   "gcid:motorcycle_parts_store"
+  ],
+  "confidence": "high"
+ },
+ "4541-2/07": {
+  "gcids": [
+   "gcid:motorcycle_parts_store"
+  ],
+  "confidence": "medium"
+ },
+ "4542-1/01": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:motorcycle_dealer"
+  ],
+  "confidence": "low"
+ },
+ "4542-1/02": {
+  "gcids": [
+   "gcid:used_motorcycle_dealer"
+  ],
+  "confidence": "medium"
+ },
+ "4543-9/00": {
+  "gcids": [
+   "gcid:motorcycle_repair_shop"
+  ],
+  "confidence": "high"
+ },
+ "4611-7/00": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4612-5/00": {
+  "gcids": [
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4613-3/00": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:construction_material_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4614-1/00": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4615-0/00": {
+  "gcids": [
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4616-8/00": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:clothing_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4617-6/00": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:food_broker"
+  ],
+  "confidence": "medium"
+ },
+ "4618-4/01": {
+  "gcids": [
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4618-4/02": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:medical_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4618-4/03": {
+  "gcids": [
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4618-4/99": {
+  "gcids": [
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4619-2/00": {
+  "gcids": [
+   "gcid:commercial_agent"
+  ],
+  "confidence": "medium"
+ },
+ "4621-4/00": {
+  "gcids": [
+   "gcid:coffee_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4622-2/00": {
+  "gcids": [
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4623-1/01": {
+  "gcids": [
+   "gcid:livestock_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4623-1/02": {
+  "gcids": [
+   "gcid:leather_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4623-1/03": {
+  "gcids": [
+   "gcid:cotton_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4623-1/04": {
+  "gcids": [
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4623-1/05": {
+  "gcids": [
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4623-1/06": {
+  "gcids": [
+   "gcid:seed_supplier",
+   "gcid:wholesale_florist",
+   "gcid:wholesale_plant_nursery"
+  ],
+  "confidence": "high"
+ },
+ "4623-1/07": {
+  "gcids": [
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4623-1/08": {
+  "gcids": [
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4623-1/09": {
+  "gcids": [
+   "gcid:feed_store"
+  ],
+  "confidence": "medium"
+ },
+ "4623-1/99": {
+  "gcids": [
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4631-1/00": {
+  "gcids": [
+   "gcid:dairy_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4632-0/01": {
+  "gcids": [
+   "gcid:rice_wholesaler",
+   "gcid:wholesale_grocer"
+  ],
+  "confidence": "medium"
+ },
+ "4632-0/02": {
+  "gcids": [
+   "gcid:food_products_supplier",
+   "gcid:wholesale_food_store"
+  ],
+  "confidence": "medium"
+ },
+ "4632-0/03": {
+  "gcids": [
+   "gcid:wholesale_grocer"
+  ],
+  "confidence": "medium"
+ },
+ "4633-8/01": {
+  "gcids": [
+   "gcid:fruit_and_vegetable_wholesaler",
+   "gcid:produce_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4633-8/02": {
+  "gcids": [
+   "gcid:egg_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4633-8/03": {
+  "gcids": [
+   "gcid:livestock_dealer"
+  ],
+  "confidence": "low"
+ },
+ "4634-6/01": {
+  "gcids": [
+   "gcid:meat_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4634-6/02": {
+  "gcids": [
+   "gcid:meat_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4634-6/03": {
+  "gcids": [
+   "gcid:seafood_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4634-6/99": {
+  "gcids": [
+   "gcid:meat_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4635-4/01": {
+  "gcids": [
+   "gcid:mineral_water_wholesale",
+   "gcid:bottled_water_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4635-4/02": {
+  "gcids": [
+   "gcid:beer_distributor",
+   "gcid:beverage_distributor"
+  ],
+  "confidence": "high"
+ },
+ "4635-4/03": {
+  "gcids": [
+   "gcid:beverage_distributor"
+  ],
+  "confidence": "medium"
+ },
+ "4635-4/99": {
+  "gcids": [
+   "gcid:beverage_distributor",
+   "gcid:alcoholic_beverage_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4636-2/01": {
+  "gcids": [
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4636-2/02": {
+  "gcids": [
+   "gcid:tobacco_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4637-1/01": {
+  "gcids": [
+   "gcid:coffee_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4637-1/02": {
+  "gcids": [
+   "gcid:food_products_supplier",
+   "gcid:wholesale_grocer"
+  ],
+  "confidence": "medium"
+ },
+ "4637-1/03": {
+  "gcids": [
+   "gcid:food_products_supplier"
+  ],
+  "confidence": "low"
+ },
+ "4637-1/04": {
+  "gcids": [
+   "gcid:wholesale_bakery"
+  ],
+  "confidence": "high"
+ },
+ "4637-1/05": {
+  "gcids": [
+   "gcid:food_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4637-1/06": {
+  "gcids": [
+   "gcid:frozen_dessert_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4637-1/07": {
+  "gcids": [
+   "gcid:confectionery_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4637-1/99": {
+  "gcids": [
+   "gcid:food_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4639-7/01": {
+  "gcids": [
+   "gcid:wholesale_food_store",
+   "gcid:wholesale_grocer"
+  ],
+  "confidence": "high"
+ },
+ "4639-7/02": {
+  "gcids": [
+   "gcid:wholesale_grocer"
+  ],
+  "confidence": "medium"
+ },
+ "4641-9/01": {
+  "gcids": [
+   "gcid:fabric_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4641-9/02": {
+  "gcids": [
+   "gcid:household_goods_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4641-9/03": {
+  "gcids": [
+   "gcid:threads_and_yarns_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4642-7/01": {
+  "gcids": [
+   "gcid:clothing_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4642-7/02": {
+  "gcids": [
+   "gcid:protective_clothing_supplier",
+   "gcid:safety_equipment_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4643-5/01": {
+  "gcids": [
+   "gcid:shoe_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4643-5/02": {
+  "gcids": [
+   "gcid:luggage_wholesaler",
+   "gcid:leather_goods_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4644-3/01": {
+  "gcids": [
+   "gcid:pharmaceutical_products_wholesaler",
+   "gcid:wholesale_drugstore"
+  ],
+  "confidence": "high"
+ },
+ "4644-3/02": {
+  "gcids": [
+   "gcid:pharmaceutical_products_wholesaler",
+   "gcid:veterinary_pharmacy"
+  ],
+  "confidence": "medium"
+ },
+ "4645-1/01": {
+  "gcids": [
+   "gcid:surgical_products_wholesaler",
+   "gcid:medical_equipment_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4645-1/02": {
+  "gcids": [
+   "gcid:orthopedic_supplies_store",
+   "gcid:medical_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4645-1/03": {
+  "gcids": [
+   "gcid:dental_supply_store"
+  ],
+  "confidence": "high"
+ },
+ "4646-0/01": {
+  "gcids": [
+   "gcid:cosmetics_wholesaler",
+   "gcid:beauty_products_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4646-0/02": {
+  "gcids": [
+   "gcid:hygiene_articles_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4647-8/01": {
+  "gcids": [
+   "gcid:office_supply_wholesaler",
+   "gcid:stationery_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4647-8/02": {
+  "gcids": [
+   "gcid:books_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/01": {
+  "gcids": [
+   "gcid:electrical_appliance_wholesaler",
+   "gcid:wholesaler_household_appliances"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/02": {
+  "gcids": [
+   "gcid:electronics_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/03": {
+  "gcids": [
+   "gcid:bicycle_wholesale"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/04": {
+  "gcids": [
+   "gcid:furniture_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/05": {
+  "gcids": [
+   "gcid:carpet_wholesaler",
+   "gcid:curtain_supplier_and_maker"
+  ],
+  "confidence": "medium"
+ },
+ "4649-4/06": {
+  "gcids": [
+   "gcid:lighting_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/07": {
+  "gcids": [
+   "gcid:wholesaler"
+  ],
+  "confidence": "low"
+ },
+ "4649-4/08": {
+  "gcids": [
+   "gcid:cleaning_products_supplier",
+   "gcid:household_chemicals_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/09": {
+  "gcids": [
+   "gcid:cleaning_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4649-4/10": {
+  "gcids": [
+   "gcid:wholesale_jeweler"
+  ],
+  "confidence": "high"
+ },
+ "4649-4/99": {
+  "gcids": [
+   "gcid:household_goods_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4651-6/01": {
+  "gcids": [
+   "gcid:computer_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4651-6/02": {
+  "gcids": [
+   "gcid:toner_cartridge_supplier",
+   "gcid:computer_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4652-4/00": {
+  "gcids": [
+   "gcid:electronic_parts_supplier",
+   "gcid:telecommunications_equipment_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4661-3/00": {
+  "gcids": [
+   "gcid:farm_equipment_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4662-1/00": {
+  "gcids": [
+   "gcid:construction_equipment_supplier",
+   "gcid:construction_machine_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4663-0/00": {
+  "gcids": [
+   "gcid:industrial_equipment_supplier",
+   "gcid:factory_equipment_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4664-8/00": {
+  "gcids": [
+   "gcid:medical_equipment_supplier",
+   "gcid:hospital_and_equipment_supplies"
+  ],
+  "confidence": "high"
+ },
+ "4665-6/00": {
+  "gcids": [
+   "gcid:store_equipment_supplier",
+   "gcid:equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4669-9/01": {
+  "gcids": [
+   "gcid:pump_supplier",
+   "gcid:air_compressor_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4669-9/99": {
+  "gcids": [
+   "gcid:equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4671-1/00": {
+  "gcids": [
+   "gcid:wood_supplier",
+   "gcid:lumber_store"
+  ],
+  "confidence": "high"
+ },
+ "4672-9/00": {
+  "gcids": [
+   "gcid:tool_wholesaler",
+   "gcid:hardware_store"
+  ],
+  "confidence": "medium"
+ },
+ "4673-7/00": {
+  "gcids": [
+   "gcid:electrical_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4674-5/00": {
+  "gcids": [
+   "gcid:cement_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4679-6/01": {
+  "gcids": [
+   "gcid:paint_store"
+  ],
+  "confidence": "medium"
+ },
+ "4679-6/02": {
+  "gcids": [
+   "gcid:marble_supplier",
+   "gcid:granite_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4679-6/03": {
+  "gcids": [
+   "gcid:glass_merchant"
+  ],
+  "confidence": "high"
+ },
+ "4679-6/04": {
+  "gcids": [
+   "gcid:construction_material_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4679-6/99": {
+  "gcids": [
+   "gcid:construction_material_wholesaler",
+   "gcid:building_materials_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4681-8/01": {
+  "gcids": [
+   "gcid:fuel_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4681-8/02": {
+  "gcids": [
+   "gcid:diesel_fuel_supplier",
+   "gcid:fuel_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4681-8/03": {
+  "gcids": [
+   "gcid:fuel_supplier",
+   "gcid:firewood_supplier"
+  ],
+  "confidence": "low"
+ },
+ "4681-8/04": {
+  "gcids": [
+   "gcid:coal_supplier"
+  ],
+  "confidence": "low"
+ },
+ "4681-8/05": {
+  "gcids": [
+   "gcid:petroleum_products_company"
+  ],
+  "confidence": "medium"
+ },
+ "4682-6/00": {
+  "gcids": [
+   "gcid:propane_supplier",
+   "gcid:gas_cylinders_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4683-4/00": {
+  "gcids": [
+   "gcid:agrochemicals_supplier",
+   "gcid:fertilizer_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4684-2/01": {
+  "gcids": [
+   "gcid:polymer_supplier",
+   "gcid:plastic_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4684-2/02": {
+  "gcids": [
+   "gcid:chemical_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4684-2/99": {
+  "gcids": [
+   "gcid:chemical_wholesaler",
+   "gcid:industrial_chemicals_wholesaler"
+  ],
+  "confidence": "high"
+ },
+ "4685-1/00": {
+  "gcids": [
+   "gcid:steel_distributor",
+   "gcid:metal_supplier"
+  ],
+  "confidence": "high"
+ },
+ "4686-9/01": {
+  "gcids": [
+   "gcid:paper_distributor"
+  ],
+  "confidence": "high"
+ },
+ "4686-9/02": {
+  "gcids": [
+   "gcid:packaging_supply_store",
+   "gcid:containers_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4687-7/01": {
+  "gcids": [
+   "gcid:recycling_center"
+  ],
+  "confidence": "medium"
+ },
+ "4687-7/02": {
+  "gcids": [
+   "gcid:recycling_center",
+   "gcid:junk_dealer"
+  ],
+  "confidence": "medium"
+ },
+ "4687-7/03": {
+  "gcids": [
+   "gcid:scrap_metal_dealer"
+  ],
+  "confidence": "high"
+ },
+ "4689-3/01": {
+  "gcids": [
+   "gcid:aggregate_supplier",
+   "gcid:stone_supplier"
+  ],
+  "confidence": "low"
+ },
+ "4689-3/02": {
+  "gcids": [
+   "gcid:threads_and_yarns_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4689-3/99": {
+  "gcids": [
+   "gcid:wholesaler"
+  ],
+  "confidence": "low"
+ },
+ "4691-5/00": {
+  "gcids": [
+   "gcid:wholesale_grocer",
+   "gcid:cash_and_carry_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4692-3/00": {
+  "gcids": [
+   "gcid:agricultural_product_wholesaler"
+  ],
+  "confidence": "medium"
+ },
+ "4693-1/00": {
+  "gcids": [
+   "gcid:wholesaler",
+   "gcid:distribution_service"
+  ],
+  "confidence": "medium"
+ },
+ "4711-3/01": {
+  "gcids": [
+   "gcid:hypermarket"
+  ],
+  "confidence": "high"
+ },
+ "4711-3/02": {
+  "gcids": [
+   "gcid:supermarket"
+  ],
+  "confidence": "high"
+ },
+ "4712-1/00": {
+  "gcids": [
+   "gcid:grocery_store",
+   "gcid:convenience_store"
+  ],
+  "confidence": "high"
+ },
+ "4713-0/02": {
+  "gcids": [
+   "gcid:variety_store",
+   "gcid:discount_store"
+  ],
+  "confidence": "high"
+ },
+ "4713-0/04": {
+  "gcids": [
+   "gcid:department_store"
+  ],
+  "confidence": "high"
+ },
+ "4713-0/05": {
+  "gcids": [
+   "gcid:duty_free_store"
+  ],
+  "confidence": "high"
+ },
+ "4721-1/02": {
+  "gcids": [
+   "gcid:bakery"
+  ],
+  "confidence": "high"
+ },
+ "4721-1/03": {
+  "gcids": [
+   "gcid:cheese_shop",
+   "gcid:deli",
+   "gcid:cold_cut_store"
+  ],
+  "confidence": "medium"
+ },
+ "4721-1/04": {
+  "gcids": [
+   "gcid:candy_store",
+   "gcid:confectionery"
+  ],
+  "confidence": "high"
+ },
+ "4722-9/01": {
+  "gcids": [
+   "gcid:butcher_shop"
+  ],
+  "confidence": "high"
+ },
+ "4722-9/02": {
+  "gcids": [
+   "gcid:seafood_market"
+  ],
+  "confidence": "high"
+ },
+ "4723-7/00": {
+  "gcids": [
+   "gcid:liquor_store",
+   "gcid:beer_store",
+   "gcid:wine_store"
+  ],
+  "confidence": "high"
+ },
+ "4724-5/00": {
+  "gcids": [
+   "gcid:fruit_and_vegetable_store",
+   "gcid:green_grocers"
+  ],
+  "confidence": "high"
+ },
+ "4729-6/01": {
+  "gcids": [
+   "gcid:tobacco_shop",
+   "gcid:smoke_shop"
+  ],
+  "confidence": "high"
+ },
+ "4729-6/02": {
+  "gcids": [
+   "gcid:convenience_store"
+  ],
+  "confidence": "high"
+ },
+ "4729-6/99": {
+  "gcids": [
+   "gcid:grocery_store",
+   "gcid:health_food_store"
+  ],
+  "confidence": "medium"
+ },
+ "4731-8/00": {
+  "gcids": [
+   "gcid:gas_station"
+  ],
+  "confidence": "high"
+ },
+ "4732-6/00": {
+  "gcids": [
+   "gcid:oil_change_service",
+   "gcid:auto_care_products_store"
+  ],
+  "confidence": "medium"
+ },
+ "4741-5/00": {
+  "gcids": [
+   "gcid:paint_store"
+  ],
+  "confidence": "high"
+ },
+ "4742-3/00": {
+  "gcids": [
+   "gcid:electrical_supply_store"
+  ],
+  "confidence": "high"
+ },
+ "4743-1/00": {
+  "gcids": [
+   "gcid:glass_shop",
+   "gcid:glazier",
+   "gcid:glass_and_mirror_shop"
+  ],
+  "confidence": "high"
+ },
+ "4744-0/01": {
+  "gcids": [
+   "gcid:hardware_store",
+   "gcid:tool_store"
+  ],
+  "confidence": "high"
+ },
+ "4744-0/02": {
+  "gcids": [
+   "gcid:lumber_store"
+  ],
+  "confidence": "high"
+ },
+ "4744-0/03": {
+  "gcids": [
+   "gcid:plumbing_supply_store"
+  ],
+  "confidence": "high"
+ },
+ "4744-0/04": {
+  "gcids": [
+   "gcid:building_materials_store",
+   "gcid:masonry_supply_store",
+   "gcid:sand_and_gravel_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4744-0/05": {
+  "gcids": [
+   "gcid:building_materials_store"
+  ],
+  "confidence": "medium"
+ },
+ "4744-0/06": {
+  "gcids": [
+   "gcid:natural_stone_supplier",
+   "gcid:tile_store"
+  ],
+  "confidence": "medium"
+ },
+ "4744-0/99": {
+  "gcids": [
+   "gcid:building_materials_store",
+   "gcid:home_improvement_store"
+  ],
+  "confidence": "high"
+ },
+ "4751-2/01": {
+  "gcids": [
+   "gcid:computer_store",
+   "gcid:computer_accessories_store"
+  ],
+  "confidence": "high"
+ },
+ "4751-2/02": {
+  "gcids": [
+   "gcid:printer_ink_refill_store"
+  ],
+  "confidence": "high"
+ },
+ "4752-1/00": {
+  "gcids": [
+   "gcid:cell_phone_store"
+  ],
+  "confidence": "high"
+ },
+ "4753-9/00": {
+  "gcids": [
+   "gcid:appliance_store",
+   "gcid:electronics_store"
+  ],
+  "confidence": "high"
+ },
+ "4754-7/01": {
+  "gcids": [
+   "gcid:furniture_store"
+  ],
+  "confidence": "high"
+ },
+ "4754-7/02": {
+  "gcids": [
+   "gcid:mattress_store",
+   "gcid:bedding_store"
+  ],
+  "confidence": "high"
+ },
+ "4754-7/03": {
+  "gcids": [
+   "gcid:lighting_store"
+  ],
+  "confidence": "high"
+ },
+ "4755-5/01": {
+  "gcids": [
+   "gcid:fabric_store"
+  ],
+  "confidence": "high"
+ },
+ "4755-5/02": {
+  "gcids": [
+   "gcid:haberdashery",
+   "gcid:notions_store",
+   "gcid:sewing_shop"
+  ],
+  "confidence": "high"
+ },
+ "4755-5/03": {
+  "gcids": [
+   "gcid:linens_store",
+   "gcid:bedding_store"
+  ],
+  "confidence": "high"
+ },
+ "4756-3/00": {
+  "gcids": [
+   "gcid:musical_instrument_store",
+   "gcid:music_store"
+  ],
+  "confidence": "high"
+ },
+ "4757-1/00": {
+  "gcids": [
+   "gcid:appliance_parts_supplier",
+   "gcid:electronic_parts_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4759-8/01": {
+  "gcids": [
+   "gcid:curtain_store",
+   "gcid:carpet_store",
+   "gcid:blinds_shop"
+  ],
+  "confidence": "high"
+ },
+ "4759-8/99": {
+  "gcids": [
+   "gcid:home_goods_store",
+   "gcid:kitchen_supply_store"
+  ],
+  "confidence": "medium"
+ },
+ "4761-0/01": {
+  "gcids": [
+   "gcid:book_store"
+  ],
+  "confidence": "high"
+ },
+ "4761-0/02": {
+  "gcids": [
+   "gcid:newsstand",
+   "gcid:magazine_store"
+  ],
+  "confidence": "high"
+ },
+ "4761-0/03": {
+  "gcids": [
+   "gcid:stationery_store",
+   "gcid:office_supply_store",
+   "gcid:school_supply_store"
+  ],
+  "confidence": "high"
+ },
+ "4762-8/00": {
+  "gcids": [
+   "gcid:record_store",
+   "gcid:cd_store",
+   "gcid:dvd_store"
+  ],
+  "confidence": "high"
+ },
+ "4763-6/01": {
+  "gcids": [
+   "gcid:toy_store"
+  ],
+  "confidence": "high"
+ },
+ "4763-6/02": {
+  "gcids": [
+   "gcid:sporting_goods_store"
+  ],
+  "confidence": "high"
+ },
+ "4763-6/03": {
+  "gcids": [
+   "gcid:bicycle_store"
+  ],
+  "confidence": "high"
+ },
+ "4763-6/04": {
+  "gcids": [
+   "gcid:fishing_store",
+   "gcid:camping_store",
+   "gcid:hunting_and_fishing_store"
+  ],
+  "confidence": "high"
+ },
+ "4763-6/05": {
+  "gcids": [
+   "gcid:boat_dealer",
+   "gcid:marine_supply_store"
+  ],
+  "confidence": "medium"
+ },
+ "4771-7/01": {
+  "gcids": [
+   "gcid:pharmacy",
+   "gcid:drugstore"
+  ],
+  "confidence": "high"
+ },
+ "4771-7/02": {
+  "gcids": [
+   "gcid:pharmacy"
+  ],
+  "confidence": "medium"
+ },
+ "4771-7/03": {
+  "gcids": [
+   "gcid:homeopathic_pharmacy"
+  ],
+  "confidence": "high"
+ },
+ "4771-7/04": {
+  "gcids": [
+   "gcid:veterinary_pharmacy"
+  ],
+  "confidence": "high"
+ },
+ "4772-5/00": {
+  "gcids": [
+   "gcid:cosmetics_store",
+   "gcid:perfume_store",
+   "gcid:beauty_supply_store"
+  ],
+  "confidence": "high"
+ },
+ "4773-3/00": {
+  "gcids": [
+   "gcid:medical_supply_store",
+   "gcid:orthopedic_supplies_store"
+  ],
+  "confidence": "high"
+ },
+ "4774-1/00": {
+  "gcids": [
+   "gcid:optician",
+   "gcid:sunglasses_store"
+  ],
+  "confidence": "high"
+ },
+ "4781-4/00": {
+  "gcids": [
+   "gcid:clothing_store",
+   "gcid:boutique"
+  ],
+  "confidence": "high"
+ },
+ "4782-2/01": {
+  "gcids": [
+   "gcid:shoe_store"
+  ],
+  "confidence": "high"
+ },
+ "4782-2/02": {
+  "gcids": [
+   "gcid:luggage_store",
+   "gcid:bag_shop"
+  ],
+  "confidence": "high"
+ },
+ "4783-1/01": {
+  "gcids": [
+   "gcid:jewelry_store",
+   "gcid:jeweler"
+  ],
+  "confidence": "high"
+ },
+ "4783-1/02": {
+  "gcids": [
+   "gcid:watch_store"
+  ],
+  "confidence": "high"
+ },
+ "4784-9/00": {
+  "gcids": [
+   "gcid:propane_supplier",
+   "gcid:gas_shop"
+  ],
+  "confidence": "medium"
+ },
+ "4785-7/01": {
+  "gcids": [
+   "gcid:antique_store"
+  ],
+  "confidence": "high"
+ },
+ "4785-7/99": {
+  "gcids": [
+   "gcid:second_hand_shop",
+   "gcid:thrift_store",
+   "gcid:used_furniture_store"
+  ],
+  "confidence": "medium"
+ },
+ "4789-0/01": {
+  "gcids": [
+   "gcid:souvenir_store",
+   "gcid:gift_shop",
+   "gcid:handicraft"
+  ],
+  "confidence": "medium"
+ },
+ "4789-0/02": {
+  "gcids": [
+   "gcid:florist",
+   "gcid:garden_center",
+   "gcid:plant_nursery"
+  ],
+  "confidence": "high"
+ },
+ "4789-0/03": {
+  "gcids": [
+   "gcid:art_gallery",
+   "gcid:art_dealer"
+  ],
+  "confidence": "medium"
+ },
+ "4789-0/04": {
+  "gcids": [
+   "gcid:pet_store",
+   "gcid:pet_supply_store"
+  ],
+  "confidence": "high"
+ },
+ "4789-0/05": {
+  "gcids": [
+   "gcid:cleaning_products_supplier",
+   "gcid:household_chemicals_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "4789-0/06": {
+  "gcids": [
+   "gcid:fireworks_store"
+  ],
+  "confidence": "high"
+ },
+ "4789-0/07": {
+  "gcids": [
+   "gcid:office_equipment_supplier",
+   "gcid:office_supply_store"
+  ],
+  "confidence": "medium"
+ },
+ "4789-0/08": {
+  "gcids": [
+   "gcid:camera_store",
+   "gcid:photo_shop"
+  ],
+  "confidence": "high"
+ },
+ "4789-0/09": {
+  "gcids": [
+   "gcid:gun_shop"
+  ],
+  "confidence": "high"
+ },
+ "4789-0/99": {
+  "gcids": [
+   "gcid:store"
+  ],
+  "confidence": "low"
+ },
+ "4911-6/00": {
+  "gcids": [
+   "gcid:railroad_company"
+  ],
+  "confidence": "low"
+ },
+ "4912-4/01": {
+  "gcids": [
+   "gcid:railroad_company",
+   "gcid:train_depot"
+  ],
+  "confidence": "medium"
+ },
+ "4912-4/02": {
+  "gcids": [
+   "gcid:metropolitan_train_company",
+   "gcid:suburban_train_line"
+  ],
+  "confidence": "medium"
+ },
+ "4912-4/03": {
+  "gcids": [
+   "gcid:metropolitan_train_company"
+  ],
+  "confidence": "medium"
+ },
+ "4921-3/01": {
+  "gcids": [
+   "gcid:bus_company"
+  ],
+  "confidence": "high"
+ },
+ "4921-3/02": {
+  "gcids": [
+   "gcid:bus_company"
+  ],
+  "confidence": "high"
+ },
+ "4922-1/01": {
+  "gcids": [
+   "gcid:bus_company",
+   "gcid:bus_ticket_agency"
+  ],
+  "confidence": "high"
+ },
+ "4922-1/02": {
+  "gcids": [
+   "gcid:bus_company",
+   "gcid:bus_ticket_agency"
+  ],
+  "confidence": "high"
+ },
+ "4922-1/03": {
+  "gcids": [
+   "gcid:bus_company",
+   "gcid:bus_ticket_agency"
+  ],
+  "confidence": "high"
+ },
+ "4923-0/01": {
+  "gcids": [
+   "gcid:taxi_service"
+  ],
+  "confidence": "high"
+ },
+ "4923-0/02": {
+  "gcids": [
+   "gcid:car_service",
+   "gcid:limousine_service"
+  ],
+  "confidence": "high"
+ },
+ "4924-8/00": {
+  "gcids": [
+   "gcid:school_bus_service"
+  ],
+  "confidence": "high"
+ },
+ "4929-9/01": {
+  "gcids": [
+   "gcid:bus_charter"
+  ],
+  "confidence": "high"
+ },
+ "4929-9/02": {
+  "gcids": [
+   "gcid:bus_charter"
+  ],
+  "confidence": "high"
+ },
+ "4929-9/03": {
+  "gcids": [
+   "gcid:bus_tour_agency",
+   "gcid:bus_charter"
+  ],
+  "confidence": "high"
+ },
+ "4929-9/04": {
+  "gcids": [
+   "gcid:bus_tour_agency",
+   "gcid:bus_charter"
+  ],
+  "confidence": "medium"
+ },
+ "4929-9/99": {
+  "gcids": [
+   "gcid:transportation_service"
+  ],
+  "confidence": "low"
+ },
+ "4930-2/01": {
+  "gcids": [
+   "gcid:trucking_company",
+   "gcid:delivery_service"
+  ],
+  "confidence": "medium"
+ },
+ "4930-2/02": {
+  "gcids": [
+   "gcid:trucking_company"
+  ],
+  "confidence": "high"
+ },
+ "4930-2/03": {
+  "gcids": [
+   "gcid:trucking_company"
+  ],
+  "confidence": "medium"
+ },
+ "4930-2/04": {
+  "gcids": [
+   "gcid:moving_company"
+  ],
+  "confidence": "high"
+ },
+ "4940-0/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "4950-7/00": {
+  "gcids": [
+   "gcid:heritage_railroad",
+   "gcid:mountain_cable_car",
+   "gcid:tourist_attraction"
+  ],
+  "confidence": "medium"
+ },
+ "5011-4/01": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5011-4/02": {
+  "gcids": [
+   "gcid:ferry_service"
+  ],
+  "confidence": "low"
+ },
+ "5012-2/01": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5012-2/02": {
+  "gcids": [
+   "gcid:cruise_line"
+  ],
+  "confidence": "low"
+ },
+ "5021-1/01": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5021-1/02": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5022-0/01": {
+  "gcids": [
+   "gcid:ferry_service"
+  ],
+  "confidence": "medium"
+ },
+ "5022-0/02": {
+  "gcids": [
+   "gcid:ferry_service"
+  ],
+  "confidence": "medium"
+ },
+ "5030-1/01": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5030-1/02": {
+  "gcids": [
+   "gcid:port_operating_company"
+  ],
+  "confidence": "low"
+ },
+ "5030-1/03": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5091-2/01": {
+  "gcids": [
+   "gcid:ferry_service"
+  ],
+  "confidence": "high"
+ },
+ "5091-2/02": {
+  "gcids": [
+   "gcid:ferry_service"
+  ],
+  "confidence": "high"
+ },
+ "5099-8/01": {
+  "gcids": [
+   "gcid:boat_tour_agency"
+  ],
+  "confidence": "high"
+ },
+ "5099-8/99": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5111-1/00": {
+  "gcids": [
+   "gcid:airline"
+  ],
+  "confidence": "high"
+ },
+ "5112-9/01": {
+  "gcids": [
+   "gcid:air_taxi",
+   "gcid:aircraft_rental_service",
+   "gcid:helicopter_charter"
+  ],
+  "confidence": "high"
+ },
+ "5112-9/99": {
+  "gcids": [
+   "gcid:air_taxi"
+  ],
+  "confidence": "medium"
+ },
+ "5120-0/00": {
+  "gcids": [
+   "gcid:freight_forwarding_service",
+   "gcid:courier_service"
+  ],
+  "confidence": "low"
+ },
+ "5130-7/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "5211-7/01": {
+  "gcids": [
+   "gcid:warehouse",
+   "gcid:storage_facility"
+  ],
+  "confidence": "high"
+ },
+ "5211-7/02": {
+  "gcids": [
+   "gcid:self_storage_facility",
+   "gcid:moving_and_storage_service"
+  ],
+  "confidence": "high"
+ },
+ "5211-7/99": {
+  "gcids": [
+   "gcid:warehouse",
+   "gcid:storage_facility"
+  ],
+  "confidence": "high"
+ },
+ "5212-5/00": {
+  "gcids": [
+   "gcid:logistics_service"
+  ],
+  "confidence": "low"
+ },
+ "5221-4/00": {
+  "gcids": [
+   "gcid:toll_station"
+  ],
+  "confidence": "low"
+ },
+ "5222-2/00": {
+  "gcids": [
+   "gcid:bus_depot",
+   "gcid:transit_depot"
+  ],
+  "confidence": "medium"
+ },
+ "5223-1/00": {
+  "gcids": [
+   "gcid:parking_lot",
+   "gcid:parking_garage"
+  ],
+  "confidence": "high"
+ },
+ "5229-0/01": {
+  "gcids": [
+   "gcid:taxi_service"
+  ],
+  "confidence": "medium"
+ },
+ "5229-0/02": {
+  "gcids": [
+   "gcid:towing_service"
+  ],
+  "confidence": "high"
+ },
+ "5229-0/99": {
+  "gcids": [
+   "gcid:transportation_service"
+  ],
+  "confidence": "low"
+ },
+ "5231-1/01": {
+  "gcids": [
+   "gcid:port_authority"
+  ],
+  "confidence": "high"
+ },
+ "5231-1/02": {
+  "gcids": [
+   "gcid:port_operating_company"
+  ],
+  "confidence": "high"
+ },
+ "5231-1/03": {
+  "gcids": [
+   "gcid:container_terminal",
+   "gcid:river_port"
+  ],
+  "confidence": "medium"
+ },
+ "5232-0/00": {
+  "gcids": [
+   "gcid:shipping_service",
+   "gcid:freight_forwarding_service"
+  ],
+  "confidence": "medium"
+ },
+ "5239-7/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "5239-7/99": {
+  "gcids": [
+   "gcid:shipping_service"
+  ],
+  "confidence": "low"
+ },
+ "5240-1/01": {
+  "gcids": [
+   "gcid:airport"
+  ],
+  "confidence": "high"
+ },
+ "5240-1/99": {
+  "gcids": [
+   "gcid:fixed_base_operator"
+  ],
+  "confidence": "low"
+ },
+ "5250-8/01": {
+  "gcids": [
+   "gcid:customs_broker"
+  ],
+  "confidence": "low"
+ },
+ "5250-8/02": {
+  "gcids": [
+   "gcid:customs_broker",
+   "gcid:customs_consultant"
+  ],
+  "confidence": "high"
+ },
+ "5250-8/03": {
+  "gcids": [
+   "gcid:freight_forwarding_service"
+  ],
+  "confidence": "high"
+ },
+ "5250-8/04": {
+  "gcids": [
+   "gcid:logistics_service"
+  ],
+  "confidence": "high"
+ },
+ "5250-8/05": {
+  "gcids": [
+   "gcid:logistics_service",
+   "gcid:freight_forwarding_service"
+  ],
+  "confidence": "medium"
+ },
+ "5310-5/01": {
+  "gcids": [
+   "gcid:post_office"
+  ],
+  "confidence": "high"
+ },
+ "5310-5/02": {
+  "gcids": [
+   "gcid:post_office",
+   "gcid:shipping_and_mailing_service"
+  ],
+  "confidence": "high"
+ },
+ "5320-2/01": {
+  "gcids": [
+   "gcid:courier_service"
+  ],
+  "confidence": "medium"
+ },
+ "5320-2/02": {
+  "gcids": [
+   "gcid:courier_service",
+   "gcid:delivery_service"
+  ],
+  "confidence": "high"
+ },
+ "5510-8/01": {
+  "gcids": [
+   "gcid:hotel"
+  ],
+  "confidence": "high"
+ },
+ "5510-8/02": {
+  "gcids": [
+   "gcid:serviced_apartment",
+   "gcid:extended_stay_hotel"
+  ],
+  "confidence": "high"
+ },
+ "5510-8/03": {
+  "gcids": [
+   "gcid:love_hotel"
+  ],
+  "confidence": "high"
+ },
+ "5590-6/01": {
+  "gcids": [
+   "gcid:hostel",
+   "gcid:youth_hostel"
+  ],
+  "confidence": "high"
+ },
+ "5590-6/02": {
+  "gcids": [
+   "gcid:campground"
+  ],
+  "confidence": "high"
+ },
+ "5590-6/03": {
+  "gcids": [
+   "gcid:boarding_house",
+   "gcid:guest_house"
+  ],
+  "confidence": "high"
+ },
+ "5590-6/99": {
+  "gcids": [
+   "gcid:guest_house",
+   "gcid:inn",
+   "gcid:bed_and_breakfast"
+  ],
+  "confidence": "medium"
+ },
+ "5611-2/01": {
+  "gcids": [
+   "gcid:restaurant"
+  ],
+  "confidence": "high"
+ },
+ "5611-2/03": {
+  "gcids": [
+   "gcid:snack_bar",
+   "gcid:juice_shop",
+   "gcid:tea_house"
+  ],
+  "confidence": "high"
+ },
+ "5611-2/04": {
+  "gcids": [
+   "gcid:bar",
+   "gcid:pub"
+  ],
+  "confidence": "high"
+ },
+ "5611-2/05": {
+  "gcids": [
+   "gcid:live_music_bar",
+   "gcid:bar",
+   "gcid:karaoke_bar"
+  ],
+  "confidence": "high"
+ },
+ "5612-1/00": {
+  "gcids": [
+   "gcid:mobile_catering",
+   "gcid:hot_dog_stand"
+  ],
+  "confidence": "medium"
+ },
+ "5620-1/01": {
+  "gcids": [
+   "gcid:catering_service"
+  ],
+  "confidence": "medium"
+ },
+ "5620-1/02": {
+  "gcids": [
+   "gcid:catering_service"
+  ],
+  "confidence": "high"
+ },
+ "5620-1/03": {
+  "gcids": [
+   "gcid:cafeteria"
+  ],
+  "confidence": "medium"
+ },
+ "5620-1/04": {
+  "gcids": [
+   "gcid:meal_delivery",
+   "gcid:personal_chef_service"
+  ],
+  "confidence": "medium"
+ },
+ "5811-5/00": {
+  "gcids": [
+   "gcid:book_publisher"
+  ],
+  "confidence": "high"
+ },
+ "5812-3/01": {
+  "gcids": [
+   "gcid:newspaper_publisher"
+  ],
+  "confidence": "high"
+ },
+ "5812-3/02": {
+  "gcids": [
+   "gcid:newspaper_publisher"
+  ],
+  "confidence": "high"
+ },
+ "5813-1/00": {
+  "gcids": [
+   "gcid:publisher"
+  ],
+  "confidence": "medium"
+ },
+ "5819-1/00": {
+  "gcids": [
+   "gcid:publisher"
+  ],
+  "confidence": "low"
+ },
+ "5821-2/00": {
+  "gcids": [
+   "gcid:book_publisher",
+   "gcid:commercial_printer"
+  ],
+  "confidence": "medium"
+ },
+ "5822-1/01": {
+  "gcids": [
+   "gcid:newspaper_publisher"
+  ],
+  "confidence": "medium"
+ },
+ "5822-1/02": {
+  "gcids": [
+   "gcid:newspaper_publisher"
+  ],
+  "confidence": "medium"
+ },
+ "5823-9/00": {
+  "gcids": [
+   "gcid:publisher"
+  ],
+  "confidence": "medium"
+ },
+ "5829-8/00": {
+  "gcids": [
+   "gcid:publisher"
+  ],
+  "confidence": "low"
+ },
+ "5911-1/01": {
+  "gcids": [
+   "gcid:movie_studio",
+   "gcid:film_production_company"
+  ],
+  "confidence": "high"
+ },
+ "5911-1/02": {
+  "gcids": [
+   "gcid:video_production_service",
+   "gcid:film_production_company"
+  ],
+  "confidence": "high"
+ },
+ "5911-1/99": {
+  "gcids": [
+   "gcid:video_production_service",
+   "gcid:film_production_company"
+  ],
+  "confidence": "medium"
+ },
+ "5912-0/01": {
+  "gcids": [
+   "gcid:recording_studio"
+  ],
+  "confidence": "medium"
+ },
+ "5912-0/02": {
+  "gcids": [
+   "gcid:recording_studio"
+  ],
+  "confidence": "medium"
+ },
+ "5912-0/99": {
+  "gcids": [
+   "gcid:video_editing_service"
+  ],
+  "confidence": "high"
+ },
+ "5913-8/00": {
+  "gcids": [
+   "gcid:film_production_company"
+  ],
+  "confidence": "low"
+ },
+ "5914-6/00": {
+  "gcids": [
+   "gcid:movie_theater"
+  ],
+  "confidence": "high"
+ },
+ "5920-1/00": {
+  "gcids": [
+   "gcid:recording_studio",
+   "gcid:music_producer",
+   "gcid:record_company"
+  ],
+  "confidence": "high"
+ },
+ "6010-1/00": {
+  "gcids": [
+   "gcid:radio_broadcaster"
+  ],
+  "confidence": "high"
+ },
+ "6021-7/00": {
+  "gcids": [
+   "gcid:television_station"
+  ],
+  "confidence": "high"
+ },
+ "6022-5/01": {
+  "gcids": [
+   "gcid:television_station"
+  ],
+  "confidence": "low"
+ },
+ "6022-5/02": {
+  "gcids": [
+   "gcid:cable_company"
+  ],
+  "confidence": "low"
+ },
+ "6110-8/01": {
+  "gcids": [
+   "gcid:telephone_company"
+  ],
+  "confidence": "high"
+ },
+ "6110-8/02": {
+  "gcids": [
+   "gcid:telecommunications_service_provider"
+  ],
+  "confidence": "medium"
+ },
+ "6110-8/03": {
+  "gcids": [
+   "gcid:internet_service_provider"
+  ],
+  "confidence": "high"
+ },
+ "6110-8/99": {
+  "gcids": [
+   "gcid:telecommunications_service_provider"
+  ],
+  "confidence": "medium"
+ },
+ "6120-5/01": {
+  "gcids": [
+   "gcid:mobile_network_operator"
+  ],
+  "confidence": "high"
+ },
+ "6120-5/02": {
+  "gcids": [
+   "gcid:telecommunications_service_provider"
+  ],
+  "confidence": "low"
+ },
+ "6120-5/99": {
+  "gcids": [
+   "gcid:telecommunications_service_provider"
+  ],
+  "confidence": "medium"
+ },
+ "6130-2/00": {
+  "gcids": [
+   "gcid:satellite_communication_service"
+  ],
+  "confidence": "high"
+ },
+ "6141-8/00": {
+  "gcids": [
+   "gcid:cable_company"
+  ],
+  "confidence": "high"
+ },
+ "6142-6/00": {
+  "gcids": [
+   "gcid:cable_company"
+  ],
+  "confidence": "medium"
+ },
+ "6143-4/00": {
+  "gcids": [
+   "gcid:satellite_communication_service",
+   "gcid:cable_company"
+  ],
+  "confidence": "medium"
+ },
+ "6190-6/01": {
+  "gcids": [
+   "gcid:internet_service_provider"
+  ],
+  "confidence": "high"
+ },
+ "6190-6/02": {
+  "gcids": [
+   "gcid:telecommunications_service_provider",
+   "gcid:telephone_company"
+  ],
+  "confidence": "medium"
+ },
+ "6190-6/99": {
+  "gcids": [
+   "gcid:telecommunications_service_provider"
+  ],
+  "confidence": "low"
+ },
+ "6201-5/01": {
+  "gcids": [
+   "gcid:software_company"
+  ],
+  "confidence": "high"
+ },
+ "6201-5/02": {
+  "gcids": [
+   "gcid:website_designer"
+  ],
+  "confidence": "high"
+ },
+ "6202-3/00": {
+  "gcids": [
+   "gcid:software_company"
+  ],
+  "confidence": "high"
+ },
+ "6203-1/00": {
+  "gcids": [
+   "gcid:software_company"
+  ],
+  "confidence": "high"
+ },
+ "6204-0/00": {
+  "gcids": [
+   "gcid:computer_consultant",
+   "gcid:computer_support_and_services"
+  ],
+  "confidence": "high"
+ },
+ "6209-1/00": {
+  "gcids": [
+   "gcid:computer_support_and_services",
+   "gcid:computer_service",
+   "gcid:computer_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "6311-9/00": {
+  "gcids": [
+   "gcid:web_hosting_service",
+   "gcid:data_center"
+  ],
+  "confidence": "high"
+ },
+ "6319-4/00": {
+  "gcids": [
+   "gcid:information_services",
+   "gcid:media_company"
+  ],
+  "confidence": "medium"
+ },
+ "6391-7/00": {
+  "gcids": [
+   "gcid:news_service"
+  ],
+  "confidence": "high"
+ },
+ "6399-2/00": {
+  "gcids": [
+   "gcid:information_services"
+  ],
+  "confidence": "medium"
+ },
+ "6410-7/00": {
+  "gcids": [
+   "gcid:central_bank"
+  ],
+  "confidence": "high"
+ },
+ "6421-2/00": {
+  "gcids": [
+   "gcid:bank"
+  ],
+  "confidence": "high"
+ },
+ "6422-1/00": {
+  "gcids": [
+   "gcid:bank"
+  ],
+  "confidence": "high"
+ },
+ "6423-9/00": {
+  "gcids": [
+   "gcid:savings_bank",
+   "gcid:bank"
+  ],
+  "confidence": "high"
+ },
+ "6424-7/01": {
+  "gcids": [
+   "gcid:cooperative_bank"
+  ],
+  "confidence": "high"
+ },
+ "6424-7/02": {
+  "gcids": [
+   "gcid:credit_union"
+  ],
+  "confidence": "medium"
+ },
+ "6424-7/03": {
+  "gcids": [
+   "gcid:credit_union"
+  ],
+  "confidence": "high"
+ },
+ "6424-7/04": {
+  "gcids": [
+   "gcid:credit_union",
+   "gcid:cooperative_bank"
+  ],
+  "confidence": "medium"
+ },
+ "6431-0/00": {
+  "gcids": [
+   "gcid:bank",
+   "gcid:investment_bank"
+  ],
+  "confidence": "medium"
+ },
+ "6432-8/00": {
+  "gcids": [
+   "gcid:investment_bank"
+  ],
+  "confidence": "high"
+ },
+ "6433-6/00": {
+  "gcids": [
+   "gcid:bank",
+   "gcid:financial_institution"
+  ],
+  "confidence": "medium"
+ },
+ "6434-4/00": {
+  "gcids": [
+   "gcid:financial_institution"
+  ],
+  "confidence": "medium"
+ },
+ "6435-2/01": {
+  "gcids": [
+   "gcid:building_society",
+   "gcid:mortgage_lender"
+  ],
+  "confidence": "high"
+ },
+ "6435-2/02": {
+  "gcids": [
+   "gcid:building_society"
+  ],
+  "confidence": "medium"
+ },
+ "6435-2/03": {
+  "gcids": [
+   "gcid:mortgage_lender"
+  ],
+  "confidence": "high"
+ },
+ "6436-1/00": {
+  "gcids": [
+   "gcid:loan_agency",
+   "gcid:car_finance_and_loan_company"
+  ],
+  "confidence": "medium"
+ },
+ "6437-9/00": {
+  "gcids": [
+   "gcid:loan_agency"
+  ],
+  "confidence": "medium"
+ },
+ "6438-7/01": {
+  "gcids": [
+   "gcid:currency_exchange_service",
+   "gcid:bank"
+  ],
+  "confidence": "medium"
+ },
+ "6438-7/99": {
+  "gcids": [
+   "gcid:financial_institution"
+  ],
+  "confidence": "low"
+ },
+ "6440-9/00": {
+  "gcids": [
+   "gcid:leasing_service",
+   "gcid:car_leasing_service"
+  ],
+  "confidence": "medium"
+ },
+ "6450-6/00": {
+  "gcids": [
+   "gcid:financial_institution"
+  ],
+  "confidence": "low"
+ },
+ "6461-1/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6462-0/00": {
+  "gcids": [
+   "gcid:holding_company"
+  ],
+  "confidence": "medium"
+ },
+ "6463-8/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6470-1/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6470-1/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6470-1/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6491-3/00": {
+  "gcids": [
+   "gcid:finance_broker",
+   "gcid:loan_agency"
+  ],
+  "confidence": "medium"
+ },
+ "6492-1/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6493-0/00": {
+  "gcids": [
+   "gcid:loan_agency",
+   "gcid:financial_institution"
+  ],
+  "confidence": "low"
+ },
+ "6499-9/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6499-9/02": {
+  "gcids": [
+   "gcid:investment_company"
+  ],
+  "confidence": "medium"
+ },
+ "6499-9/03": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6499-9/04": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6499-9/05": {
+  "gcids": [
+   "gcid:loan_agency"
+  ],
+  "confidence": "medium"
+ },
+ "6499-9/99": {
+  "gcids": [
+   "gcid:financial_institution"
+  ],
+  "confidence": "low"
+ },
+ "6511-1/01": {
+  "gcids": [
+   "gcid:life_insurance_agency",
+   "gcid:insurance_company"
+  ],
+  "confidence": "high"
+ },
+ "6511-1/02": {
+  "gcids": [
+   "gcid:insurance_company",
+   "gcid:funeral_home"
+  ],
+  "confidence": "medium"
+ },
+ "6512-0/00": {
+  "gcids": [
+   "gcid:insurance_company"
+  ],
+  "confidence": "high"
+ },
+ "6520-1/00": {
+  "gcids": [
+   "gcid:health_insurance_agency",
+   "gcid:insurance_company"
+  ],
+  "confidence": "high"
+ },
+ "6530-8/00": {
+  "gcids": [
+   "gcid:insurance_company"
+  ],
+  "confidence": "low"
+ },
+ "6541-3/00": {
+  "gcids": [
+   "gcid:pension_office"
+  ],
+  "confidence": "low"
+ },
+ "6542-1/00": {
+  "gcids": [
+   "gcid:insurance_company",
+   "gcid:pension_office"
+  ],
+  "confidence": "low"
+ },
+ "6550-2/00": {
+  "gcids": [
+   "gcid:health_insurance_agency"
+  ],
+  "confidence": "high"
+ },
+ "6611-8/01": {
+  "gcids": [
+   "gcid:stock_exchange_building"
+  ],
+  "confidence": "high"
+ },
+ "6611-8/02": {
+  "gcids": [
+   "gcid:stock_exchange_building"
+  ],
+  "confidence": "medium"
+ },
+ "6611-8/03": {
+  "gcids": [
+   "gcid:stock_exchange_building"
+  ],
+  "confidence": "medium"
+ },
+ "6611-8/04": {
+  "gcids": [
+   "gcid:stock_exchange_building"
+  ],
+  "confidence": "low"
+ },
+ "6612-6/01": {
+  "gcids": [
+   "gcid:stock_broker"
+  ],
+  "confidence": "high"
+ },
+ "6612-6/02": {
+  "gcids": [
+   "gcid:stock_broker",
+   "gcid:investment_service"
+  ],
+  "confidence": "medium"
+ },
+ "6612-6/03": {
+  "gcids": [
+   "gcid:currency_exchange_service"
+  ],
+  "confidence": "high"
+ },
+ "6612-6/04": {
+  "gcids": [
+   "gcid:stock_broker"
+  ],
+  "confidence": "low"
+ },
+ "6612-6/05": {
+  "gcids": [
+   "gcid:financial_advisor",
+   "gcid:investment_service"
+  ],
+  "confidence": "high"
+ },
+ "6613-4/00": {
+  "gcids": [
+   "gcid:financial_institution"
+  ],
+  "confidence": "low"
+ },
+ "6619-3/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "6619-3/02": {
+  "gcids": [
+   "gcid:loan_agency",
+   "gcid:money_transfer_service"
+  ],
+  "confidence": "low"
+ },
+ "6619-3/03": {
+  "gcids": [
+   "gcid:bank"
+  ],
+  "confidence": "low"
+ },
+ "6619-3/04": {
+  "gcids": [
+   "gcid:atm"
+  ],
+  "confidence": "high"
+ },
+ "6619-3/05": {
+  "gcids": [
+   "gcid:payment_terminal",
+   "gcid:financial_institution"
+  ],
+  "confidence": "low"
+ },
+ "6619-3/99": {
+  "gcids": [
+   "gcid:financial_consultant"
+  ],
+  "confidence": "low"
+ },
+ "6621-5/01": {
+  "gcids": [
+   "gcid:loss_adjuster"
+  ],
+  "confidence": "high"
+ },
+ "6621-5/02": {
+  "gcids": [
+   "gcid:financial_consultant",
+   "gcid:consultant"
+  ],
+  "confidence": "low"
+ },
+ "6622-3/00": {
+  "gcids": [
+   "gcid:insurance_broker",
+   "gcid:insurance_agency"
+  ],
+  "confidence": "high"
+ },
+ "6629-1/00": {
+  "gcids": [
+   "gcid:insurance_agency"
+  ],
+  "confidence": "low"
+ },
+ "6630-4/00": {
+  "gcids": [
+   "gcid:investment_company",
+   "gcid:investment_service"
+  ],
+  "confidence": "medium"
+ },
+ "6810-2/01": {
+  "gcids": [
+   "gcid:real_estate_developer",
+   "gcid:real_estate_agency"
+  ],
+  "confidence": "medium"
+ },
+ "6810-2/02": {
+  "gcids": [
+   "gcid:real_estate_rental_agency",
+   "gcid:property_management_company"
+  ],
+  "confidence": "medium"
+ },
+ "6810-2/03": {
+  "gcids": [
+   "gcid:land_allotment",
+   "gcid:real_estate_developer"
+  ],
+  "confidence": "high"
+ },
+ "6821-8/01": {
+  "gcids": [
+   "gcid:real_estate_agency",
+   "gcid:real_estate_agents",
+   "gcid:real_estate_appraiser"
+  ],
+  "confidence": "high"
+ },
+ "6821-8/02": {
+  "gcids": [
+   "gcid:real_estate_rental_agency",
+   "gcid:real_estate_agency"
+  ],
+  "confidence": "high"
+ },
+ "6822-6/00": {
+  "gcids": [
+   "gcid:property_management_company",
+   "gcid:property_administrator"
+  ],
+  "confidence": "high"
+ },
+ "6911-7/01": {
+  "gcids": [
+   "gcid:law_firm",
+   "gcid:lawyer"
+  ],
+  "confidence": "high"
+ },
+ "6911-7/02": {
+  "gcids": [
+   "gcid:paralegal_services_provider",
+   "gcid:process_server"
+  ],
+  "confidence": "medium"
+ },
+ "6911-7/03": {
+  "gcids": [
+   "gcid:patent_attorney"
+  ],
+  "confidence": "high"
+ },
+ "6912-5/00": {
+  "gcids": [
+   "gcid:notary_public",
+   "gcid:registry_office"
+  ],
+  "confidence": "high"
+ },
+ "6920-6/01": {
+  "gcids": [
+   "gcid:accountant",
+   "gcid:accounting_firm"
+  ],
+  "confidence": "high"
+ },
+ "6920-6/02": {
+  "gcids": [
+   "gcid:auditor",
+   "gcid:tax_consultant",
+   "gcid:accounting_firm"
+  ],
+  "confidence": "high"
+ },
+ "7020-4/00": {
+  "gcids": [
+   "gcid:business_management_consultant",
+   "gcid:consultant"
+  ],
+  "confidence": "high"
+ },
+ "7111-1/00": {
+  "gcids": [
+   "gcid:architect",
+   "gcid:architecture_firm"
+  ],
+  "confidence": "high"
+ },
+ "7112-0/00": {
+  "gcids": [
+   "gcid:engineer",
+   "gcid:engineering_consultant",
+   "gcid:civil_engineer"
+  ],
+  "confidence": "high"
+ },
+ "7119-7/01": {
+  "gcids": [
+   "gcid:land_surveyor",
+   "gcid:topography_company",
+   "gcid:mapping_service"
+  ],
+  "confidence": "high"
+ },
+ "7119-7/02": {
+  "gcids": [
+   "gcid:geological_service",
+   "gcid:geological_research_company"
+  ],
+  "confidence": "high"
+ },
+ "7119-7/03": {
+  "gcids": [
+   "gcid:drafting_service",
+   "gcid:blueprint_service"
+  ],
+  "confidence": "high"
+ },
+ "7119-7/04": {
+  "gcids": [
+   "gcid:occupational_health_service",
+   "gcid:engineering_consultant"
+  ],
+  "confidence": "medium"
+ },
+ "7119-7/99": {
+  "gcids": [
+   "gcid:engineering_consultant"
+  ],
+  "confidence": "medium"
+ },
+ "7120-1/00": {
+  "gcids": [
+   "gcid:laboratory",
+   "gcid:water_testing_service",
+   "gcid:soil_testing_service"
+  ],
+  "confidence": "medium"
+ },
+ "7210-0/00": {
+  "gcids": [
+   "gcid:research_institute",
+   "gcid:research_and_product_development"
+  ],
+  "confidence": "medium"
+ },
+ "7220-7/00": {
+  "gcids": [
+   "gcid:research_institute",
+   "gcid:market_researcher"
+  ],
+  "confidence": "low"
+ },
+ "7311-4/00": {
+  "gcids": [
+   "gcid:advertising_agency",
+   "gcid:marketing_agency"
+  ],
+  "confidence": "high"
+ },
+ "7312-2/00": {
+  "gcids": [
+   "gcid:advertising_service",
+   "gcid:advertising_agency"
+  ],
+  "confidence": "medium"
+ },
+ "7319-0/01": {
+  "gcids": [
+   "gcid:trade_fair_construction_company",
+   "gcid:display_stand_manufacturer"
+  ],
+  "confidence": "high"
+ },
+ "7319-0/02": {
+  "gcids": [
+   "gcid:marketing_agency",
+   "gcid:promotional_products_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "7319-0/03": {
+  "gcids": [
+   "gcid:direct_mail_advertising",
+   "gcid:marketing_agency"
+  ],
+  "confidence": "high"
+ },
+ "7319-0/04": {
+  "gcids": [
+   "gcid:marketing_consultant"
+  ],
+  "confidence": "high"
+ },
+ "7319-0/99": {
+  "gcids": [
+   "gcid:advertising_service",
+   "gcid:marketing_agency"
+  ],
+  "confidence": "medium"
+ },
+ "7320-3/00": {
+  "gcids": [
+   "gcid:market_researcher"
+  ],
+  "confidence": "high"
+ },
+ "7410-2/02": {
+  "gcids": [
+   "gcid:interior_designer",
+   "gcid:interior_decorator"
+  ],
+  "confidence": "high"
+ },
+ "7410-2/03": {
+  "gcids": [
+   "gcid:industrial_design_company"
+  ],
+  "confidence": "high"
+ },
+ "7410-2/99": {
+  "gcids": [
+   "gcid:design_agency",
+   "gcid:graphic_designer"
+  ],
+  "confidence": "medium"
+ },
+ "7420-0/01": {
+  "gcids": [
+   "gcid:photographer",
+   "gcid:photography_studio"
+  ],
+  "confidence": "high"
+ },
+ "7420-0/02": {
+  "gcids": [
+   "gcid:aerial_photographer",
+   "gcid:drone_service"
+  ],
+  "confidence": "high"
+ },
+ "7420-0/03": {
+  "gcids": [
+   "gcid:photo_lab"
+  ],
+  "confidence": "high"
+ },
+ "7420-0/04": {
+  "gcids": [
+   "gcid:wedding_photographer",
+   "gcid:video_production_service",
+   "gcid:photographer"
+  ],
+  "confidence": "high"
+ },
+ "7420-0/05": {
+  "gcids": [
+   "gcid:record_storage_facility"
+  ],
+  "confidence": "low"
+ },
+ "7490-1/01": {
+  "gcids": [
+   "gcid:translator"
+  ],
+  "confidence": "high"
+ },
+ "7490-1/02": {
+  "gcids": [
+   "gcid:diving_service"
+  ],
+  "confidence": "high"
+ },
+ "7490-1/03": {
+  "gcids": [
+   "gcid:agricultural_engineer",
+   "gcid:agricultural_service"
+  ],
+  "confidence": "high"
+ },
+ "7490-1/04": {
+  "gcids": [
+   "gcid:commercial_agent",
+   "gcid:business_broker"
+  ],
+  "confidence": "medium"
+ },
+ "7490-1/05": {
+  "gcids": [
+   "gcid:talent_agency",
+   "gcid:entertainment_agency"
+  ],
+  "confidence": "high"
+ },
+ "7490-1/99": {
+  "gcids": [
+   "gcid:consultant"
+  ],
+  "confidence": "low"
+ },
+ "7500-1/00": {
+  "gcids": [
+   "gcid:veterinarian",
+   "gcid:animal_hospital"
+  ],
+  "confidence": "high"
+ },
+ "7711-0/00": {
+  "gcids": [
+   "gcid:car_rental_agency"
+  ],
+  "confidence": "high"
+ },
+ "7719-5/01": {
+  "gcids": [
+   "gcid:boat_rental_service"
+  ],
+  "confidence": "medium"
+ },
+ "7719-5/02": {
+  "gcids": [
+   "gcid:aircraft_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "7719-5/99": {
+  "gcids": [
+   "gcid:trailer_rental_service",
+   "gcid:truck_rental_agency",
+   "gcid:motorcycle_rental_agency"
+  ],
+  "confidence": "medium"
+ },
+ "7721-7/00": {
+  "gcids": [
+   "gcid:sports_equipment_rental_service",
+   "gcid:bicycle_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "7722-5/00": {
+  "gcids": [
+   "gcid:video_store",
+   "gcid:movie_rental_store"
+  ],
+  "confidence": "medium"
+ },
+ "7723-3/00": {
+  "gcids": [
+   "gcid:dress_and_tuxedo_rental_service",
+   "gcid:costume_rental_service",
+   "gcid:wedding_dress_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "7729-2/01": {
+  "gcids": [
+   "gcid:video_game_rental_store"
+  ],
+  "confidence": "medium"
+ },
+ "7729-2/02": {
+  "gcids": [
+   "gcid:furniture_rental_service",
+   "gcid:appliance_rental_service",
+   "gcid:party_equipment_rental_service"
+  ],
+  "confidence": "medium"
+ },
+ "7729-2/03": {
+  "gcids": [
+   "gcid:wheelchair_rental_service",
+   "gcid:medical_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "7729-2/99": {
+  "gcids": [
+   "gcid:party_equipment_rental_service",
+   "gcid:equipment_rental_agency"
+  ],
+  "confidence": "low"
+ },
+ "7731-4/00": {
+  "gcids": [
+   "gcid:equipment_rental_agency",
+   "gcid:farm_equipment_supplier"
+  ],
+  "confidence": "medium"
+ },
+ "7732-2/01": {
+  "gcids": [
+   "gcid:construction_machine_rental_service",
+   "gcid:building_equipment_hire_service"
+  ],
+  "confidence": "high"
+ },
+ "7732-2/02": {
+  "gcids": [
+   "gcid:scaffolding_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "7733-1/00": {
+  "gcids": [
+   "gcid:office_equipment_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "7739-0/01": {
+  "gcids": [
+   "gcid:equipment_rental_agency"
+  ],
+  "confidence": "low"
+ },
+ "7739-0/02": {
+  "gcids": [
+   "gcid:equipment_rental_agency",
+   "gcid:medical_equipment_supplier"
+  ],
+  "confidence": "low"
+ },
+ "7739-0/03": {
+  "gcids": [
+   "gcid:tent_rental_service",
+   "gcid:marquee_hire",
+   "gcid:party_equipment_rental_service"
+  ],
+  "confidence": "high"
+ },
+ "7739-0/99": {
+  "gcids": [
+   "gcid:equipment_rental_agency",
+   "gcid:plant_and_machinery_hire"
+  ],
+  "confidence": "medium"
+ },
+ "7740-3/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "7810-8/00": {
+  "gcids": [
+   "gcid:employment_agency",
+   "gcid:recruiter",
+   "gcid:executive_search_firm"
+  ],
+  "confidence": "high"
+ },
+ "7820-5/00": {
+  "gcids": [
+   "gcid:temp_agency"
+  ],
+  "confidence": "high"
+ },
+ "7830-2/00": {
+  "gcids": [
+   "gcid:employment_agency",
+   "gcid:human_ressource_consulting"
+  ],
+  "confidence": "medium"
+ },
+ "7911-2/00": {
+  "gcids": [
+   "gcid:travel_agency"
+  ],
+  "confidence": "high"
+ },
+ "7912-1/00": {
+  "gcids": [
+   "gcid:tour_operator"
+  ],
+  "confidence": "high"
+ },
+ "7990-2/00": {
+  "gcids": [
+   "gcid:tour_agency",
+   "gcid:sightseeing_tour_agency",
+   "gcid:tourist_information_center"
+  ],
+  "confidence": "medium"
+ },
+ "8011-1/01": {
+  "gcids": [
+   "gcid:security_guard_service",
+   "gcid:security_service"
+  ],
+  "confidence": "high"
+ },
+ "8011-1/02": {
+  "gcids": [
+   "gcid:dog_trainer"
+  ],
+  "confidence": "medium"
+ },
+ "8012-9/00": {
+  "gcids": [
+   "gcid:security_service"
+  ],
+  "confidence": "low"
+ },
+ "8020-0/01": {
+  "gcids": [
+   "gcid:security_system_installer",
+   "gcid:security_service"
+  ],
+  "confidence": "medium"
+ },
+ "8020-0/02": {
+  "gcids": [
+   "gcid:security_service"
+  ],
+  "confidence": "medium"
+ },
+ "8030-7/00": {
+  "gcids": [
+   "gcid:private_investigator"
+  ],
+  "confidence": "high"
+ },
+ "8111-7/00": {
+  "gcids": [
+   "gcid:property_maintenance",
+   "gcid:janitorial_service"
+  ],
+  "confidence": "medium"
+ },
+ "8112-5/00": {
+  "gcids": [
+   "gcid:condominium_complex"
+  ],
+  "confidence": "medium"
+ },
+ "8121-4/00": {
+  "gcids": [
+   "gcid:house_cleaning_service",
+   "gcid:janitorial_service",
+   "gcid:cleaners"
+  ],
+  "confidence": "high"
+ },
+ "8122-2/00": {
+  "gcids": [
+   "gcid:pest_control_service"
+  ],
+  "confidence": "high"
+ },
+ "8129-0/00": {
+  "gcids": [
+   "gcid:janitorial_service",
+   "gcid:pressure_washing_service",
+   "gcid:window_cleaning_service"
+  ],
+  "confidence": "medium"
+ },
+ "8130-3/00": {
+  "gcids": [
+   "gcid:landscaper",
+   "gcid:landscape_designer",
+   "gcid:gardener"
+  ],
+  "confidence": "high"
+ },
+ "8211-3/00": {
+  "gcids": [
+   "gcid:business_administration_service",
+   "gcid:business_center"
+  ],
+  "confidence": "medium"
+ },
+ "8219-9/01": {
+  "gcids": [
+   "gcid:copy_shop"
+  ],
+  "confidence": "high"
+ },
+ "8219-9/99": {
+  "gcids": [
+   "gcid:typing_service",
+   "gcid:data_entry_service",
+   "gcid:copy_shop"
+  ],
+  "confidence": "low"
+ },
+ "8220-2/00": {
+  "gcids": [
+   "gcid:call_center",
+   "gcid:telemarketing_service"
+  ],
+  "confidence": "high"
+ },
+ "8230-0/01": {
+  "gcids": [
+   "gcid:event_planner",
+   "gcid:event_management_company",
+   "gcid:exhibition_planner"
+  ],
+  "confidence": "high"
+ },
+ "8230-0/02": {
+  "gcids": [
+   "gcid:event_venue",
+   "gcid:banquet_hall",
+   "gcid:childrens_party_service"
+  ],
+  "confidence": "high"
+ },
+ "8291-1/00": {
+  "gcids": [
+   "gcid:debt_collection_agency",
+   "gcid:credit_reporting_agency"
+  ],
+  "confidence": "high"
+ },
+ "8292-0/00": {
+  "gcids": [
+   "gcid:packaging_company"
+  ],
+  "confidence": "medium"
+ },
+ "8299-7/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "8299-7/02": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "8299-7/03": {
+  "gcids": [
+   "gcid:rubber_stamp_store"
+  ],
+  "confidence": "high"
+ },
+ "8299-7/04": {
+  "gcids": [
+   "gcid:auction_house",
+   "gcid:real_estate_auctioneer"
+  ],
+  "confidence": "high"
+ },
+ "8299-7/05": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "8299-7/06": {
+  "gcids": [
+   "gcid:lottery_retailer",
+   "gcid:lottery_shop"
+  ],
+  "confidence": "high"
+ },
+ "8299-7/07": {
+  "gcids": [
+   "gcid:internet_cafe",
+   "gcid:internet_shop"
+  ],
+  "confidence": "high"
+ },
+ "8299-7/99": {
+  "gcids": [
+   "gcid:business_to_business_service"
+  ],
+  "confidence": "low"
+ },
+ "8411-6/00": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "8412-4/00": {
+  "gcids": [
+   "gcid:government_office"
+  ],
+  "confidence": "low"
+ },
+ "8413-2/00": {
+  "gcids": [
+   "gcid:government_office"
+  ],
+  "confidence": "low"
+ },
+ "8421-3/00": {
+  "gcids": [
+   "gcid:embassy",
+   "gcid:foreign_consulate"
+  ],
+  "confidence": "medium"
+ },
+ "8422-1/00": {
+  "gcids": [
+   "gcid:military_base",
+   "gcid:army_base"
+  ],
+  "confidence": "medium"
+ },
+ "8423-0/00": {
+  "gcids": [
+   "gcid:city_courthouse",
+   "gcid:justice_department"
+  ],
+  "confidence": "medium"
+ },
+ "8424-8/00": {
+  "gcids": [
+   "gcid:civil_police",
+   "gcid:state_police"
+  ],
+  "confidence": "medium"
+ },
+ "8425-6/00": {
+  "gcids": [
+   "gcid:civil_defence"
+  ],
+  "confidence": "high"
+ },
+ "8430-2/00": {
+  "gcids": [
+   "gcid:social_security_office"
+  ],
+  "confidence": "high"
+ },
+ "8511-2/00": {
+  "gcids": [
+   "gcid:day_care_center",
+   "gcid:nursery_school"
+  ],
+  "confidence": "high"
+ },
+ "8512-1/00": {
+  "gcids": [
+   "gcid:preschool",
+   "gcid:kindergarten"
+  ],
+  "confidence": "high"
+ },
+ "8513-9/00": {
+  "gcids": [
+   "gcid:elementary_school",
+   "gcid:primary_school",
+   "gcid:private_school"
+  ],
+  "confidence": "high"
+ },
+ "8520-1/00": {
+  "gcids": [
+   "gcid:high_school",
+   "gcid:secondary_school"
+  ],
+  "confidence": "high"
+ },
+ "8531-7/00": {
+  "gcids": [
+   "gcid:college",
+   "gcid:university"
+  ],
+  "confidence": "high"
+ },
+ "8532-5/00": {
+  "gcids": [
+   "gcid:university"
+  ],
+  "confidence": "high"
+ },
+ "8533-3/00": {
+  "gcids": [
+   "gcid:graduate_school",
+   "gcid:university"
+  ],
+  "confidence": "medium"
+ },
+ "8541-4/00": {
+  "gcids": [
+   "gcid:technical_school",
+   "gcid:vocational_training_school"
+  ],
+  "confidence": "high"
+ },
+ "8542-2/00": {
+  "gcids": [
+   "gcid:technical_school",
+   "gcid:college"
+  ],
+  "confidence": "medium"
+ },
+ "8550-3/01": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "8550-3/02": {
+  "gcids": [
+   "gcid:educational_consultant",
+   "gcid:tutoring_service"
+  ],
+  "confidence": "medium"
+ },
+ "8591-1/00": {
+  "gcids": [
+   "gcid:sports_school",
+   "gcid:swimming_school",
+   "gcid:martial_arts_school"
+  ],
+  "confidence": "medium"
+ },
+ "8592-9/01": {
+  "gcids": [
+   "gcid:dance_school"
+  ],
+  "confidence": "high"
+ },
+ "8592-9/02": {
+  "gcids": [
+   "gcid:drama_school"
+  ],
+  "confidence": "high"
+ },
+ "8592-9/03": {
+  "gcids": [
+   "gcid:music_school",
+   "gcid:music_instructor"
+  ],
+  "confidence": "high"
+ },
+ "8592-9/99": {
+  "gcids": [
+   "gcid:art_school",
+   "gcid:painting_lessons"
+  ],
+  "confidence": "medium"
+ },
+ "8593-7/00": {
+  "gcids": [
+   "gcid:language_school",
+   "gcid:english_language_school"
+  ],
+  "confidence": "high"
+ },
+ "8599-6/01": {
+  "gcids": [
+   "gcid:driving_school"
+  ],
+  "confidence": "high"
+ },
+ "8599-6/02": {
+  "gcids": [
+   "gcid:flight_school",
+   "gcid:aviation_training_institute"
+  ],
+  "confidence": "high"
+ },
+ "8599-6/03": {
+  "gcids": [
+   "gcid:computer_training_school"
+  ],
+  "confidence": "high"
+ },
+ "8599-6/04": {
+  "gcids": [
+   "gcid:training_center",
+   "gcid:coaching_center"
+  ],
+  "confidence": "medium"
+ },
+ "8599-6/05": {
+  "gcids": [
+   "gcid:test_preparation_center",
+   "gcid:civil_examinations_academy"
+  ],
+  "confidence": "high"
+ },
+ "8599-6/99": {
+  "gcids": [
+   "gcid:training_center",
+   "gcid:tutoring_service",
+   "gcid:educational_institution"
+  ],
+  "confidence": "low"
+ },
+ "8610-1/01": {
+  "gcids": [
+   "gcid:hospital",
+   "gcid:private_hospital"
+  ],
+  "confidence": "high"
+ },
+ "8610-1/02": {
+  "gcids": [
+   "gcid:emergency_room",
+   "gcid:urgent_care_center"
+  ],
+  "confidence": "high"
+ },
+ "8621-6/01": {
+  "gcids": [
+   "gcid:ambulance_service"
+  ],
+  "confidence": "high"
+ },
+ "8621-6/02": {
+  "gcids": [
+   "gcid:ambulance_service",
+   "gcid:emergency_care_service"
+  ],
+  "confidence": "high"
+ },
+ "8622-4/00": {
+  "gcids": [
+   "gcid:ambulance_service",
+   "gcid:handicapped_transportation_service"
+  ],
+  "confidence": "medium"
+ },
+ "8630-5/01": {
+  "gcids": [
+   "gcid:surgical_center",
+   "gcid:medical_clinic"
+  ],
+  "confidence": "high"
+ },
+ "8630-5/02": {
+  "gcids": [
+   "gcid:medical_clinic",
+   "gcid:diagnostic_center"
+  ],
+  "confidence": "medium"
+ },
+ "8630-5/03": {
+  "gcids": [
+   "gcid:doctor",
+   "gcid:medical_office",
+   "gcid:medical_clinic"
+  ],
+  "confidence": "high"
+ },
+ "8630-5/04": {
+  "gcids": [
+   "gcid:dentist",
+   "gcid:dental_clinic"
+  ],
+  "confidence": "high"
+ },
+ "8630-5/06": {
+  "gcids": [
+   "gcid:medical_clinic",
+   "gcid:travel_clinic"
+  ],
+  "confidence": "medium"
+ },
+ "8630-5/07": {
+  "gcids": [
+   "gcid:fertility_clinic"
+  ],
+  "confidence": "high"
+ },
+ "8630-5/99": {
+  "gcids": [
+   "gcid:medical_clinic"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/01": {
+  "gcids": [
+   "gcid:pathologist",
+   "gcid:medical_lab"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/02": {
+  "gcids": [
+   "gcid:medical_lab",
+   "gcid:laboratory",
+   "gcid:blood_testing_service"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/03": {
+  "gcids": [
+   "gcid:dialysis_center",
+   "gcid:nephrologist"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/04": {
+  "gcids": [
+   "gcid:medical_diagnostic_imaging_center"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/05": {
+  "gcids": [
+   "gcid:x_ray_lab",
+   "gcid:medical_diagnostic_imaging_center"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/06": {
+  "gcids": [
+   "gcid:mri_center"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/07": {
+  "gcids": [
+   "gcid:medical_diagnostic_imaging_center"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/08": {
+  "gcids": [
+   "gcid:diagnostic_center"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/09": {
+  "gcids": [
+   "gcid:endoscopist",
+   "gcid:gastroenterologist"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/10": {
+  "gcids": [
+   "gcid:cancer_treatment_center",
+   "gcid:oncologist"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/11": {
+  "gcids": [
+   "gcid:radiotherapist",
+   "gcid:cancer_treatment_center"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/12": {
+  "gcids": [
+   "gcid:blood_bank"
+  ],
+  "confidence": "high"
+ },
+ "8640-2/13": {
+  "gcids": [
+   "gcid:urology_clinic"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/14": {
+  "gcids": [
+   "gcid:organ_donation_and_tissue_bank",
+   "gcid:sperm_bank"
+  ],
+  "confidence": "medium"
+ },
+ "8640-2/99": {
+  "gcids": [
+   "gcid:diagnostic_center"
+  ],
+  "confidence": "low"
+ },
+ "8650-0/01": {
+  "gcids": [
+   "gcid:nursing_practice",
+   "gcid:registered_general_nurse",
+   "gcid:home_health_care_service"
+  ],
+  "confidence": "high"
+ },
+ "8650-0/02": {
+  "gcids": [
+   "gcid:nutritionist",
+   "gcid:dietitian"
+  ],
+  "confidence": "high"
+ },
+ "8650-0/03": {
+  "gcids": [
+   "gcid:psychologist",
+   "gcid:psychoanalyst",
+   "gcid:psychotherapist"
+  ],
+  "confidence": "high"
+ },
+ "8650-0/04": {
+  "gcids": [
+   "gcid:physiotherapist",
+   "gcid:physiotherapy_center"
+  ],
+  "confidence": "high"
+ },
+ "8650-0/05": {
+  "gcids": [
+   "gcid:occupational_therapist"
+  ],
+  "confidence": "high"
+ },
+ "8650-0/06": {
+  "gcids": [
+   "gcid:speech_pathologist"
+  ],
+  "confidence": "high"
+ },
+ "8650-0/07": {
+  "gcids": [
+   "gcid:home_health_care_service",
+   "gcid:iv_therapy_service"
+  ],
+  "confidence": "low"
+ },
+ "8650-0/99": {
+  "gcids": [
+   "gcid:medical_clinic"
+  ],
+  "confidence": "low"
+ },
+ "8660-7/00": {
+  "gcids": [
+   "gcid:medical_billing_service",
+   "gcid:health_consultant"
+  ],
+  "confidence": "low"
+ },
+ "8690-9/01": {
+  "gcids": [
+   "gcid:alternative_medicine_practitioner",
+   "gcid:holistic_medicine_practitioner"
+  ],
+  "confidence": "medium"
+ },
+ "8690-9/02": {
+  "gcids": [
+   "gcid:lactation_service"
+  ],
+  "confidence": "low"
+ },
+ "8690-9/03": {
+  "gcids": [
+   "gcid:acupuncturist",
+   "gcid:acupuncture_clinic"
+  ],
+  "confidence": "high"
+ },
+ "8690-9/04": {
+  "gcids": [
+   "gcid:podiatrist",
+   "gcid:foot_care"
+  ],
+  "confidence": "high"
+ },
+ "8690-9/99": {
+  "gcids": [
+   "gcid:medical_clinic"
+  ],
+  "confidence": "low"
+ },
+ "8711-5/01": {
+  "gcids": [
+   "gcid:nursing_home",
+   "gcid:retirement_home"
+  ],
+  "confidence": "high"
+ },
+ "8711-5/02": {
+  "gcids": [
+   "gcid:nursing_home",
+   "gcid:assisted_living_facility"
+  ],
+  "confidence": "high"
+ },
+ "8711-5/03": {
+  "gcids": [
+   "gcid:adult_foster_care_service",
+   "gcid:disability_services_and_support_organization"
+  ],
+  "confidence": "medium"
+ },
+ "8711-5/04": {
+  "gcids": [
+   "gcid:patients_support_association",
+   "gcid:cancer_treatment_center"
+  ],
+  "confidence": "medium"
+ },
+ "8711-5/05": {
+  "gcids": [
+   "gcid:retirement_community"
+  ],
+  "confidence": "high"
+ },
+ "8712-3/00": {
+  "gcids": [
+   "gcid:home_health_care_service",
+   "gcid:home_care_service"
+  ],
+  "confidence": "high"
+ },
+ "8720-4/01": {
+  "gcids": [
+   "gcid:mental_health_clinic",
+   "gcid:mental_health_service"
+  ],
+  "confidence": "medium"
+ },
+ "8720-4/99": {
+  "gcids": [
+   "gcid:mental_health_service",
+   "gcid:addiction_treatment_center"
+  ],
+  "confidence": "medium"
+ },
+ "8730-1/01": {
+  "gcids": [
+   "gcid:orphanage",
+   "gcid:childrens_home"
+  ],
+  "confidence": "high"
+ },
+ "8730-1/02": {
+  "gcids": [
+   "gcid:homeless_shelter"
+  ],
+  "confidence": "high"
+ },
+ "8730-1/99": {
+  "gcids": [
+   "gcid:group_home",
+   "gcid:shelter"
+  ],
+  "confidence": "medium"
+ },
+ "8800-6/00": {
+  "gcids": [
+   "gcid:social_services_organization",
+   "gcid:non_profit_organization"
+  ],
+  "confidence": "medium"
+ },
+ "9001-9/01": {
+  "gcids": [
+   "gcid:theater_company",
+   "gcid:theater_production"
+  ],
+  "confidence": "high"
+ },
+ "9001-9/02": {
+  "gcids": [
+   "gcid:music_producer",
+   "gcid:music_management_and_promotion"
+  ],
+  "confidence": "medium"
+ },
+ "9001-9/03": {
+  "gcids": [
+   "gcid:dance_company"
+  ],
+  "confidence": "medium"
+ },
+ "9001-9/04": {
+  "gcids": [
+   "gcid:circus",
+   "gcid:puppet_theater"
+  ],
+  "confidence": "medium"
+ },
+ "9001-9/05": {
+  "gcids": [
+   "gcid:rodeo"
+  ],
+  "confidence": "low"
+ },
+ "9001-9/06": {
+  "gcids": [
+   "gcid:audio_visual_equipment_rental_service",
+   "gcid:stage_lighting_equipment_supplier",
+   "gcid:event_technology_service"
+  ],
+  "confidence": "high"
+ },
+ "9001-9/99": {
+  "gcids": [
+   "gcid:performing_arts_group",
+   "gcid:entertainer"
+  ],
+  "confidence": "low"
+ },
+ "9002-7/01": {
+  "gcids": [
+   "gcid:artist",
+   "gcid:art_studio"
+  ],
+  "confidence": "medium"
+ },
+ "9002-7/02": {
+  "gcids": [
+   "gcid:art_restoration_service"
+  ],
+  "confidence": "high"
+ },
+ "9003-5/00": {
+  "gcids": [
+   "gcid:performing_arts_theater",
+   "gcid:event_venue"
+  ],
+  "confidence": "medium"
+ },
+ "9101-5/00": {
+  "gcids": [
+   "gcid:library",
+   "gcid:archive"
+  ],
+  "confidence": "high"
+ },
+ "9102-3/01": {
+  "gcids": [
+   "gcid:museum",
+   "gcid:historical_place_museum"
+  ],
+  "confidence": "medium"
+ },
+ "9102-3/02": {
+  "gcids": [
+   "gcid:building_restoration_service",
+   "gcid:heritage_preservation"
+  ],
+  "confidence": "high"
+ },
+ "9103-1/00": {
+  "gcids": [
+   "gcid:botanical_garden",
+   "gcid:zoo",
+   "gcid:national_park"
+  ],
+  "confidence": "medium"
+ },
+ "9200-3/01": {
+  "gcids": [
+   "gcid:bingo_hall"
+  ],
+  "confidence": "high"
+ },
+ "9200-3/02": {
+  "gcids": [
+   "gcid:off_track_betting_shop",
+   "gcid:race_course"
+  ],
+  "confidence": "medium"
+ },
+ "9200-3/99": {
+  "gcids": [
+   "gcid:betting_agency",
+   "gcid:casino"
+  ],
+  "confidence": "low"
+ },
+ "9311-5/00": {
+  "gcids": [
+   "gcid:sports_complex",
+   "gcid:arena",
+   "gcid:stadium"
+  ],
+  "confidence": "medium"
+ },
+ "9312-3/00": {
+  "gcids": [
+   "gcid:sports_club",
+   "gcid:social_club",
+   "gcid:country_club"
+  ],
+  "confidence": "high"
+ },
+ "9313-1/00": {
+  "gcids": [
+   "gcid:gym",
+   "gcid:fitness_center"
+  ],
+  "confidence": "high"
+ },
+ "9319-1/01": {
+  "gcids": [
+   "gcid:event_management_company"
+  ],
+  "confidence": "low"
+ },
+ "9319-1/99": {
+  "gcids": [
+   "gcid:sports_club"
+  ],
+  "confidence": "low"
+ },
+ "9321-2/00": {
+  "gcids": [
+   "gcid:amusement_park",
+   "gcid:theme_park"
+  ],
+  "confidence": "high"
+ },
+ "9329-8/01": {
+  "gcids": [
+   "gcid:night_club",
+   "gcid:dance_club",
+   "gcid:dance_hall"
+  ],
+  "confidence": "high"
+ },
+ "9329-8/02": {
+  "gcids": [
+   "gcid:bowling_alley"
+  ],
+  "confidence": "high"
+ },
+ "9329-8/03": {
+  "gcids": [
+   "gcid:pool_hall"
+  ],
+  "confidence": "high"
+ },
+ "9329-8/04": {
+  "gcids": [
+   "gcid:video_arcade",
+   "gcid:amusement_center"
+  ],
+  "confidence": "high"
+ },
+ "9329-8/99": {
+  "gcids": [
+   "gcid:amusement_center",
+   "gcid:recreation_center"
+  ],
+  "confidence": "low"
+ },
+ "9411-1/00": {
+  "gcids": [
+   "gcid:chamber_of_commerce",
+   "gcid:association_or_organization"
+  ],
+  "confidence": "medium"
+ },
+ "9412-0/01": {
+  "gcids": [
+   "gcid:professional_association"
+  ],
+  "confidence": "medium"
+ },
+ "9412-0/99": {
+  "gcids": [
+   "gcid:professional_association"
+  ],
+  "confidence": "high"
+ },
+ "9420-1/00": {
+  "gcids": [
+   "gcid:labor_union"
+  ],
+  "confidence": "high"
+ },
+ "9430-8/00": {
+  "gcids": [
+   "gcid:non_governmental_organization",
+   "gcid:non_profit_organization"
+  ],
+  "confidence": "medium"
+ },
+ "9491-0/00": {
+  "gcids": [
+   "gcid:religious_organization",
+   "gcid:place_of_worship",
+   "gcid:church"
+  ],
+  "confidence": "medium"
+ },
+ "9492-8/00": {
+  "gcids": [
+   "gcid:political_party"
+  ],
+  "confidence": "high"
+ },
+ "9493-6/00": {
+  "gcids": [
+   "gcid:cultural_association",
+   "gcid:arts_organization"
+  ],
+  "confidence": "high"
+ },
+ "9499-5/00": {
+  "gcids": [
+   "gcid:association_or_organization",
+   "gcid:non_profit_organization"
+  ],
+  "confidence": "medium"
+ },
+ "9511-8/00": {
+  "gcids": [
+   "gcid:computer_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "9512-6/00": {
+  "gcids": [
+   "gcid:phone_repair_service",
+   "gcid:mobile_phone_repair_shop"
+  ],
+  "confidence": "high"
+ },
+ "9521-5/00": {
+  "gcids": [
+   "gcid:electronics_repair_shop",
+   "gcid:appliance_repair_service",
+   "gcid:television_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/01": {
+  "gcids": [
+   "gcid:shoe_repair_shop",
+   "gcid:leather_repair_service",
+   "gcid:luggage_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/02": {
+  "gcids": [
+   "gcid:locksmith",
+   "gcid:key_duplication_service"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/03": {
+  "gcids": [
+   "gcid:watch_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/04": {
+  "gcids": [
+   "gcid:bicycle_repair_shop"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/05": {
+  "gcids": [
+   "gcid:furniture_repair_shop",
+   "gcid:upholstery_shop"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/06": {
+  "gcids": [
+   "gcid:jewelry_repair_service"
+  ],
+  "confidence": "high"
+ },
+ "9529-1/99": {
+  "gcids": [
+   "gcid:repair_service"
+  ],
+  "confidence": "medium"
+ },
+ "9601-7/01": {
+  "gcids": [
+   "gcid:laundry",
+   "gcid:laundromat",
+   "gcid:dry_cleaner"
+  ],
+  "confidence": "high"
+ },
+ "9601-7/02": {
+  "gcids": [
+   "gcid:dry_cleaner"
+  ],
+  "confidence": "medium"
+ },
+ "9601-7/03": {
+  "gcids": [
+   "gcid:laundry_service"
+  ],
+  "confidence": "low"
+ },
+ "9602-5/01": {
+  "gcids": [
+   "gcid:hair_salon",
+   "gcid:beauty_salon",
+   "gcid:nail_salon"
+  ],
+  "confidence": "high"
+ },
+ "9602-5/02": {
+  "gcids": [
+   "gcid:esthetics_service",
+   "gcid:beauty_salon"
+  ],
+  "confidence": "high"
+ },
+ "9603-3/01": {
+  "gcids": [
+   "gcid:cemetery"
+  ],
+  "confidence": "high"
+ },
+ "9603-3/02": {
+  "gcids": [
+   "gcid:cremation_service"
+  ],
+  "confidence": "high"
+ },
+ "9603-3/03": {
+  "gcids": [
+   "gcid:funeral_home",
+   "gcid:cemetery"
+  ],
+  "confidence": "medium"
+ },
+ "9603-3/04": {
+  "gcids": [
+   "gcid:funeral_home",
+   "gcid:funeral_director"
+  ],
+  "confidence": "high"
+ },
+ "9603-3/05": {
+  "gcids": [
+   "gcid:mortuary"
+  ],
+  "confidence": "medium"
+ },
+ "9603-3/99": {
+  "gcids": [
+   "gcid:funeral_home"
+  ],
+  "confidence": "low"
+ },
+ "9609-2/02": {
+  "gcids": [
+   "gcid:dating_service"
+  ],
+  "confidence": "medium"
+ },
+ "9609-2/04": {
+  "gcids": [],
+  "confidence": "none"
+ },
+ "9609-2/05": {
+  "gcids": [
+   "gcid:sauna",
+   "gcid:public_sauna"
+  ],
+  "confidence": "high"
+ },
+ "9609-2/06": {
+  "gcids": [
+   "gcid:tattoo_shop",
+   "gcid:body_piercing_shop"
+  ],
+  "confidence": "high"
+ },
+ "9609-2/07": {
+  "gcids": [
+   "gcid:pet_boarding_service",
+   "gcid:kennel"
+  ],
+  "confidence": "high"
+ },
+ "9609-2/08": {
+  "gcids": [
+   "gcid:pet_groomer"
+  ],
+  "confidence": "high"
+ },
+ "9609-2/99": {
+  "gcids": [
+   "gcid:personal_concierge_service"
+  ],
+  "confidence": "low"
+ },
+ "9700-5/00": {
+  "gcids": [],
+  "confidence": "none"
+ }
+}
