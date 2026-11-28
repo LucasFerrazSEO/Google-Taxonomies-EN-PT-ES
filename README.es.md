@@ -22,6 +22,8 @@ de categorías del Perfil de Empresa.
 - [Cómo usar](#cómo-usar)
 - [Volver a generar los archivos](#volver-a-generar-los-archivos)
 - [Limitaciones](#limitaciones)
+- [Más información](#más-información)
+- [Repositorios relacionados](#repositorios-relacionados)
 - [Autor](#autor)
 - [Licencia](#licencia)
 
@@ -129,6 +131,23 @@ cuando ejecutes el script más de una vez.
 - Un workflow mensual (`.github/workflows/rebuild.yml`) rehace los archivos y abre un pull request cuando cambia una fuente; `scripts/diff.py` resume las diferencias.
 - El mismo nombre puede aparecer en dos IDs (por ejemplo, dos categorías del Perfil de Empresa con el mismo nombre en español). Cruza siempre por `id`, nunca por nombre.
 - Este proyecto no tiene vínculo con Google, Shopify, IPTC ni IAB Tech Lab ni cuenta con su respaldo.
+
+## Más información
+
+Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+
+- [O que é Google Perfil da Empresa?](https://lucasferrazseo.com/glossario/google-perfil-da-empresa/) (entrada del glosario de Lucas Ferraz SEO): qué es el Perfil de Empresa de Google, quién puede tenerlo y por qué un perfil puede no aparecer en la búsqueda.
+- [Como criar e otimizar o perfil da empresa no Google](https://lucasferrazseo.com/blog/seo-local/como-criar-e-otimizar-o-perfil-da-empresa-no-google/) (artículo del blog de Lucas Ferraz SEO): cómo crear, verificar y optimizar un Perfil de Empresa de Google con servicios y atributos.
+- [Como planejar a estrutura de site para gerar leads](https://lucasferrazseo.com/blog/sites-para-empresas/estrutura-de-site/) (artículo del blog de Lucas Ferraz SEO): cómo planificar la estructura de un sitio, los tipos de página y los enlaces entre ellas.
+
+## Repositorios relacionados
+
+Otros repositorios de código abierto del mismo autor:
+
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): Plantillas de JSON-LD para negocios y publishers brasileños.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): Plantillas de JSON-LD organizadas por tipo de sitio y de página, cada una con un @graph completo.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidad de palabras clave y n-gramas más frecuentes, ajustada al portugués de Brasil.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista verificada de herramientas de SEO gratuitas y de código abierto por tarea, con licencia y límites.
 
 ## Autor
 
