@@ -22,6 +22,8 @@ Perfil da Empresa.
 - [Como usar](#como-usar)
 - [Gerar os arquivos de novo](#gerar-os-arquivos-de-novo)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Autor](#autor)
 - [Licença](#licença)
 
@@ -129,6 +131,23 @@ rodar o script mais de uma vez.
 - Um workflow mensal (`.github/workflows/rebuild.yml`) refaz os arquivos e abre um pull request quando uma fonte muda; o `scripts/diff.py` resume as diferenças.
 - O mesmo nome pode aparecer em dois IDs (por exemplo, duas categorias do Perfil da Empresa com o mesmo nome em espanhol). Cruze sempre pelo `id`, nunca pelo nome.
 - Este projeto não tem vínculo com Google, Shopify, IPTC ou IAB Tech Lab nem é endossado por eles.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é Google Perfil da Empresa?](https://lucasferrazseo.com/glossario/google-perfil-da-empresa/) (verbete do glossário da Lucas Ferraz SEO): o que é o Google Perfil da Empresa, quem pode ter e por que o perfil pode não aparecer na busca.
+- [Como criar e otimizar o perfil da empresa no Google](https://lucasferrazseo.com/blog/seo-local/como-criar-e-otimizar-o-perfil-da-empresa-no-google/) (artigo do blog da Lucas Ferraz SEO): como criar, verificar e otimizar o perfil da empresa no Google com serviços e atributos.
+- [Como planejar a estrutura de site para gerar leads](https://lucasferrazseo.com/blog/sites-para-empresas/estrutura-de-site/) (artigo do blog da Lucas Ferraz SEO): como planejar a estrutura do site, os tipos de página e a ligação entre elas.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): Modelos de JSON-LD para negócios e publishers brasileiros.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): Modelos de JSON-LD organizados por tipo de site e de página, cada um com um @graph completo.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista conferida de ferramentas de SEO gratuitas e de código aberto por tarefa, com licença e limites.
 
 ## Autor
 

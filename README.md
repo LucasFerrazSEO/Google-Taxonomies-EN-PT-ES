@@ -21,6 +21,8 @@ category research.
 - [Usage](#usage)
 - [Rebuilding the files](#rebuilding-the-files)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Author](#author)
 - [License](#license)
 
@@ -128,6 +130,23 @@ script more than once.
 - A monthly workflow (`.github/workflows/rebuild.yml`) rebuilds the files and opens a pull request when a source changes; differences are summarized by `scripts/diff.py`.
 - The same name can appear under two IDs (for example, two Business Profile categories with the same Spanish name). Always join by `id`, never by name.
 - This project is not affiliated with or endorsed by Google, Shopify, IPTC or IAB Tech Lab.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é Google Perfil da Empresa?](https://lucasferrazseo.com/glossario/google-perfil-da-empresa/) (glossary entry, Lucas Ferraz SEO): what Google Business Profile is, who can have one and why a profile may not show in search.
+- [Como criar e otimizar o perfil da empresa no Google](https://lucasferrazseo.com/blog/seo-local/como-criar-e-otimizar-o-perfil-da-empresa-no-google/) (article on the Lucas Ferraz SEO blog): how to create, verify and optimize a Google Business Profile with services and attributes.
+- [Como planejar a estrutura de site para gerar leads](https://lucasferrazseo.com/blog/sites-para-empresas/estrutura-de-site/) (article on the Lucas Ferraz SEO blog): how to plan a site's structure, page types and the links between them.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): JSON-LD templates for Brazilian businesses and publishers.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): JSON-LD templates organized by type of website and page, each a complete @graph.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Verified list of free and open source SEO tools by task, with license and limits.
 
 ## Author
 
