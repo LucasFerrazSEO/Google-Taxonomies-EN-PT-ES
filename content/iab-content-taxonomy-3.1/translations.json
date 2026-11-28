@@ -1,0 +1,2818 @@
+{
+ "1": {
+  "pt-BR": "Automotivo",
+  "es": "Automotor"
+ },
+ "2": {
+  "pt-BR": "Tipos de carroceria",
+  "es": "Tipos de carrocería"
+ },
+ "3": {
+  "pt-BR": "Caminhões comerciais",
+  "es": "Camiones comerciales"
+ },
+ "4": {
+  "pt-BR": "Sedã",
+  "es": "Sedán"
+ },
+ "5": {
+  "pt-BR": "Perua",
+  "es": "Station wagon"
+ },
+ "6": {
+  "pt-BR": "SUV",
+  "es": "SUV"
+ },
+ "7": {
+  "pt-BR": "Van",
+  "es": "Furgoneta"
+ },
+ "8": {
+  "pt-BR": "Conversível",
+  "es": "Convertible"
+ },
+ "9": {
+  "pt-BR": "Cupê",
+  "es": "Cupé"
+ },
+ "10": {
+  "pt-BR": "Crossover",
+  "es": "Crossover"
+ },
+ "11": {
+  "pt-BR": "Hatch",
+  "es": "Hatchback"
+ },
+ "12": {
+  "pt-BR": "Microcarro",
+  "es": "Microcoche"
+ },
+ "13": {
+  "pt-BR": "Minivan",
+  "es": "Minivan"
+ },
+ "14": {
+  "pt-BR": "Veículos off-road",
+  "es": "Vehículos todoterreno"
+ },
+ "15": {
+  "pt-BR": "Picapes",
+  "es": "Camionetas pickup"
+ },
+ "16": {
+  "pt-BR": "Tipos de veículo",
+  "es": "Tipos de vehículo"
+ },
+ "17": {
+  "pt-BR": "Carros populares",
+  "es": "Autos económicos"
+ },
+ "18": {
+  "pt-BR": "Seminovos certificados",
+  "es": "Usados certificados"
+ },
+ "19": {
+  "pt-BR": "Carros clássicos",
+  "es": "Autos clásicos"
+ },
+ "20": {
+  "pt-BR": "Carros-conceito",
+  "es": "Autos conceptuales"
+ },
+ "21": {
+  "pt-BR": "Carros autônomos",
+  "es": "Autos autónomos"
+ },
+ "22": {
+  "pt-BR": "Veículos sustentáveis",
+  "es": "Vehículos ecológicos"
+ },
+ "23": {
+  "pt-BR": "Carros de luxo",
+  "es": "Autos de lujo"
+ },
+ "24": {
+  "pt-BR": "Carros esportivos",
+  "es": "Autos deportivos"
+ },
+ "25": {
+  "pt-BR": "Cultura automotiva",
+  "es": "Cultura automotriz"
+ },
+ "26": {
+  "pt-BR": "Vídeos de câmera veicular",
+  "es": "Videos de cámaras para autos"
+ },
+ "27": {
+  "pt-BR": "Motocicletas",
+  "es": "Motocicletas"
+ },
+ "28": {
+  "pt-BR": "Assistência na estrada",
+  "es": "Asistencia en carretera"
+ },
+ "29": {
+  "pt-BR": "Scooters",
+  "es": "Scooters"
+ },
+ "30": {
+  "pt-BR": "Compra e venda de veículos",
+  "es": "Compra y venta de vehículos"
+ },
+ "31": {
+  "pt-BR": "Seguro de automóvel",
+  "es": "Seguro de auto"
+ },
+ "32": {
+  "pt-BR": "Autopeças",
+  "es": "Autopartes"
+ },
+ "33": {
+  "pt-BR": "Recall de veículos",
+  "es": "Llamados a revisión de vehículos"
+ },
+ "34": {
+  "pt-BR": "Manutenção e reparo de veículos",
+  "es": "Reparación de vehículos"
+ },
+ "35": {
+  "pt-BR": "Segurança automotiva",
+  "es": "Seguridad automotriz"
+ },
+ "36": {
+  "pt-BR": "Salões do automóvel",
+  "es": "Salones del automóvil"
+ },
+ "37": {
+  "pt-BR": "Tecnologia automotiva",
+  "es": "Tecnología automotriz"
+ },
+ "38": {
+  "pt-BR": "Sistemas de infoentretenimento automotivo",
+  "es": "Sistemas de infoentretenimiento automotriz"
+ },
+ "39": {
+  "pt-BR": "Sistemas de navegação automotiva",
+  "es": "Sistemas de navegación para autos"
+ },
+ "40": {
+  "pt-BR": "Tecnologias de segurança automotiva",
+  "es": "Tecnologías de seguridad automotriz"
+ },
+ "41": {
+  "pt-BR": "Aluguel de carros",
+  "es": "Alquiler de autos"
+ },
+ "42": {
+  "pt-BR": "Livros e literatura",
+  "es": "Libros y literatura"
+ },
+ "43": {
+  "pt-BR": "Arte e fotografia",
+  "es": "Arte y fotografía"
+ },
+ "44": {
+  "pt-BR": "Biografias",
+  "es": "Biografías"
+ },
+ "46": {
+  "pt-BR": "Quadrinhos e graphic novels",
+  "es": "Cómics y novelas gráficas"
+ },
+ "48": {
+  "pt-BR": "Ficção",
+  "es": "Ficción"
+ },
+ "49": {
+  "pt-BR": "Poesia",
+  "es": "Poesía"
+ },
+ "51": {
+  "pt-BR": "Jovem adulto",
+  "es": "Juvenil"
+ },
+ "52": {
+  "pt-BR": "Negócios e finanças",
+  "es": "Negocios y finanzas"
+ },
+ "53": {
+  "pt-BR": "Negócios",
+  "es": "Negocios"
+ },
+ "54": {
+  "pt-BR": "Contabilidade e finanças empresariais",
+  "es": "Contabilidad y finanzas empresariales"
+ },
+ "55": {
+  "pt-BR": "Recursos humanos",
+  "es": "Recursos humanos"
+ },
+ "56": {
+  "pt-BR": "Grandes empresas",
+  "es": "Grandes empresas"
+ },
+ "57": {
+  "pt-BR": "Logística",
+  "es": "Logística"
+ },
+ "58": {
+  "pt-BR": "Marketing e publicidade",
+  "es": "Marketing y publicidad"
+ },
+ "59": {
+  "pt-BR": "Vendas",
+  "es": "Ventas"
+ },
+ "60": {
+  "pt-BR": "Pequenas e médias empresas",
+  "es": "Pequeñas y medianas empresas"
+ },
+ "61": {
+  "pt-BR": "Startups",
+  "es": "Startups"
+ },
+ "62": {
+  "pt-BR": "Administração de empresas",
+  "es": "Administración de empresas"
+ },
+ "63": {
+  "pt-BR": "Bancos e finanças empresariais",
+  "es": "Banca y finanzas empresariales"
+ },
+ "64": {
+  "pt-BR": "Investimento-anjo",
+  "es": "Inversión ángel"
+ },
+ "65": {
+  "pt-BR": "Falência",
+  "es": "Quiebra"
+ },
+ "66": {
+  "pt-BR": "Empréstimos empresariais",
+  "es": "Préstamos empresariales"
+ },
+ "67": {
+  "pt-BR": "Factoring e desconto de recebíveis",
+  "es": "Factoraje y descuento de facturas"
+ },
+ "68": {
+  "pt-BR": "Fusões e aquisições",
+  "es": "Fusiones y adquisiciones"
+ },
+ "69": {
+  "pt-BR": "Private equity",
+  "es": "Capital privado"
+ },
+ "70": {
+  "pt-BR": "Sale and leaseback",
+  "es": "Venta con arrendamiento posterior"
+ },
+ "71": {
+  "pt-BR": "Capital de risco",
+  "es": "Capital de riesgo"
+ },
+ "72": {
+  "pt-BR": "TI empresarial",
+  "es": "TI empresarial"
+ },
+ "73": {
+  "pt-BR": "Operações empresariais",
+  "es": "Operaciones empresariales"
+ },
+ "74": {
+  "pt-BR": "Direitos do consumidor",
+  "es": "Asuntos del consumidor"
+ },
+ "75": {
+  "pt-BR": "Recall de produtos",
+  "es": "Retiros de productos"
+ },
+ "76": {
+  "pt-BR": "Liderança e gestão executiva",
+  "es": "Liderazgo y gestión ejecutiva"
+ },
+ "77": {
+  "pt-BR": "Negócios com o governo",
+  "es": "Negocios con el gobierno"
+ },
+ "78": {
+  "pt-BR": "Soluções sustentáveis",
+  "es": "Soluciones sustentables"
+ },
+ "79": {
+  "pt-BR": "Serviços básicos para empresas",
+  "es": "Servicios básicos para empresas"
+ },
+ "80": {
+  "pt-BR": "Economia",
+  "es": "Economía"
+ },
+ "81": {
+  "pt-BR": "Commodities",
+  "es": "Materias primas"
+ },
+ "82": {
+  "pt-BR": "Moedas",
+  "es": "Divisas"
+ },
+ "83": {
+  "pt-BR": "Crise financeira",
+  "es": "Crisis financiera"
+ },
+ "84": {
+  "pt-BR": "Reforma financeira",
+  "es": "Reforma financiera"
+ },
+ "85": {
+  "pt-BR": "Regulação financeira",
+  "es": "Regulación financiera"
+ },
+ "86": {
+  "pt-BR": "Preço dos combustíveis",
+  "es": "Precios de la gasolina"
+ },
+ "87": {
+  "pt-BR": "Mercado imobiliário",
+  "es": "Mercado de vivienda"
+ },
+ "88": {
+  "pt-BR": "Taxas de juros",
+  "es": "Tasas de interés"
+ },
+ "89": {
+  "pt-BR": "Mercado de trabalho",
+  "es": "Mercado laboral"
+ },
+ "90": {
+  "pt-BR": "Setores",
+  "es": "Industrias"
+ },
+ "91": {
+  "pt-BR": "Setor de publicidade",
+  "es": "Industria publicitaria"
+ },
+ "92": {
+  "pt-BR": "Setor de educação",
+  "es": "Industria educativa"
+ },
+ "93": {
+  "pt-BR": "Setor de entretenimento",
+  "es": "Industria del entretenimiento"
+ },
+ "94": {
+  "pt-BR": "Setor de serviços ambientais",
+  "es": "Industria de servicios ambientales"
+ },
+ "95": {
+  "pt-BR": "Setor financeiro",
+  "es": "Sector financiero"
+ },
+ "96": {
+  "pt-BR": "Setor de alimentos",
+  "es": "Industria alimentaria"
+ },
+ "97": {
+  "pt-BR": "Setor de saúde",
+  "es": "Sector salud"
+ },
+ "98": {
+  "pt-BR": "Setor de hotelaria",
+  "es": "Industria hotelera"
+ },
+ "99": {
+  "pt-BR": "Setor de serviços de informação",
+  "es": "Industria de servicios de información"
+ },
+ "100": {
+  "pt-BR": "Setor de serviços jurídicos",
+  "es": "Sector de servicios legales"
+ },
+ "101": {
+  "pt-BR": "Setor de logística e transporte",
+  "es": "Industria de logística y transporte"
+ },
+ "102": {
+  "pt-BR": "Agricultura",
+  "es": "Agricultura"
+ },
+ "103": {
+  "pt-BR": "Setor de consultoria de gestão",
+  "es": "Industria de consultoría de gestión"
+ },
+ "104": {
+  "pt-BR": "Setor de manufatura",
+  "es": "Industria manufacturera"
+ },
+ "105": {
+  "pt-BR": "Setor de engenharia mecânica e industrial",
+  "es": "Industria de la ingeniería mecánica e industrial"
+ },
+ "106": {
+  "pt-BR": "Setor de mídia",
+  "es": "Industria de los medios"
+ },
+ "107": {
+  "pt-BR": "Setor de metais",
+  "es": "Industria metalúrgica"
+ },
+ "108": {
+  "pt-BR": "Organizações sem fins lucrativos",
+  "es": "Organizaciones sin fines de lucro"
+ },
+ "109": {
+  "pt-BR": "Setor farmacêutico",
+  "es": "Industria farmacéutica"
+ },
+ "110": {
+  "pt-BR": "Setor de energia",
+  "es": "Industria energética"
+ },
+ "111": {
+  "pt-BR": "Setor editorial",
+  "es": "Industria editorial"
+ },
+ "112": {
+  "pt-BR": "Setor imobiliário",
+  "es": "Sector inmobiliario"
+ },
+ "113": {
+  "pt-BR": "Setor de vestuário",
+  "es": "Industria de la indumentaria"
+ },
+ "114": {
+  "pt-BR": "Varejo",
+  "es": "Comercio minorista"
+ },
+ "115": {
+  "pt-BR": "Setor de tecnologia",
+  "es": "Industria tecnológica"
+ },
+ "116": {
+  "pt-BR": "Setor de telecomunicações",
+  "es": "Industria de las telecomunicaciones"
+ },
+ "117": {
+  "pt-BR": "Setor automotivo",
+  "es": "Industria automotriz"
+ },
+ "118": {
+  "pt-BR": "Setor de aviação",
+  "es": "Industria de la aviación"
+ },
+ "119": {
+  "pt-BR": "Setor de biotecnologia e biomedicina",
+  "es": "Industria biotecnológica y biomédica"
+ },
+ "120": {
+  "pt-BR": "Setor de engenharia civil",
+  "es": "Industria de la ingeniería civil"
+ },
+ "121": {
+  "pt-BR": "Setor de construção",
+  "es": "Industria de la construcción"
+ },
+ "122": {
+  "pt-BR": "Setor de defesa",
+  "es": "Industria de defensa"
+ },
+ "123": {
+  "pt-BR": "Carreiras",
+  "es": "Carreras profesionales"
+ },
+ "124": {
+  "pt-BR": "Programas de aprendiz",
+  "es": "Programas de aprendices"
+ },
+ "125": {
+  "pt-BR": "Dicas de carreira",
+  "es": "Consejos de carrera"
+ },
+ "126": {
+  "pt-BR": "Planejamento de carreira",
+  "es": "Planificación de carrera"
+ },
+ "127": {
+  "pt-BR": "Busca de emprego",
+  "es": "Búsqueda de empleo"
+ },
+ "128": {
+  "pt-BR": "Feiras de emprego",
+  "es": "Ferias de empleo"
+ },
+ "129": {
+  "pt-BR": "Como fazer currículo",
+  "es": "Cómo redactar el currículum"
+ },
+ "130": {
+  "pt-BR": "Trabalho remoto",
+  "es": "Trabajo remoto"
+ },
+ "131": {
+  "pt-BR": "Ensino profissionalizante",
+  "es": "Formación profesional"
+ },
+ "132": {
+  "pt-BR": "Educação",
+  "es": "Educación"
+ },
+ "133": {
+  "pt-BR": "Educação de adultos",
+  "es": "Educación para adultos"
+ },
+ "134": {
+  "pt-BR": "Escolas particulares",
+  "es": "Escuelas privadas"
+ },
+ "135": {
+  "pt-BR": "Ensino médio",
+  "es": "Educación secundaria"
+ },
+ "136": {
+  "pt-BR": "Educação especial",
+  "es": "Educación especial"
+ },
+ "137": {
+  "pt-BR": "Ensino superior",
+  "es": "Educación universitaria"
+ },
+ "138": {
+  "pt-BR": "Planejamento para a faculdade",
+  "es": "Planificación universitaria"
+ },
+ "139": {
+  "pt-BR": "Pós-graduação",
+  "es": "Posgrado"
+ },
+ "140": {
+  "pt-BR": "Escolas profissionais de pós-graduação",
+  "es": "Escuelas profesionales de posgrado"
+ },
+ "141": {
+  "pt-BR": "Graduação",
+  "es": "Grado universitario"
+ },
+ "142": {
+  "pt-BR": "Educação infantil",
+  "es": "Educación inicial"
+ },
+ "143": {
+  "pt-BR": "Avaliação educacional",
+  "es": "Evaluación educativa"
+ },
+ "144": {
+  "pt-BR": "Provas padronizadas",
+  "es": "Exámenes estandarizados"
+ },
+ "145": {
+  "pt-BR": "Educação domiciliar",
+  "es": "Educación en casa"
+ },
+ "146": {
+  "pt-BR": "Lição de casa e estudos",
+  "es": "Tareas y estudio"
+ },
+ "147": {
+  "pt-BR": "Aprendizado de idiomas",
+  "es": "Aprendizaje de idiomas"
+ },
+ "148": {
+  "pt-BR": "Educação a distância",
+  "es": "Educación en línea"
+ },
+ "149": {
+  "pt-BR": "Ensino fundamental",
+  "es": "Educación primaria"
+ },
+ "150": {
+  "pt-BR": "Atrações",
+  "es": "Atracciones"
+ },
+ "151": {
+  "pt-BR": "Parques de diversões e temáticos",
+  "es": "Parques de diversiones y temáticos"
+ },
+ "153": {
+  "pt-BR": "Passeios por locais históricos e monumentos",
+  "es": "Recorridos por sitios históricos y monumentos"
+ },
+ "154": {
+  "pt-BR": "Shoppings e centros comerciais",
+  "es": "Centros comerciales"
+ },
+ "155": {
+  "pt-BR": "Museus e galerias",
+  "es": "Museos y galerías"
+ },
+ "156": {
+  "pt-BR": "Musical",
+  "es": "Musical"
+ },
+ "157": {
+  "pt-BR": "Feriados nacionais e cívicos",
+  "es": "Fiestas nacionales y cívicas"
+ },
+ "158": {
+  "pt-BR": "Casas noturnas",
+  "es": "Discotecas"
+ },
+ "159": {
+  "pt-BR": "Atividades ao ar livre",
+  "es": "Actividades al aire libre"
+ },
+ "160": {
+  "pt-BR": "Parques e natureza",
+  "es": "Parques y naturaleza"
+ },
+ "161": {
+  "pt-BR": "Artigos e decoração para festas",
+  "es": "Artículos y decoración para fiestas"
+ },
+ "162": {
+  "pt-BR": "Cerimônias de premiação",
+  "es": "Entregas de premios"
+ },
+ "163": {
+  "pt-BR": "Celebrações e momentos da vida",
+  "es": "Celebraciones y acontecimientos personales"
+ },
+ "164": {
+  "pt-BR": "Aniversário de casamento",
+  "es": "Aniversario"
+ },
+ "165": {
+  "pt-BR": "Casamento",
+  "es": "Boda"
+ },
+ "166": {
+  "pt-BR": "Chá de bebê",
+  "es": "Baby shower"
+ },
+ "167": {
+  "pt-BR": "Despedida de solteiro",
+  "es": "Despedida de soltero"
+ },
+ "168": {
+  "pt-BR": "Despedida de solteira",
+  "es": "Despedida de soltera"
+ },
+ "169": {
+  "pt-BR": "Nascimento",
+  "es": "Nacimiento"
+ },
+ "170": {
+  "pt-BR": "Aniversário",
+  "es": "Cumpleaños"
+ },
+ "171": {
+  "pt-BR": "Funeral",
+  "es": "Funeral"
+ },
+ "172": {
+  "pt-BR": "Formatura",
+  "es": "Graduación"
+ },
+ "173": {
+  "pt-BR": "Baile de formatura",
+  "es": "Baile de graduación"
+ },
+ "177": {
+  "pt-BR": "Teatros e casas de espetáculo",
+  "es": "Teatros y salas de espectáculos"
+ },
+ "178": {
+  "pt-BR": "Zoológicos e aquários",
+  "es": "Zoológicos y acuarios"
+ },
+ "179": {
+  "pt-BR": "Bares e restaurantes",
+  "es": "Bares y restaurantes"
+ },
+ "180": {
+  "pt-BR": "Feiras e conferências de negócios",
+  "es": "Ferias y conferencias de negocios"
+ },
+ "181": {
+  "pt-BR": "Cassinos e jogos de azar",
+  "es": "Casinos y juegos de azar"
+ },
+ "185": {
+  "pt-BR": "Convenções de fãs",
+  "es": "Convenciones de fans"
+ },
+ "186": {
+  "pt-BR": "Família e relacionamentos",
+  "es": "Familia y relaciones"
+ },
+ "187": {
+  "pt-BR": "Luto",
+  "es": "Duelo"
+ },
+ "188": {
+  "pt-BR": "Namoro",
+  "es": "Citas"
+ },
+ "189": {
+  "pt-BR": "Divórcio",
+  "es": "Divorcio"
+ },
+ "190": {
+  "pt-BR": "Cuidado de idosos",
+  "es": "Cuidado de adultos mayores"
+ },
+ "191": {
+  "pt-BR": "Casamento e união civil",
+  "es": "Matrimonio y unión civil"
+ },
+ "192": {
+  "pt-BR": "Criação de filhos",
+  "es": "Crianza"
+ },
+ "193": {
+  "pt-BR": "Adoção e acolhimento familiar",
+  "es": "Adopción y acogimiento familiar"
+ },
+ "194": {
+  "pt-BR": "Creche e pré-escola",
+  "es": "Guardería y preescolar"
+ },
+ "195": {
+  "pt-BR": "Segurança na internet",
+  "es": "Seguridad en internet"
+ },
+ "196": {
+  "pt-BR": "Criação de bebês e crianças pequenas",
+  "es": "Crianza de bebés y niños pequeños"
+ },
+ "197": {
+  "pt-BR": "Criação de crianças de 4 a 11 anos",
+  "es": "Crianza de niños de 4 a 11 años"
+ },
+ "198": {
+  "pt-BR": "Criação de adolescentes",
+  "es": "Crianza de adolescentes"
+ },
+ "199": {
+  "pt-BR": "Crianças com necessidades especiais",
+  "es": "Niños con necesidades especiales"
+ },
+ "200": {
+  "pt-BR": "Vida de solteiro",
+  "es": "Vida de soltero"
+ },
+ "201": {
+  "pt-BR": "Belas-artes",
+  "es": "Bellas artes"
+ },
+ "202": {
+  "pt-BR": "Figurino",
+  "es": "Vestuario escénico"
+ },
+ "203": {
+  "pt-BR": "Dança",
+  "es": "Danza"
+ },
+ "204": {
+  "pt-BR": "Design",
+  "es": "Diseño"
+ },
+ "205": {
+  "pt-BR": "Arte digital",
+  "es": "Arte digital"
+ },
+ "206": {
+  "pt-BR": "Fotografia artística",
+  "es": "Fotografía artística"
+ },
+ "207": {
+  "pt-BR": "Arte moderna",
+  "es": "Arte moderno"
+ },
+ "208": {
+  "pt-BR": "Ópera",
+  "es": "Ópera"
+ },
+ "209": {
+  "pt-BR": "Teatro",
+  "es": "Teatro"
+ },
+ "210": {
+  "pt-BR": "Comida e bebida",
+  "es": "Comida y bebida"
+ },
+ "211": {
+  "pt-BR": "Bebidas alcoólicas",
+  "es": "Bebidas alcohólicas"
+ },
+ "212": {
+  "pt-BR": "Dieta vegana",
+  "es": "Dieta vegana"
+ },
+ "213": {
+  "pt-BR": "Dieta vegetariana",
+  "es": "Dieta vegetariana"
+ },
+ "214": {
+  "pt-BR": "Culinária internacional",
+  "es": "Cocina internacional"
+ },
+ "215": {
+  "pt-BR": "Churrasco e grelhados",
+  "es": "Parrilladas y asados"
+ },
+ "216": {
+  "pt-BR": "Culinária",
+  "es": "Cocina"
+ },
+ "217": {
+  "pt-BR": "Sobremesas e confeitaria",
+  "es": "Postres y repostería"
+ },
+ "218": {
+  "pt-BR": "Comer fora",
+  "es": "Comer fuera"
+ },
+ "219": {
+  "pt-BR": "Alergias alimentares",
+  "es": "Alergias alimentarias"
+ },
+ "220": {
+  "pt-BR": "Movimentos alimentares",
+  "es": "Movimientos alimentarios"
+ },
+ "221": {
+  "pt-BR": "Alimentação e culinária saudável",
+  "es": "Cocina y alimentación saludable"
+ },
+ "222": {
+  "pt-BR": "Bebidas não alcoólicas",
+  "es": "Bebidas sin alcohol"
+ },
+ "223": {
+  "pt-BR": "Vida saudável",
+  "es": "Vida saludable"
+ },
+ "224": {
+  "pt-BR": "Saúde infantil",
+  "es": "Salud infantil"
+ },
+ "225": {
+  "pt-BR": "Fitness e exercícios",
+  "es": "Ejercicio y fitness"
+ },
+ "226": {
+  "pt-BR": "Esportes de participação",
+  "es": "Deportes recreativos"
+ },
+ "227": {
+  "pt-BR": "Corrida",
+  "es": "Running"
+ },
+ "228": {
+  "pt-BR": "Saúde do homem",
+  "es": "Salud masculina"
+ },
+ "229": {
+  "pt-BR": "Nutrição",
+  "es": "Nutrición"
+ },
+ "230": {
+  "pt-BR": "Saúde do idoso",
+  "es": "Salud del adulto mayor"
+ },
+ "231": {
+  "pt-BR": "Emagrecimento",
+  "es": "Pérdida de peso"
+ },
+ "232": {
+  "pt-BR": "Bem-estar",
+  "es": "Bienestar"
+ },
+ "233": {
+  "pt-BR": "Medicina alternativa",
+  "es": "Medicina alternativa"
+ },
+ "234": {
+  "pt-BR": "Ervas e suplementos",
+  "es": "Hierbas y suplementos"
+ },
+ "235": {
+  "pt-BR": "Saúde holística",
+  "es": "Salud holística"
+ },
+ "236": {
+  "pt-BR": "Fisioterapia",
+  "es": "Fisioterapia"
+ },
+ "237": {
+  "pt-BR": "Parar de fumar",
+  "es": "Dejar de fumar"
+ },
+ "238": {
+  "pt-BR": "Saúde da mulher",
+  "es": "Salud femenina"
+ },
+ "239": {
+  "pt-BR": "Hobbies e interesses",
+  "es": "Pasatiempos e intereses"
+ },
+ "240": {
+  "pt-BR": "Antiguidades",
+  "es": "Antigüedades"
+ },
+ "241": {
+  "pt-BR": "Mágica e ilusionismo",
+  "es": "Magia e ilusionismo"
+ },
+ "242": {
+  "pt-BR": "Modelismo",
+  "es": "Modelismo"
+ },
+ "243": {
+  "pt-BR": "Instrumentos musicais",
+  "es": "Instrumentos musicales"
+ },
+ "244": {
+  "pt-BR": "Fenômenos paranormais",
+  "es": "Fenómenos paranormales"
+ },
+ "245": {
+  "pt-BR": "Radiocontrole",
+  "es": "Radiocontrol"
+ },
+ "246": {
+  "pt-BR": "Ficção científica e fantasia",
+  "es": "Ciencia ficción y fantasía"
+ },
+ "247": {
+  "pt-BR": "Oficinas e cursos",
+  "es": "Talleres y clases"
+ },
+ "248": {
+  "pt-BR": "Artesanato",
+  "es": "Manualidades"
+ },
+ "249": {
+  "pt-BR": "Bijuteria com miçangas",
+  "es": "Abalorios"
+ },
+ "250": {
+  "pt-BR": "Velas e sabonetes artesanais",
+  "es": "Velas y jabones artesanales"
+ },
+ "251": {
+  "pt-BR": "Desenho e esboço",
+  "es": "Dibujo y bocetos"
+ },
+ "252": {
+  "pt-BR": "Confecção de joias",
+  "es": "Joyería artesanal"
+ },
+ "253": {
+  "pt-BR": "Bordado e costura",
+  "es": "Costura y bordado"
+ },
+ "254": {
+  "pt-BR": "Pintura",
+  "es": "Pintura"
+ },
+ "255": {
+  "pt-BR": "Fotografia",
+  "es": "Fotografía"
+ },
+ "256": {
+  "pt-BR": "Scrapbooking",
+  "es": "Scrapbooking"
+ },
+ "257": {
+  "pt-BR": "Marcenaria",
+  "es": "Carpintería"
+ },
+ "258": {
+  "pt-BR": "Apicultura",
+  "es": "Apicultura"
+ },
+ "259": {
+  "pt-BR": "Observação de aves",
+  "es": "Observación de aves"
+ },
+ "260": {
+  "pt-BR": "Charutos",
+  "es": "Puros"
+ },
+ "261": {
+  "pt-BR": "Colecionismo",
+  "es": "Coleccionismo"
+ },
+ "262": {
+  "pt-BR": "Histórias em quadrinhos",
+  "es": "Cómics"
+ },
+ "263": {
+  "pt-BR": "Selos e moedas",
+  "es": "Sellos y monedas"
+ },
+ "264": {
+  "pt-BR": "Produção de conteúdo",
+  "es": "Producción de contenido"
+ },
+ "265": {
+  "pt-BR": "Produção de áudio",
+  "es": "Producción de audio"
+ },
+ "266": {
+  "pt-BR": "Redação freelance",
+  "es": "Redacción freelance"
+ },
+ "267": {
+  "pt-BR": "Roteiro",
+  "es": "Guion"
+ },
+ "268": {
+  "pt-BR": "Produção de vídeo",
+  "es": "Producción de video"
+ },
+ "269": {
+  "pt-BR": "Jogos e quebra-cabeças",
+  "es": "Juegos y rompecabezas"
+ },
+ "270": {
+  "pt-BR": "Jogos de tabuleiro e quebra-cabeças",
+  "es": "Juegos de mesa y rompecabezas"
+ },
+ "271": {
+  "pt-BR": "Jogos de cartas",
+  "es": "Juegos de cartas"
+ },
+ "272": {
+  "pt-BR": "RPG",
+  "es": "Juegos de rol"
+ },
+ "273": {
+  "pt-BR": "Genealogia e ancestralidade",
+  "es": "Genealogía y ancestros"
+ },
+ "274": {
+  "pt-BR": "Casa e jardim",
+  "es": "Hogar y jardín"
+ },
+ "275": {
+  "pt-BR": "Jardinagem",
+  "es": "Jardinería"
+ },
+ "276": {
+  "pt-BR": "Reforma e construção",
+  "es": "Remodelación y construcción"
+ },
+ "277": {
+  "pt-BR": "Casa inteligente",
+  "es": "Hogar inteligente"
+ },
+ "278": {
+  "pt-BR": "Eletrodomésticos",
+  "es": "Electrodomésticos"
+ },
+ "279": {
+  "pt-BR": "Receber em casa",
+  "es": "Recibir en casa"
+ },
+ "280": {
+  "pt-BR": "Reformas e melhorias da casa",
+  "es": "Mejoras para el hogar"
+ },
+ "281": {
+  "pt-BR": "Segurança residencial",
+  "es": "Seguridad del hogar"
+ },
+ "282": {
+  "pt-BR": "Qualidade do ar e do ambiente interno",
+  "es": "Calidad del ambiente interior"
+ },
+ "283": {
+  "pt-BR": "Decoração de interiores",
+  "es": "Decoración de interiores"
+ },
+ "284": {
+  "pt-BR": "Paisagismo",
+  "es": "Paisajismo"
+ },
+ "285": {
+  "pt-BR": "Decoração de áreas externas",
+  "es": "Decoración de exteriores"
+ },
+ "286": {
+  "pt-BR": "Saúde e medicina",
+  "es": "Salud y medicina"
+ },
+ "287": {
+  "pt-BR": "Doenças e condições",
+  "es": "Enfermedades y afecciones"
+ },
+ "288": {
+  "pt-BR": "Alergias",
+  "es": "Alergias"
+ },
+ "289": {
+  "pt-BR": "Otorrinolaringologia",
+  "es": "Afecciones de oído, nariz y garganta"
+ },
+ "290": {
+  "pt-BR": "Doenças endócrinas e metabólicas",
+  "es": "Enfermedades endocrinas y metabólicas"
+ },
+ "291": {
+  "pt-BR": "Distúrbios hormonais",
+  "es": "Trastornos hormonales"
+ },
+ "292": {
+  "pt-BR": "Menopausa",
+  "es": "Menopausia"
+ },
+ "293": {
+  "pt-BR": "Doenças da tireoide",
+  "es": "Trastornos de la tiroides"
+ },
+ "294": {
+  "pt-BR": "Doenças dos olhos e da visão",
+  "es": "Afecciones de los ojos y la visión"
+ },
+ "295": {
+  "pt-BR": "Saúde dos pés",
+  "es": "Salud de los pies"
+ },
+ "296": {
+  "pt-BR": "Doenças cardíacas e cardiovasculares",
+  "es": "Enfermedades cardíacas y cardiovasculares"
+ },
+ "297": {
+  "pt-BR": "Doenças infecciosas",
+  "es": "Enfermedades infecciosas"
+ },
+ "298": {
+  "pt-BR": "Lesões",
+  "es": "Lesiones"
+ },
+ "299": {
+  "pt-BR": "Primeiros socorros",
+  "es": "Primeros auxilios"
+ },
+ "300": {
+  "pt-BR": "Saúde pulmonar e respiratória",
+  "es": "Salud pulmonar y respiratoria"
+ },
+ "301": {
+  "pt-BR": "Saúde mental",
+  "es": "Salud mental"
+ },
+ "302": {
+  "pt-BR": "Saúde reprodutiva",
+  "es": "Salud reproductiva"
+ },
+ "303": {
+  "pt-BR": "Métodos contraceptivos",
+  "es": "Anticoncepción"
+ },
+ "304": {
+  "pt-BR": "Infertilidade",
+  "es": "Infertilidad"
+ },
+ "305": {
+  "pt-BR": "Gravidez",
+  "es": "Embarazo"
+ },
+ "306": {
+  "pt-BR": "Doenças do sangue",
+  "es": "Trastornos de la sangre"
+ },
+ "307": {
+  "pt-BR": "Saúde sexual",
+  "es": "Salud sexual"
+ },
+ "308": {
+  "pt-BR": "Disfunções sexuais",
+  "es": "Trastornos sexuales"
+ },
+ "309": {
+  "pt-BR": "Pele e dermatologia",
+  "es": "Piel y dermatología"
+ },
+ "310": {
+  "pt-BR": "Distúrbios do sono",
+  "es": "Trastornos del sueño"
+ },
+ "311": {
+  "pt-BR": "Dependência química",
+  "es": "Abuso de sustancias"
+ },
+ "312": {
+  "pt-BR": "Doenças dos ossos e articulações",
+  "es": "Afecciones de huesos y articulaciones"
+ },
+ "313": {
+  "pt-BR": "Doenças do cérebro e do sistema nervoso",
+  "es": "Trastornos del cerebro y el sistema nervioso"
+ },
+ "314": {
+  "pt-BR": "Câncer",
+  "es": "Cáncer"
+ },
+ "315": {
+  "pt-BR": "Resfriado e gripe",
+  "es": "Resfriado y gripe"
+ },
+ "316": {
+  "pt-BR": "Saúde bucal",
+  "es": "Salud dental"
+ },
+ "317": {
+  "pt-BR": "Diabetes",
+  "es": "Diabetes"
+ },
+ "318": {
+  "pt-BR": "Distúrbios digestivos",
+  "es": "Trastornos digestivos"
+ },
+ "319": {
+  "pt-BR": "Exames médicos",
+  "es": "Pruebas médicas"
+ },
+ "320": {
+  "pt-BR": "Medicamentos",
+  "es": "Medicamentos"
+ },
+ "321": {
+  "pt-BR": "Cirurgia",
+  "es": "Cirugía"
+ },
+ "322": {
+  "pt-BR": "Vacinas",
+  "es": "Vacunas"
+ },
+ "323": {
+  "pt-BR": "Procedimentos estéticos",
+  "es": "Procedimientos estéticos"
+ },
+ "324": {
+  "pt-BR": "Filmes",
+  "es": "Cine"
+ },
+ "325": {
+  "pt-BR": "Ação e aventura",
+  "es": "Acción y aventura"
+ },
+ "326": {
+  "pt-BR": "Romance",
+  "es": "Romance"
+ },
+ "331": {
+  "pt-BR": "Mistério",
+  "es": "Misterio"
+ },
+ "332": {
+  "pt-BR": "Documentário",
+  "es": "Documental"
+ },
+ "335": {
+  "pt-BR": "Fantasia",
+  "es": "Fantasía"
+ },
+ "336": {
+  "pt-BR": "Terror",
+  "es": "Terror"
+ },
+ "338": {
+  "pt-BR": "Música",
+  "es": "Música"
+ },
+ "339": {
+  "pt-BR": "Adulto contemporâneo",
+  "es": "Adulto contemporáneo"
+ },
+ "340": {
+  "pt-BR": "Adulto contemporâneo suave",
+  "es": "Adulto contemporáneo suave"
+ },
+ "341": {
+  "pt-BR": "Adulto contemporâneo urbano",
+  "es": "Adulto contemporáneo urbano"
+ },
+ "342": {
+  "pt-BR": "Alternativo adulto (AAA)",
+  "es": "Alternativa para adultos (AAA)"
+ },
+ "343": {
+  "pt-BR": "Música alternativa",
+  "es": "Música alternativa"
+ },
+ "344": {
+  "pt-BR": "Música infantil",
+  "es": "Música infantil"
+ },
+ "345": {
+  "pt-BR": "Grandes sucessos",
+  "es": "Grandes éxitos"
+ },
+ "346": {
+  "pt-BR": "Música clássica",
+  "es": "Música clásica"
+ },
+ "347": {
+  "pt-BR": "Rádio universitária",
+  "es": "Radio universitaria"
+ },
+ "348": {
+  "pt-BR": "Humor em áudio",
+  "es": "Humor en audio"
+ },
+ "349": {
+  "pt-BR": "Pop e paradas de sucesso",
+  "es": "Pop y éxitos del momento"
+ },
+ "350": {
+  "pt-BR": "Música country",
+  "es": "Música country"
+ },
+ "351": {
+  "pt-BR": "Dance e música eletrônica",
+  "es": "Dance y música electrónica"
+ },
+ "352": {
+  "pt-BR": "World music",
+  "es": "Música del mundo"
+ },
+ "353": {
+  "pt-BR": "Folk e cantautores",
+  "es": "Folk y cantautores"
+ },
+ "354": {
+  "pt-BR": "Música gospel",
+  "es": "Música gospel"
+ },
+ "355": {
+  "pt-BR": "Hip-hop",
+  "es": "Hip hop"
+ },
+ "356": {
+  "pt-BR": "Música inspiracional e new age",
+  "es": "Música inspiracional y new age"
+ },
+ "357": {
+  "pt-BR": "Jazz",
+  "es": "Jazz"
+ },
+ "358": {
+  "pt-BR": "Clássicos e flashback",
+  "es": "Clásicos y éxitos de siempre"
+ },
+ "359": {
+  "pt-BR": "Reggae",
+  "es": "Reggae"
+ },
+ "360": {
+  "pt-BR": "Blues",
+  "es": "Blues"
+ },
+ "361": {
+  "pt-BR": "Música e áudio religiosos",
+  "es": "Música y audio religiosos"
+ },
+ "362": {
+  "pt-BR": "R&B, soul e funk",
+  "es": "R&B, soul y funk"
+ },
+ "363": {
+  "pt-BR": "Rock",
+  "es": "Rock"
+ },
+ "364": {
+  "pt-BR": "Rock de álbum",
+  "es": "Rock de álbum"
+ },
+ "365": {
+  "pt-BR": "Rock alternativo",
+  "es": "Rock alternativo"
+ },
+ "366": {
+  "pt-BR": "Rock clássico",
+  "es": "Rock clásico"
+ },
+ "367": {
+  "pt-BR": "Hard rock",
+  "es": "Hard rock"
+ },
+ "368": {
+  "pt-BR": "Soft rock",
+  "es": "Soft rock"
+ },
+ "369": {
+  "pt-BR": "Trilhas sonoras, TV e musicais",
+  "es": "Bandas sonoras, TV y musicales"
+ },
+ "370": {
+  "pt-BR": "Rádio esportiva",
+  "es": "Radio deportiva"
+ },
+ "371": {
+  "pt-BR": "Rádio de entrevistas e debates",
+  "es": "Radio hablada"
+ },
+ "376": {
+  "pt-BR": "Rádio pública",
+  "es": "Radio pública"
+ },
+ "377": {
+  "pt-BR": "Música urbana contemporânea",
+  "es": "Música urbana contemporánea"
+ },
+ "378": {
+  "pt-BR": "Variedades (música e áudio)",
+  "es": "Variedades (música y audio)"
+ },
+ "380": {
+  "pt-BR": "Crimes",
+  "es": "Delincuencia"
+ },
+ "381": {
+  "pt-BR": "Desastres",
+  "es": "Desastres"
+ },
+ "383": {
+  "pt-BR": "Direito",
+  "es": "Derecho"
+ },
+ "386": {
+  "pt-BR": "Política",
+  "es": "Política"
+ },
+ "387": {
+  "pt-BR": "Eleições",
+  "es": "Elecciones"
+ },
+ "388": {
+  "pt-BR": "Questões e políticas públicas",
+  "es": "Temas políticos y políticas públicas"
+ },
+ "389": {
+  "pt-BR": "Guerras e conflitos",
+  "es": "Guerras y conflictos"
+ },
+ "390": {
+  "pt-BR": "Clima e meteorologia",
+  "es": "Clima y meteorología"
+ },
+ "391": {
+  "pt-BR": "Finanças pessoais",
+  "es": "Finanzas personales"
+ },
+ "392": {
+  "pt-BR": "Bancos para pessoa física",
+  "es": "Banca personal"
+ },
+ "393": {
+  "pt-BR": "Assistência financeira",
+  "es": "Asistencia financiera"
+ },
+ "394": {
+  "pt-BR": "Benefícios e assistência social do governo",
+  "es": "Apoyos gubernamentales y asistencia social"
+ },
+ "395": {
+  "pt-BR": "Crédito e bolsas estudantis",
+  "es": "Ayudas económicas para estudiantes"
+ },
+ "396": {
+  "pt-BR": "Planejamento financeiro",
+  "es": "Planificación financiera"
+ },
+ "397": {
+  "pt-BR": "Vida econômica",
+  "es": "Vida austera"
+ },
+ "398": {
+  "pt-BR": "Seguros",
+  "es": "Seguros"
+ },
+ "399": {
+  "pt-BR": "Plano de saúde",
+  "es": "Seguro médico"
+ },
+ "400": {
+  "pt-BR": "Seguro residencial",
+  "es": "Seguro de hogar"
+ },
+ "401": {
+  "pt-BR": "Seguro de vida",
+  "es": "Seguro de vida"
+ },
+ "402": {
+  "pt-BR": "Seguro de veículos",
+  "es": "Seguro de vehículos"
+ },
+ "403": {
+  "pt-BR": "Seguro para pets",
+  "es": "Seguro para mascotas"
+ },
+ "404": {
+  "pt-BR": "Seguro-viagem",
+  "es": "Seguro de viaje"
+ },
+ "405": {
+  "pt-BR": "Dívidas pessoais",
+  "es": "Deudas personales"
+ },
+ "406": {
+  "pt-BR": "Cartões de crédito",
+  "es": "Tarjetas de crédito"
+ },
+ "407": {
+  "pt-BR": "Financiamento imobiliário",
+  "es": "Crédito hipotecario"
+ },
+ "408": {
+  "pt-BR": "Empréstimo pessoal",
+  "es": "Préstamos personales"
+ },
+ "409": {
+  "pt-BR": "Financiamento estudantil",
+  "es": "Préstamos estudiantiles"
+ },
+ "410": {
+  "pt-BR": "Investimentos pessoais",
+  "es": "Inversiones personales"
+ },
+ "411": {
+  "pt-BR": "Fundos multimercado",
+  "es": "Fondos de cobertura"
+ },
+ "412": {
+  "pt-BR": "Fundos de investimento",
+  "es": "Fondos de inversión"
+ },
+ "413": {
+  "pt-BR": "Opções",
+  "es": "Opciones"
+ },
+ "414": {
+  "pt-BR": "Ações e títulos",
+  "es": "Acciones y bonos"
+ },
+ "415": {
+  "pt-BR": "Impostos pessoais",
+  "es": "Impuestos personales"
+ },
+ "416": {
+  "pt-BR": "Planejamento da aposentadoria",
+  "es": "Planificación de la jubilación"
+ },
+ "417": {
+  "pt-BR": "Contas da casa",
+  "es": "Servicios del hogar"
+ },
+ "418": {
+  "pt-BR": "Gás e energia elétrica",
+  "es": "Gas y electricidad"
+ },
+ "419": {
+  "pt-BR": "Provedores de internet",
+  "es": "Proveedores de internet"
+ },
+ "420": {
+  "pt-BR": "Serviços de telefonia",
+  "es": "Servicios de telefonía"
+ },
+ "421": {
+  "pt-BR": "Serviços de água",
+  "es": "Servicios de agua"
+ },
+ "422": {
+  "pt-BR": "Animais de estimação",
+  "es": "Mascotas"
+ },
+ "423": {
+  "pt-BR": "Aves",
+  "es": "Aves"
+ },
+ "424": {
+  "pt-BR": "Gatos",
+  "es": "Gatos"
+ },
+ "425": {
+  "pt-BR": "Cães",
+  "es": "Perros"
+ },
+ "426": {
+  "pt-BR": "Peixes e aquários",
+  "es": "Peces y acuarios"
+ },
+ "427": {
+  "pt-BR": "Animais de grande porte",
+  "es": "Animales grandes"
+ },
+ "428": {
+  "pt-BR": "Adoção de animais",
+  "es": "Adopción de mascotas"
+ },
+ "429": {
+  "pt-BR": "Répteis",
+  "es": "Reptiles"
+ },
+ "430": {
+  "pt-BR": "Medicina veterinária",
+  "es": "Medicina veterinaria"
+ },
+ "431": {
+  "pt-BR": "Produtos para pets",
+  "es": "Productos para mascotas"
+ },
+ "432": {
+  "pt-BR": "Cultura pop",
+  "es": "Cultura pop"
+ },
+ "433": {
+  "pt-BR": "Mortes de celebridades",
+  "es": "Muertes de celebridades"
+ },
+ "434": {
+  "pt-BR": "Famílias de celebridades",
+  "es": "Familias de celebridades"
+ },
+ "435": {
+  "pt-BR": "Casas de celebridades",
+  "es": "Casas de celebridades"
+ },
+ "436": {
+  "pt-BR": "Gravidez de celebridades",
+  "es": "Embarazos de celebridades"
+ },
+ "437": {
+  "pt-BR": "Relacionamentos de celebridades",
+  "es": "Relaciones de celebridades"
+ },
+ "438": {
+  "pt-BR": "Escândalos de celebridades",
+  "es": "Escándalos de celebridades"
+ },
+ "439": {
+  "pt-BR": "Estilo das celebridades",
+  "es": "Estilo de las celebridades"
+ },
+ "440": {
+  "pt-BR": "Humor e sátira",
+  "es": "Humor y sátira"
+ },
+ "441": {
+  "pt-BR": "Imóveis",
+  "es": "Bienes raíces"
+ },
+ "442": {
+  "pt-BR": "Apartamentos",
+  "es": "Departamentos"
+ },
+ "443": {
+  "pt-BR": "Imóveis comerciais para varejo",
+  "es": "Locales comerciales"
+ },
+ "444": {
+  "pt-BR": "Imóveis de temporada",
+  "es": "Propiedades vacacionales"
+ },
+ "445": {
+  "pt-BR": "Terrenos para incorporação",
+  "es": "Terrenos para desarrollo"
+ },
+ "446": {
+  "pt-BR": "Imóveis hoteleiros",
+  "es": "Propiedades hoteleras"
+ },
+ "447": {
+  "pt-BR": "Casas",
+  "es": "Casas"
+ },
+ "448": {
+  "pt-BR": "Imóveis industriais",
+  "es": "Propiedades industriales"
+ },
+ "449": {
+  "pt-BR": "Terrenos e fazendas",
+  "es": "Terrenos y fincas"
+ },
+ "450": {
+  "pt-BR": "Imóveis comerciais para escritórios",
+  "es": "Oficinas"
+ },
+ "451": {
+  "pt-BR": "Compra e venda de imóveis",
+  "es": "Compra y venta de inmuebles"
+ },
+ "452": {
+  "pt-BR": "Aluguel e locação de imóveis",
+  "es": "Alquiler y arrendamiento de inmuebles"
+ },
+ "453": {
+  "pt-BR": "Religião e espiritualidade",
+  "es": "Religión y espiritualidad"
+ },
+ "454": {
+  "pt-BR": "Agnosticismo",
+  "es": "Agnosticismo"
+ },
+ "455": {
+  "pt-BR": "Espiritualidade",
+  "es": "Espiritualidad"
+ },
+ "456": {
+  "pt-BR": "Astrologia",
+  "es": "Astrología"
+ },
+ "457": {
+  "pt-BR": "Ateísmo",
+  "es": "Ateísmo"
+ },
+ "458": {
+  "pt-BR": "Budismo",
+  "es": "Budismo"
+ },
+ "459": {
+  "pt-BR": "Cristianismo",
+  "es": "Cristianismo"
+ },
+ "460": {
+  "pt-BR": "Hinduísmo",
+  "es": "Hinduismo"
+ },
+ "461": {
+  "pt-BR": "Islamismo",
+  "es": "Islam"
+ },
+ "462": {
+  "pt-BR": "Judaísmo",
+  "es": "Judaísmo"
+ },
+ "463": {
+  "pt-BR": "Siquismo",
+  "es": "Sijismo"
+ },
+ "464": {
+  "pt-BR": "Ciência",
+  "es": "Ciencia"
+ },
+ "465": {
+  "pt-BR": "Ciências biológicas",
+  "es": "Ciencias biológicas"
+ },
+ "466": {
+  "pt-BR": "Química",
+  "es": "Química"
+ },
+ "467": {
+  "pt-BR": "Meio ambiente",
+  "es": "Medio ambiente"
+ },
+ "468": {
+  "pt-BR": "Genética",
+  "es": "Genética"
+ },
+ "469": {
+  "pt-BR": "Geografia",
+  "es": "Geografía"
+ },
+ "470": {
+  "pt-BR": "Geologia",
+  "es": "Geología"
+ },
+ "471": {
+  "pt-BR": "Física",
+  "es": "Física"
+ },
+ "472": {
+  "pt-BR": "Espaço e astronomia",
+  "es": "Espacio y astronomía"
+ },
+ "473": {
+  "pt-BR": "Compras",
+  "es": "Compras"
+ },
+ "474": {
+  "pt-BR": "Cupons e descontos",
+  "es": "Cupones y descuentos"
+ },
+ "475": {
+  "pt-BR": "Floriculturas",
+  "es": "Florerías"
+ },
+ "476": {
+  "pt-BR": "Presentes e cartões comemorativos",
+  "es": "Regalos y tarjetas de felicitación"
+ },
+ "477": {
+  "pt-BR": "Compras de supermercado",
+  "es": "Compras de supermercado"
+ },
+ "478": {
+  "pt-BR": "Compras de fim de ano",
+  "es": "Compras de temporada navideña"
+ },
+ "479": {
+  "pt-BR": "Produtos para o lar",
+  "es": "Artículos para el hogar"
+ },
+ "480": {
+  "pt-BR": "Loterias e raspadinhas",
+  "es": "Loterías y raspaditas"
+ },
+ "481": {
+  "pt-BR": "Liquidações e promoções",
+  "es": "Ofertas y promociones"
+ },
+ "482": {
+  "pt-BR": "Jogos e brinquedos infantis",
+  "es": "Juegos y juguetes infantiles"
+ },
+ "483": {
+  "pt-BR": "Esportes",
+  "es": "Deportes"
+ },
+ "484": {
+  "pt-BR": "Futebol americano",
+  "es": "Fútbol americano"
+ },
+ "485": {
+  "pt-BR": "Boxe",
+  "es": "Boxeo"
+ },
+ "486": {
+  "pt-BR": "Cheerleading",
+  "es": "Animación deportiva"
+ },
+ "487": {
+  "pt-BR": "Esportes universitários",
+  "es": "Deportes universitarios"
+ },
+ "488": {
+  "pt-BR": "Futebol americano universitário",
+  "es": "Fútbol americano universitario"
+ },
+ "489": {
+  "pt-BR": "Basquete universitário",
+  "es": "Baloncesto universitario"
+ },
+ "490": {
+  "pt-BR": "Beisebol universitário",
+  "es": "Béisbol universitario"
+ },
+ "491": {
+  "pt-BR": "Críquete",
+  "es": "Críquet"
+ },
+ "492": {
+  "pt-BR": "Ciclismo",
+  "es": "Ciclismo"
+ },
+ "493": {
+  "pt-BR": "Dardos",
+  "es": "Dardos"
+ },
+ "494": {
+  "pt-BR": "Esportes paralímpicos",
+  "es": "Deportes adaptados"
+ },
+ "495": {
+  "pt-BR": "Saltos ornamentais",
+  "es": "Clavados"
+ },
+ "496": {
+  "pt-BR": "Hipismo",
+  "es": "Deportes ecuestres"
+ },
+ "497": {
+  "pt-BR": "Turfe",
+  "es": "Carreras de caballos"
+ },
+ "498": {
+  "pt-BR": "Esportes radicais",
+  "es": "Deportes extremos"
+ },
+ "499": {
+  "pt-BR": "Canoagem e caiaque",
+  "es": "Canotaje y kayak"
+ },
+ "500": {
+  "pt-BR": "Escalada",
+  "es": "Escalada"
+ },
+ "501": {
+  "pt-BR": "Paintball",
+  "es": "Paintball"
+ },
+ "502": {
+  "pt-BR": "Mergulho autônomo",
+  "es": "Buceo"
+ },
+ "503": {
+  "pt-BR": "Skate",
+  "es": "Skateboarding"
+ },
+ "504": {
+  "pt-BR": "Snowboard",
+  "es": "Snowboard"
+ },
+ "505": {
+  "pt-BR": "Surfe e bodyboard",
+  "es": "Surf y bodyboard"
+ },
+ "506": {
+  "pt-BR": "Esqui aquático e wakeboard",
+  "es": "Esquí acuático y wakeboard"
+ },
+ "507": {
+  "pt-BR": "Futebol australiano",
+  "es": "Fútbol australiano"
+ },
+ "508": {
+  "pt-BR": "Fantasy games esportivos",
+  "es": "Deportes de fantasía"
+ },
+ "509": {
+  "pt-BR": "Hóquei sobre grama",
+  "es": "Hockey sobre césped"
+ },
+ "510": {
+  "pt-BR": "Patinação artística",
+  "es": "Patinaje artístico"
+ },
+ "511": {
+  "pt-BR": "Pesca esportiva",
+  "es": "Pesca deportiva"
+ },
+ "512": {
+  "pt-BR": "Golfe",
+  "es": "Golf"
+ },
+ "513": {
+  "pt-BR": "Ginástica",
+  "es": "Gimnasia"
+ },
+ "514": {
+  "pt-BR": "Caça e tiro",
+  "es": "Caza y tiro"
+ },
+ "515": {
+  "pt-BR": "Hóquei no gelo",
+  "es": "Hockey sobre hielo"
+ },
+ "516": {
+  "pt-BR": "Patinação inline",
+  "es": "Patinaje en línea"
+ },
+ "517": {
+  "pt-BR": "Lacrosse",
+  "es": "Lacrosse"
+ },
+ "518": {
+  "pt-BR": "Automobilismo",
+  "es": "Automovilismo"
+ },
+ "519": {
+  "pt-BR": "Motociclismo",
+  "es": "Motociclismo"
+ },
+ "520": {
+  "pt-BR": "Artes marciais",
+  "es": "Artes marciales"
+ },
+ "521": {
+  "pt-BR": "Esportes olímpicos",
+  "es": "Deportes olímpicos"
+ },
+ "522": {
+  "pt-BR": "Esportes olímpicos de verão",
+  "es": "Deportes olímpicos de verano"
+ },
+ "523": {
+  "pt-BR": "Esportes olímpicos de inverno",
+  "es": "Deportes olímpicos de invierno"
+ },
+ "524": {
+  "pt-BR": "Pôquer e apostas profissionais",
+  "es": "Póquer y apuestas profesionales"
+ },
+ "525": {
+  "pt-BR": "Rodeio",
+  "es": "Rodeo"
+ },
+ "526": {
+  "pt-BR": "Remo",
+  "es": "Remo"
+ },
+ "527": {
+  "pt-BR": "Rúgbi",
+  "es": "Rugby"
+ },
+ "528": {
+  "pt-BR": "Rúgbi league",
+  "es": "Rugby league"
+ },
+ "529": {
+  "pt-BR": "Rúgbi union",
+  "es": "Rugby union"
+ },
+ "530": {
+  "pt-BR": "Vela",
+  "es": "Vela"
+ },
+ "531": {
+  "pt-BR": "Esqui",
+  "es": "Esquí"
+ },
+ "532": {
+  "pt-BR": "Sinuca e bilhar",
+  "es": "Billar"
+ },
+ "533": {
+  "pt-BR": "Futebol",
+  "es": "Fútbol"
+ },
+ "534": {
+  "pt-BR": "Badminton",
+  "es": "Bádminton"
+ },
+ "535": {
+  "pt-BR": "Softbol",
+  "es": "Sóftbol"
+ },
+ "536": {
+  "pt-BR": "Squash",
+  "es": "Squash"
+ },
+ "537": {
+  "pt-BR": "Natação",
+  "es": "Natación"
+ },
+ "538": {
+  "pt-BR": "Tênis de mesa",
+  "es": "Tenis de mesa"
+ },
+ "539": {
+  "pt-BR": "Tênis",
+  "es": "Tenis"
+ },
+ "540": {
+  "pt-BR": "Atletismo",
+  "es": "Atletismo"
+ },
+ "541": {
+  "pt-BR": "Vôlei",
+  "es": "Vóleibol"
+ },
+ "542": {
+  "pt-BR": "Caminhada",
+  "es": "Caminata"
+ },
+ "543": {
+  "pt-BR": "Polo aquático",
+  "es": "Waterpolo"
+ },
+ "544": {
+  "pt-BR": "Levantamento de peso",
+  "es": "Halterofilia"
+ },
+ "545": {
+  "pt-BR": "Beisebol",
+  "es": "Béisbol"
+ },
+ "546": {
+  "pt-BR": "Luta livre",
+  "es": "Lucha libre"
+ },
+ "547": {
+  "pt-BR": "Basquete",
+  "es": "Baloncesto"
+ },
+ "548": {
+  "pt-BR": "Vôlei de praia",
+  "es": "Vóleibol de playa"
+ },
+ "549": {
+  "pt-BR": "Fisiculturismo",
+  "es": "Fisicoculturismo"
+ },
+ "550": {
+  "pt-BR": "Boliche",
+  "es": "Bolos"
+ },
+ "551": {
+  "pt-BR": "Equipamentos esportivos",
+  "es": "Equipamiento deportivo"
+ },
+ "552": {
+  "pt-BR": "Estilo e moda",
+  "es": "Estilo y moda"
+ },
+ "553": {
+  "pt-BR": "Beleza",
+  "es": "Belleza"
+ },
+ "554": {
+  "pt-BR": "Cuidados com os cabelos",
+  "es": "Cuidado del cabello"
+ },
+ "555": {
+  "pt-BR": "Maquiagem e acessórios",
+  "es": "Maquillaje y accesorios"
+ },
+ "556": {
+  "pt-BR": "Cuidados com as unhas",
+  "es": "Cuidado de uñas"
+ },
+ "557": {
+  "pt-BR": "Beleza natural e orgânica",
+  "es": "Belleza natural y orgánica"
+ },
+ "558": {
+  "pt-BR": "Perfumes e fragrâncias",
+  "es": "Perfumes y fragancias"
+ },
+ "559": {
+  "pt-BR": "Cuidados com a pele",
+  "es": "Cuidado de la piel"
+ },
+ "560": {
+  "pt-BR": "Moda feminina",
+  "es": "Moda femenina"
+ },
+ "561": {
+  "pt-BR": "Acessórios femininos",
+  "es": "Accesorios femeninos"
+ },
+ "562": {
+  "pt-BR": "Óculos femininos",
+  "es": "Lentes para mujer"
+ },
+ "563": {
+  "pt-BR": "Bolsas e carteiras femininas",
+  "es": "Bolsos y carteras para mujer"
+ },
+ "564": {
+  "pt-BR": "Chapéus e lenços femininos",
+  "es": "Sombreros y bufandas para mujer"
+ },
+ "565": {
+  "pt-BR": "Joias e relógios femininos",
+  "es": "Joyería y relojes para mujer"
+ },
+ "566": {
+  "pt-BR": "Roupas femininas",
+  "es": "Ropa femenina"
+ },
+ "567": {
+  "pt-BR": "Roupa social feminina para o trabalho",
+  "es": "Ropa de oficina para mujer"
+ },
+ "568": {
+  "pt-BR": "Roupa casual feminina",
+  "es": "Ropa casual para mujer"
+ },
+ "569": {
+  "pt-BR": "Traje de gala feminino",
+  "es": "Ropa formal para mujer"
+ },
+ "570": {
+  "pt-BR": "Lingerie e pijamas femininos",
+  "es": "Lencería y pijamas para mujer"
+ },
+ "571": {
+  "pt-BR": "Agasalhos e casacos femininos",
+  "es": "Abrigos para mujer"
+ },
+ "572": {
+  "pt-BR": "Roupa esportiva feminina",
+  "es": "Ropa deportiva para mujer"
+ },
+ "573": {
+  "pt-BR": "Calçados femininos",
+  "es": "Calzado para mujer"
+ },
+ "574": {
+  "pt-BR": "Arte corporal",
+  "es": "Arte corporal"
+ },
+ "575": {
+  "pt-BR": "Moda infantil",
+  "es": "Ropa infantil"
+ },
+ "576": {
+  "pt-BR": "Roupas de grife",
+  "es": "Ropa de diseñador"
+ },
+ "577": {
+  "pt-BR": "Tendências de moda",
+  "es": "Tendencias de moda"
+ },
+ "578": {
+  "pt-BR": "Alta-costura",
+  "es": "Alta costura"
+ },
+ "579": {
+  "pt-BR": "Moda masculina",
+  "es": "Moda masculina"
+ },
+ "580": {
+  "pt-BR": "Acessórios masculinos",
+  "es": "Accesorios masculinos"
+ },
+ "581": {
+  "pt-BR": "Joias e relógios masculinos",
+  "es": "Joyería y relojes para hombre"
+ },
+ "582": {
+  "pt-BR": "Roupas masculinas",
+  "es": "Ropa masculina"
+ },
+ "583": {
+  "pt-BR": "Roupa social masculina para o trabalho",
+  "es": "Ropa de oficina para hombre"
+ },
+ "584": {
+  "pt-BR": "Roupa casual masculina",
+  "es": "Ropa casual para hombre"
+ },
+ "585": {
+  "pt-BR": "Traje de gala masculino",
+  "es": "Ropa formal para hombre"
+ },
+ "586": {
+  "pt-BR": "Agasalhos e casacos masculinos",
+  "es": "Abrigos para hombre"
+ },
+ "587": {
+  "pt-BR": "Roupa esportiva masculina",
+  "es": "Ropa deportiva para hombre"
+ },
+ "588": {
+  "pt-BR": "Cuecas e pijamas masculinos",
+  "es": "Ropa interior y pijamas para hombre"
+ },
+ "589": {
+  "pt-BR": "Calçados masculinos",
+  "es": "Calzado para hombre"
+ },
+ "590": {
+  "pt-BR": "Cuidados pessoais",
+  "es": "Cuidado personal"
+ },
+ "591": {
+  "pt-BR": "Banho",
+  "es": "Baño y ducha"
+ },
+ "592": {
+  "pt-BR": "Desodorantes e antitranspirantes",
+  "es": "Desodorantes y antitranspirantes"
+ },
+ "593": {
+  "pt-BR": "Higiene bucal",
+  "es": "Higiene bucal"
+ },
+ "594": {
+  "pt-BR": "Barbear",
+  "es": "Afeitado"
+ },
+ "595": {
+  "pt-BR": "Moda de rua",
+  "es": "Moda urbana"
+ },
+ "596": {
+  "pt-BR": "Tecnologia e informática",
+  "es": "Tecnología e informática"
+ },
+ "597": {
+  "pt-BR": "Inteligência artificial",
+  "es": "Inteligencia artificial"
+ },
+ "598": {
+  "pt-BR": "Realidade aumentada",
+  "es": "Realidad aumentada"
+ },
+ "599": {
+  "pt-BR": "Informática",
+  "es": "Informática"
+ },
+ "600": {
+  "pt-BR": "Redes de computadores",
+  "es": "Redes informáticas"
+ },
+ "601": {
+  "pt-BR": "Periféricos",
+  "es": "Periféricos"
+ },
+ "602": {
+  "pt-BR": "Softwares e aplicativos",
+  "es": "Software y aplicaciones"
+ },
+ "603": {
+  "pt-BR": "Gráficos 3D",
+  "es": "Gráficos 3D"
+ },
+ "604": {
+  "pt-BR": "Editores de fotos",
+  "es": "Software de edición de fotos"
+ },
+ "605": {
+  "pt-BR": "Shareware e freeware",
+  "es": "Shareware y freeware"
+ },
+ "606": {
+  "pt-BR": "Softwares de vídeo",
+  "es": "Software de video"
+ },
+ "607": {
+  "pt-BR": "Videoconferência",
+  "es": "Videoconferencias"
+ },
+ "608": {
+  "pt-BR": "Antivírus",
+  "es": "Antivirus"
+ },
+ "609": {
+  "pt-BR": "Navegadores",
+  "es": "Navegadores"
+ },
+ "610": {
+  "pt-BR": "Animação por computador",
+  "es": "Animación por computadora"
+ },
+ "611": {
+  "pt-BR": "Bancos de dados",
+  "es": "Bases de datos"
+ },
+ "612": {
+  "pt-BR": "Editoração eletrônica",
+  "es": "Autoedición"
+ },
+ "613": {
+  "pt-BR": "Áudio digital",
+  "es": "Audio digital"
+ },
+ "614": {
+  "pt-BR": "Softwares gráficos",
+  "es": "Software de gráficos"
+ },
+ "615": {
+  "pt-BR": "Sistemas operacionais",
+  "es": "Sistemas operativos"
+ },
+ "616": {
+  "pt-BR": "Armazenamento de dados e data warehouse",
+  "es": "Almacenamiento de datos y data warehouse"
+ },
+ "617": {
+  "pt-BR": "Computadores de mesa",
+  "es": "Computadoras de escritorio"
+ },
+ "618": {
+  "pt-BR": "Segurança da informação e de redes",
+  "es": "Seguridad informática y de redes"
+ },
+ "619": {
+  "pt-BR": "Internet",
+  "es": "Internet"
+ },
+ "620": {
+  "pt-BR": "Computação em nuvem",
+  "es": "Computación en la nube"
+ },
+ "621": {
+  "pt-BR": "Desenvolvimento web",
+  "es": "Desarrollo web"
+ },
+ "622": {
+  "pt-BR": "Hospedagem de sites",
+  "es": "Alojamiento web"
+ },
+ "623": {
+  "pt-BR": "E-mail",
+  "es": "Correo electrónico"
+ },
+ "624": {
+  "pt-BR": "Internet para iniciantes",
+  "es": "Internet para principiantes"
+ },
+ "625": {
+  "pt-BR": "Internet das coisas",
+  "es": "Internet de las cosas"
+ },
+ "626": {
+  "pt-BR": "Suporte de TI e internet",
+  "es": "Soporte de TI e internet"
+ },
+ "627": {
+  "pt-BR": "Busca",
+  "es": "Búsqueda"
+ },
+ "628": {
+  "pt-BR": "Redes sociais",
+  "es": "Redes sociales"
+ },
+ "629": {
+  "pt-BR": "Web design e HTML",
+  "es": "Diseño web y HTML"
+ },
+ "630": {
+  "pt-BR": "Notebooks",
+  "es": "Laptops"
+ },
+ "631": {
+  "pt-BR": "Linguagens de programação",
+  "es": "Lenguajes de programación"
+ },
+ "632": {
+  "pt-BR": "Eletrônicos",
+  "es": "Electrónica de consumo"
+ },
+ "633": {
+  "pt-BR": "Câmeras e filmadoras",
+  "es": "Cámaras y videocámaras"
+ },
+ "634": {
+  "pt-BR": "Home theater e entretenimento doméstico",
+  "es": "Sistemas de entretenimiento en casa"
+ },
+ "635": {
+  "pt-BR": "Smartphones",
+  "es": "Teléfonos inteligentes"
+ },
+ "636": {
+  "pt-BR": "Tablets e leitores digitais",
+  "es": "Tabletas y lectores electrónicos"
+ },
+ "637": {
+  "pt-BR": "Tecnologia vestível",
+  "es": "Tecnología vestible"
+ },
+ "638": {
+  "pt-BR": "Robótica",
+  "es": "Robótica"
+ },
+ "639": {
+  "pt-BR": "Realidade virtual",
+  "es": "Realidad virtual"
+ },
+ "640": {
+  "pt-BR": "Televisão",
+  "es": "Televisión"
+ },
+ "641": {
+  "pt-BR": "Animação e anime",
+  "es": "Animación y anime"
+ },
+ "642": {
+  "pt-BR": "Novela",
+  "es": "Telenovela"
+ },
+ "643": {
+  "pt-BR": "Cinema independente e de arte",
+  "es": "Cine independiente y de autor"
+ },
+ "645": {
+  "pt-BR": "Família e infantil",
+  "es": "Familiar e infantil"
+ },
+ "646": {
+  "pt-BR": "Comédia",
+  "es": "Comedia"
+ },
+ "647": {
+  "pt-BR": "Drama",
+  "es": "Drama"
+ },
+ "648": {
+  "pt-BR": "Factual",
+  "es": "Factual"
+ },
+ "649": {
+  "pt-BR": "Datas comemorativas",
+  "es": "Festividades"
+ },
+ "650": {
+  "pt-BR": "Videoclipes",
+  "es": "Videoclips"
+ },
+ "651": {
+  "pt-BR": "Reality show",
+  "es": "Telerrealidad"
+ },
+ "652": {
+  "pt-BR": "Ficção científica",
+  "es": "Ciencia ficción"
+ },
+ "653": {
+  "pt-BR": "Viagem",
+  "es": "Viajes"
+ },
+ "654": {
+  "pt-BR": "Acessórios de viagem",
+  "es": "Accesorios de viaje"
+ },
+ "655": {
+  "pt-BR": "Destinos",
+  "es": "Destinos"
+ },
+ "656": {
+  "pt-BR": "Viagens para a África",
+  "es": "Viajes a África"
+ },
+ "657": {
+  "pt-BR": "Viagens para a Ásia",
+  "es": "Viajes a Asia"
+ },
+ "658": {
+  "pt-BR": "Viagens para a Austrália e a Oceania",
+  "es": "Viajes a Australia y Oceanía"
+ },
+ "659": {
+  "pt-BR": "Viagens para a Europa",
+  "es": "Viajes a Europa"
+ },
+ "660": {
+  "pt-BR": "Viagens para a América do Norte",
+  "es": "Viajes a Norteamérica"
+ },
+ "661": {
+  "pt-BR": "Viagens polares",
+  "es": "Viajes polares"
+ },
+ "662": {
+  "pt-BR": "Viagens para a América do Sul",
+  "es": "Viajes a Sudamérica"
+ },
+ "663": {
+  "pt-BR": "Preparação e dicas de viagem",
+  "es": "Preparación y consejos de viaje"
+ },
+ "664": {
+  "pt-BR": "Tipos de viagem",
+  "es": "Tipos de viaje"
+ },
+ "665": {
+  "pt-BR": "Turismo de aventura",
+  "es": "Turismo de aventura"
+ },
+ "666": {
+  "pt-BR": "Viagens em família",
+  "es": "Viajes en familia"
+ },
+ "667": {
+  "pt-BR": "Lua de mel e escapadas",
+  "es": "Lunas de miel y escapadas"
+ },
+ "668": {
+  "pt-BR": "Hotéis e motéis",
+  "es": "Hoteles y moteles"
+ },
+ "669": {
+  "pt-BR": "Viagens de trem",
+  "es": "Viajes en tren"
+ },
+ "670": {
+  "pt-BR": "Viagens de carro",
+  "es": "Viajes por carretera"
+ },
+ "671": {
+  "pt-BR": "Spas",
+  "es": "Spas"
+ },
+ "672": {
+  "pt-BR": "Viagens aéreas",
+  "es": "Viajes en avión"
+ },
+ "673": {
+  "pt-BR": "Viagens de praia",
+  "es": "Viajes de playa"
+ },
+ "674": {
+  "pt-BR": "Pousadas",
+  "es": "Hostales con desayuno"
+ },
+ "675": {
+  "pt-BR": "Viagens econômicas",
+  "es": "Viajes económicos"
+ },
+ "676": {
+  "pt-BR": "Viagens de negócios",
+  "es": "Viajes de negocios"
+ },
+ "677": {
+  "pt-BR": "Camping",
+  "es": "Campamento"
+ },
+ "678": {
+  "pt-BR": "Cruzeiros",
+  "es": "Cruceros"
+ },
+ "679": {
+  "pt-BR": "Bate e volta",
+  "es": "Excursiones de un día"
+ },
+ "680": {
+  "pt-BR": "Videogames",
+  "es": "Videojuegos"
+ },
+ "681": {
+  "pt-BR": "Jogos de console",
+  "es": "Juegos de consola"
+ },
+ "682": {
+  "pt-BR": "eSports",
+  "es": "eSports"
+ },
+ "683": {
+  "pt-BR": "Jogos para celular",
+  "es": "Juegos para celular"
+ },
+ "684": {
+  "pt-BR": "Jogos para PC",
+  "es": "Juegos para PC"
+ },
+ "685": {
+  "pt-BR": "Gêneros de videogame",
+  "es": "Géneros de videojuegos"
+ },
+ "686": {
+  "pt-BR": "Jogos de ação",
+  "es": "Videojuegos de acción"
+ },
+ "687": {
+  "pt-BR": "Jogos de RPG",
+  "es": "Videojuegos de rol"
+ },
+ "688": {
+  "pt-BR": "Jogos de simulação",
+  "es": "Videojuegos de simulación"
+ },
+ "689": {
+  "pt-BR": "Jogos de esporte",
+  "es": "Videojuegos deportivos"
+ },
+ "690": {
+  "pt-BR": "Jogos de estratégia",
+  "es": "Videojuegos de estrategia"
+ },
+ "691": {
+  "pt-BR": "Jogos de ação e aventura",
+  "es": "Videojuegos de acción y aventura"
+ },
+ "692": {
+  "pt-BR": "Jogos de aventura",
+  "es": "Videojuegos de aventura"
+ },
+ "693": {
+  "pt-BR": "Jogos casuais",
+  "es": "Juegos casuales"
+ },
+ "694": {
+  "pt-BR": "Jogos educativos",
+  "es": "Videojuegos educativos"
+ },
+ "695": {
+  "pt-BR": "Jogos de exercício e fitness",
+  "es": "Videojuegos de ejercicio y fitness"
+ },
+ "696": {
+  "pt-BR": "MMOs",
+  "es": "MMO"
+ },
+ "697": {
+  "pt-BR": "Jogos musicais e de festa",
+  "es": "Videojuegos musicales y de fiesta"
+ },
+ "698": {
+  "pt-BR": "Jogos de quebra-cabeça",
+  "es": "Videojuegos de rompecabezas"
+ },
+ "700": {
+  "pt-BR": "Suspense",
+  "es": "Suspenso"
+ },
+ "1KXCLD": {
+  "pt-BR": "Feriados e datas comemorativas",
+  "es": "Días festivos"
+ },
+ "6i4dB6": {
+  "pt-BR": "Spam ou conteúdo nocivo",
+  "es": "Spam o contenido dañino"
+ },
+ "80DV8O": {
+  "pt-BR": "Comunicação",
+  "es": "Comunicación"
+ },
+ "8FD8nI": {
+  "pt-BR": "Terrorismo",
+  "es": "Terrorismo"
+ },
+ "8VZQHL": {
+  "pt-BR": "Eventos",
+  "es": "Eventos"
+ },
+ "8YPBBL": {
+  "pt-BR": "Assuntos cívicos",
+  "es": "Asuntos cívicos"
+ },
+ "A0AH3G": {
+  "pt-BR": "Talk show",
+  "es": "Programa de entrevistas"
+ },
+ "EZWB7V": {
+  "pt-BR": "História",
+  "es": "Historia"
+ },
+ "HxqYV1": {
+  "pt-BR": "Discurso de ódio e atos de agressão",
+  "es": "Discurso de odio y actos de agresión"
+ },
+ "I4GWl6": {
+  "pt-BR": "Morte, lesões ou conflito militar",
+  "es": "Muerte, lesiones o conflicto militar"
+ },
+ "II436J": {
+  "pt-BR": "Jogos de terror",
+  "es": "Videojuegos de terror"
+ },
+ "JLBCU7": {
+  "pt-BR": "Entretenimento",
+  "es": "Entretenimiento"
+ },
+ "KHPC5A": {
+  "pt-BR": "Crimes reais",
+  "es": "Crímenes reales"
+ },
+ "KHPC6A": {
+  "pt-BR": "Faroeste",
+  "es": "Western"
+ },
+ "MQ2XML": {
+  "pt-BR": "Jogos adultos",
+  "es": "Videojuegos para adultos"
+ },
+ "Rm3SiT": {
+  "pt-BR": "Conteúdo adulto e sexualmente explícito",
+  "es": "Contenido para adultos y sexual explícito"
+ },
+ "SPSHQ5": {
+  "pt-BR": "Gêneros",
+  "es": "Géneros"
+ },
+ "TIFQA5": {
+  "pt-BR": "Estilo de vida",
+  "es": "Estilo de vida"
+ },
+ "VK7KD0": {
+  "pt-BR": "Jogos de corrida",
+  "es": "Videojuegos de carreras"
+ },
+ "VKIV56": {
+  "pt-BR": "Natureza",
+  "es": "Naturaleza"
+ },
+ "VWGKS7": {
+  "pt-BR": "Jogos para a família",
+  "es": "Videojuegos familiares"
+ },
+ "W3CW2J": {
+  "pt-BR": "Produtividade",
+  "es": "Productividad"
+ },
+ "WQC6HR": {
+  "pt-BR": "Mapas e navegação",
+  "es": "Mapas y navegación"
+ },
+ "XtODT3": {
+  "pt-BR": "Crimes, atos nocivos a indivíduos e à sociedade e violações de direitos humanos",
+  "es": "Delitos, actos dañinos contra personas y la sociedad y violaciones de derechos humanos"
+ },
+ "Z7rJBM": {
+  "pt-BR": "Questões sociais sensíveis e controversas",
+  "es": "Temas sociales sensibles y controvertidos"
+ },
+ "ZJG29S": {
+  "pt-BR": "Jogos de cassino e apostas",
+  "es": "Videojuegos de casino y apuestas"
+ },
+ "avbNf2": {
+  "pt-BR": "Armas e munições",
+  "es": "Armas y municiones"
+ },
+ "j9PaO9": {
+  "pt-BR": "Obscenidade e palavrões",
+  "es": "Obscenidad y lenguaje soez"
+ },
+ "mm3UXx": {
+  "pt-BR": "Pirataria online",
+  "es": "Piratería en línea"
+ },
+ "pg0WhF": {
+  "pt-BR": "Drogas ilícitas, tabaco, cigarros eletrônicos, vape e álcool",
+  "es": "Drogas ilícitas, tabaco, cigarrillos electrónicos, vapeo y alcohol"
+ },
+ "v9i3On": {
+  "pt-BR": "Temas sensíveis",
+  "es": "Temas sensibles"
+ }
+}
