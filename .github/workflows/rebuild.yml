@@ -1,0 +1,63 @@
+# Monthly rebuild of every taxonomy from the official sources.
+#
+# Requirement: in the repository, turn on
+# Settings > Actions > General > Workflow permissions >
+# "Allow GitHub Actions to create and approve pull requests".
+# Without it, the `gh pr create` step fails with a permission error.
+#
+# When the rebuild changes any file, the workflow commits the result to a
+# branch named rebuild/YYYY-MM-DD and opens a pull request whose body is the
+# Markdown report from scripts/diff.py. When nothing changed, it stops there.
+
+name: Monthly rebuild
+
+on:
+  schedule:
+    - cron: "0 6 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: monthly-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild taxonomies
+        run: python scripts/build.py --cache .cache/raw
+
+      - name: Open pull request when something changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes after the rebuild. Nothing to do."
+            exit 0
+          fi
+          DAY="$(date -u +%Y-%m-%d)"
+          BRANCH="rebuild/${DAY}"
+          python scripts/diff.py --base HEAD > /tmp/diff.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "${BRANCH}"
+          git add -A
+          git commit -m "Monthly rebuild ${DAY}"
+          git push --force-with-lease origin "${BRANCH}"
+          gh pr create \
+            --base "${GITHUB_REF_NAME}" \
+            --head "${BRANCH}" \
+            --title "Monthly rebuild ${DAY}" \
+            --body-file /tmp/diff.md

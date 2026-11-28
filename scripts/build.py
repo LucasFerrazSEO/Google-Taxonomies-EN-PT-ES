@@ -247,12 +247,251 @@ def build_gbp(cache: Path | None) -> None:
     print(f"  with sector group: {sum(1 for r in rows if r['group_en'])} of {len(rows)}")
 
 
+# --- helpers for the 1.1.0 additions ------------------------------------------
+GCNL_DIR = ROOT / "content" / "google-cloud-natural-language-categories"
+ADS_URL = "https://developers.google.com/static/google-ads/api/data/tables/verticals.csv"
+PLAY_DIR = ROOT / "apps" / "google-play-categories"
+CNAE_URL = "https://concla.ibge.gov.br/images/concla/documentacao/CNAE_Subclasses_2_3_Estrutura_Detalhada.xlsx"
+SCHEMA_URL = "https://schema.org/version/latest/schemaorg-current-https-types.csv"
+SHOPIFY_GOOGLE_URL = ("https://raw.githubusercontent.com/Shopify/product-taxonomy/{tag}/data/integrations/"
+                      "google/2021-09-21/mappings/from_shopify.yml")
+
+
+def fetch_bytes(url: str, cache: Path | None, name: str) -> bytes:
+    if cache is not None and (cache / name).exists():
+        return (cache / name).read_bytes()
+    req = urllib.request.Request(url, headers={"User-Agent": "taxonomy-builder/1.0"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = resp.read()
+    if cache is not None:
+        cache.mkdir(parents=True, exist_ok=True)
+        (cache / name).write_bytes(data)
+    return data
+
+
+def load_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def write_table(folder: Path, name: str, fields: list[str], rows: list[dict]) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / f"{name}.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: r.get(k, "") for k in fields})
+    with open(folder / f"{name}.json", "w", encoding="utf-8", newline="\n") as f:
+        json.dump([{k: r.get(k, "") for k in fields} for r in rows], f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{folder.relative_to(ROOT)}/{name}: {len(rows)} rows")
+
+
+def read_xlsx_rows(data: bytes) -> list[list[str]]:
+    """Minimal reader for the first sheet of an .xlsx file (standard library only)."""
+    import zipfile
+    import xml.etree.ElementTree as ET
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+    z = zipfile.ZipFile(io.BytesIO(data))
+    shared = []
+    if "xl/sharedStrings.xml" in z.namelist():
+        for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns):
+            shared.append("".join(t.text or "" for t in si.iter(f"{{{ns['m']}}}t")))
+    sheet = sorted(n for n in z.namelist() if n.startswith("xl/worksheets/sheet"))[0]
+    rows = []
+    for row in ET.fromstring(z.read(sheet)).iter(f"{{{ns['m']}}}row"):
+        cells: dict[int, str] = {}
+        for c in row.findall("m:c", ns):
+            ref = re.match(r"([A-Z]+)", c.get("r", "A")).group(1)
+            col = 0
+            for ch in ref:
+                col = col * 26 + ord(ch) - 64
+            v = c.find("m:v", ns)
+            if c.get("t") == "s" and v is not None:
+                val = shared[int(v.text)]
+            elif c.get("t") == "inlineStr":
+                val = "".join(t.text or "" for t in c.iter(f"{{{ns['m']}}}t"))
+            else:
+                val = v.text if v is not None else ""
+            cells[col - 1] = (val or "").strip()
+        if cells:
+            rows.append([cells.get(i, "") for i in range(max(cells) + 1)])
+    return rows
+
+
+# --- Google Cloud Natural Language content categories (v2) -------------------
+def build_gcnl(cache: Path | None) -> None:
+    folder = GCNL_DIR
+    official = [l.strip() for l in (folder / "source-v2.txt").read_text(encoding="utf-8").splitlines() if l.strip().startswith("/")]
+    official_set = set(official)
+    tr = load_json(folder / "translations-unofficial.json")
+    nodes: dict[str, dict] = {}
+    for path in official:
+        parts = path.strip("/").split("/")
+        for i in range(1, len(parts) + 1):
+            pid = "/" + "/".join(parts[:i])
+            if pid not in nodes:
+                t = tr.get(pid, {})
+                nodes[pid] = {"id": pid, "parent_id": "/" + "/".join(parts[:i - 1]) if i > 1 else "",
+                              "name_en": parts[i - 1], "name_pt_br": t.get("pt-BR", ""), "name_es": t.get("es", "")}
+    rows = sorted(nodes.values(), key=lambda r: r["id"])
+    for r in rows:
+        r["returned_by_api"] = "yes" if r["id"] in official_set else "no"
+    fill_paths(rows)
+    write_outputs(folder, rows, extra=["returned_by_api"])
+
+
+# --- Google Ads verticals ----------------------------------------------------
+def build_ads(cache: Path | None) -> None:
+    folder = ROOT / "advertising" / "google-ads-verticals"
+    text = fetch(ADS_URL, cache, "google-ads-verticals.csv").lstrip("﻿")
+    tr = load_json(folder / "translations-unofficial.json")
+    rows = []
+    for rec in csv.DictReader(io.StringIO(text)):
+        vid = rec["Criterion ID"].strip()
+        parent = rec["Parent ID"].strip()
+        t = tr.get(vid, {})
+        rows.append({"id": vid, "parent_id": "" if parent in ("", "0") else parent,
+                     "name_en": rec["Category"].strip().strip("/").split("/")[-1],
+                     "name_pt_br": t.get("pt-BR", ""), "name_es": t.get("es", "")})
+    fill_paths(rows)
+    write_outputs(folder, rows)
+
+
+# --- Google Play app and game categories -------------------------------------
+def build_play(cache: Path | None) -> None:
+    folder = PLAY_DIR
+    tops = {"app": ("Apps", "Apps", "Aplicaciones"), "game": ("Games", "Jogos", "Juegos")}
+    rows = [{"id": k, "parent_id": "", "name_en": v[0], "name_pt_br": v[1], "name_es": v[2]} for k, v in tops.items()]
+    with open(folder / "source.csv", encoding="utf-8-sig") as f:
+        for rec in csv.DictReader(f):
+            slug = re.sub(r"[^a-z0-9]+", "-", rec["en"].lower()).strip("-")
+            kind = {"app": "app", "jogo": "game", "game": "game"}[rec["tipo"].strip()]
+            rows.append({"id": f"{kind}/{slug}", "parent_id": kind,
+                         "name_en": rec["en"], "name_pt_br": rec["pt-BR"], "name_es": rec["es"]})
+    fill_paths(rows)
+    write_outputs(folder, rows)
+
+
+# --- CNAE 2.3 (IBGE) ----------------------------------------------------------
+def build_cnae(cache: Path | None) -> None:
+    folder = ROOT / "classifications" / "cnae-2.3"
+    data = read_xlsx_rows(fetch_bytes(CNAE_URL, cache, "cnae-2.3.xlsx"))
+    tr = load_json(folder / "translations-unofficial.json")
+    rows, last = [], {}
+    for rec in data:
+        rec = rec + [""] * (6 - len(rec))
+        name = rec[5]
+        level = next((i for i in range(5) if rec[i]), None)
+        if level is None or not name or rec[level] in ("Seção", "Códigos"):
+            continue
+        code = rec[level]
+        last[level] = code
+        for k in list(last):
+            if k > level:
+                del last[k]
+        parent = last.get(level - 1, "") if level > 0 else ""
+        t = tr.get(code, {})
+        rows.append({"id": code, "parent_id": parent, "name_pt_br": name,
+                     "name_en": t.get("en", ""), "name_es": t.get("es", "")})
+    fill_paths(rows)
+    write_outputs(folder, rows)
+
+
+# --- Mappings -----------------------------------------------------------------
+def _tax(folder: str) -> dict[str, dict]:
+    with open(ROOT / folder / "taxonomy.csv", encoding="utf-8") as f:
+        return {r["id"]: r for r in csv.DictReader(f)}
+
+
+def build_map_shopify_google(cache: Path | None) -> None:
+    text = fetch(SHOPIFY_GOOGLE_URL.format(tag=SHOPIFY_TAG), cache, "shopify-from_shopify.yml")
+    shop = _tax("products/shopify-product-taxonomy")
+    goog = _tax("products/google-product-taxonomy")
+    rows, current, in_output = [], None, False
+    for line in text.splitlines():
+        s = line.strip()
+        if s.startswith("- input:"):
+            current, in_output = None, False
+        elif s.startswith("product_category_id:") and not in_output:
+            current = s.split(":", 1)[1].strip().strip("'\"") or None
+        elif s.startswith("output:"):
+            in_output = True
+        elif in_output and s.startswith("- ") and current:
+            gid = s[2:].strip().strip("'\"")
+            if current in shop and gid in goog:
+                rows.append({"shopify_id": current, "shopify_path_en": shop[current]["path_en"],
+                             "google_id": gid, "google_path_en": goog[gid]["path_en"],
+                             "google_path_pt_br": goog[gid]["path_pt_br"], "google_path_es": goog[gid]["path_es"]})
+    write_table(ROOT / "mappings" / "shopify-to-google-product-taxonomy", "mapping",
+                ["shopify_id", "shopify_path_en", "google_id", "google_path_en", "google_path_pt_br", "google_path_es"], rows)
+
+
+def build_map_gcid_schema(cache: Path | None) -> None:
+    folder = ROOT / "mappings" / "gbp-category-to-schema-org"
+    mapping = load_json(folder / "source.json")
+    if not mapping:
+        print(f"{folder.relative_to(ROOT)}: skipped (no source.json)")
+        return
+    parents: dict[str, list[str]] = {}
+    for rec in csv.DictReader(io.StringIO(fetch(SCHEMA_URL, cache, "schemaorg-types.csv"))):
+        parents[rec["label"]] = [p.strip().rsplit("/", 1)[-1] for p in rec.get("subTypeOf", "").split(",") if p.strip()]
+
+    def chain(t: str) -> str:
+        out, seen = [t], {t}
+        while parents.get(out[-1]):
+            nxt = parents[out[-1]][0]
+            if nxt in seen:
+                break
+            out.append(nxt)
+            seen.add(nxt)
+        return " > ".join(reversed(out))
+
+    gbp = _tax("local/google-business-profile-categories")
+    rows = []
+    for gcid, m in sorted(mapping.items()):
+        g = gbp.get(gcid, {})
+        rows.append({"gcid": gcid, "name_en": g.get("name_en", ""), "name_pt_br": g.get("name_pt_br", ""),
+                     "name_es": g.get("name_es", ""), "schema_type": m["type"],
+                     "schema_url": f"https://schema.org/{m['type']}", "schema_path": chain(m["type"]),
+                     "confidence": m["confidence"]})
+    write_table(folder, "mapping", ["gcid", "name_en", "name_pt_br", "name_es", "schema_type", "schema_url",
+                                    "schema_path", "confidence"], rows)
+
+
+def build_map_cnae_gcid(cache: Path | None) -> None:
+    folder = ROOT / "mappings" / "cnae-to-gbp-category"
+    mapping = load_json(folder / "source.json")
+    if not mapping:
+        print(f"{folder.relative_to(ROOT)}: skipped (no source.json)")
+        return
+    cnae = _tax("classifications/cnae-2.3")
+    gbp = _tax("local/google-business-profile-categories")
+    rows = []
+    for code, m in sorted(mapping.items()):
+        c = cnae.get(code, {})
+        for rank, gcid in enumerate(m.get("gcids", []), 1):
+            g = gbp.get(gcid, {})
+            rows.append({"cnae_code": code, "cnae_name_pt_br": c.get("name_pt_br", ""), "cnae_name_en": c.get("name_en", ""),
+                         "rank": rank, "gcid": gcid, "gcid_name_pt_br": g.get("name_pt_br", ""),
+                         "gcid_name_en": g.get("name_en", ""), "gcid_name_es": g.get("name_es", ""),
+                         "confidence": m.get("confidence", "")})
+    write_table(folder, "mapping", ["cnae_code", "cnae_name_pt_br", "cnae_name_en", "rank", "gcid", "gcid_name_pt_br",
+                                    "gcid_name_en", "gcid_name_es", "confidence"], rows)
+
+
 BUILDERS = {
     "google": build_google,
     "shopify": build_shopify,
     "iptc": build_iptc,
     "iab": build_iab,
     "gbp": build_gbp,
+    "gcnl": build_gcnl,
+    "ads": build_ads,
+    "play": build_play,
+    "cnae": build_cnae,
+    "map-shopify-google": build_map_shopify_google,
+    "map-gcid-schema": build_map_gcid_schema,
+    "map-cnae-gcid": build_map_cnae_gcid,
 }
 
 

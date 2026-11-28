@@ -15,6 +15,9 @@ Perfil da Empresa.
 ## Conteúdo
 
 - [Taxonomias](#taxonomias)
+- [Mapeamentos](#mapeamentos)
+- [Listas prontas para blog](#listas-prontas-para-blog)
+- [Página de busca](#página-de-busca)
 - [Formato dos arquivos](#formato-dos-arquivos)
 - [Como usar](#como-usar)
 - [Gerar os arquivos de novo](#gerar-os-arquivos-de-novo)
@@ -31,12 +34,36 @@ Perfil da Empresa.
 | [`content/iptc-media-topics`](content/iptc-media-topics) | IPTC Media Topics, a taxonomia de assuntos do jornalismo e do mercado editorial | 1.058 temas ativos | 6 | en-US, pt-BR, es, oficiais (76 lacunas preenchidas e marcadas) | 2026-09-30 |
 | [`content/iab-content-taxonomy-3.1`](content/iab-content-taxonomy-3.1) | IAB Tech Lab Content Taxonomy 3.1, usada por blogs, portais e anúncios | 704 | 4 | en oficial, pt-BR e es traduzidos por este projeto | 3.1 |
 | [`local/google-business-profile-categories`](local/google-business-profile-categories) | Categorias do Perfil da Empresa no Google, pelo `gcid` | 4.047 | plana | en, pt-BR, es (Espanha) e es-419 (América Latina) | listas de terceiros, novembro de 2026 |
+| [`content/google-cloud-natural-language-categories`](content/google-cloud-natural-language-categories) | Categorias de conteúdo do Google Cloud Natural Language (v2), as classes que a API devolve para um texto | 1.288 nós | 4 | en oficial, pt-BR e es traduzidos por este projeto | v2, novembro de 2026 |
+| [`advertising/google-ads-verticals`](advertising/google-ads-verticals) | Verticais do Google Ads (categorias de produtos e serviços) | 2.558 | 6 | en oficial, pt-BR e es traduzidos por este projeto | novembro de 2026 |
+| [`apps/google-play-categories`](apps/google-play-categories) | Categorias de apps e gêneros de jogos do Google Play | 50 | 2 | en, pt-BR, es oficiais | novembro de 2026 |
+| [`classifications/cnae-2.3`](classifications/cnae-2.3) | CNAE 2.3, a Classificação Nacional de Atividades Econômicas (IBGE), da seção à subclasse | 2.397 | 5 | pt-BR oficial, en e es traduzidos por este projeto | 2.3 |
+
+## Mapeamentos
+
+| Pasta | De → para | Linhas | Fonte |
+|---|---|---|---|
+| [`mappings/gbp-category-to-schema-org`](mappings/gbp-category-to-schema-org) | Categoria do Perfil da Empresa → tipo do schema.org, com o caminho do tipo e o nível de confiança | 4.047 | este projeto (schema.org v30.1) |
+| [`mappings/shopify-to-google-product-taxonomy`](mappings/shopify-to-google-product-taxonomy) | Categoria da Shopify → categoria da taxonomia de produtos do Google, com o caminho do Google nos três idiomas | 14.528 | arquivo de integração da Shopify, release v2026-11 |
+| [`mappings/cnae-to-gbp-category`](mappings/cnae-to-gbp-category) | Subclasse da CNAE → até três categorias sugeridas do Perfil da Empresa (a de `rank` 1 é a sugestão de categoria principal) | 1.969 linhas para 1.331 subclasses | este projeto, só sugestão |
+
+Confiança nos mapeamentos deste projeto: `high` é tipo ou categoria feita para aquele negócio exato, `medium` é uma próxima ou o tipo pai, `low` é um genérico por falta de opção e `none` (só na CNAE) indica que não há categoria adequada.
+
+## Listas prontas para blog
+
+A pasta [`blog-starter-sets`](blog-starter-sets) traz listas de categorias de blog para 15 segmentos (clínica, odontologia, advocacia, contabilidade, loja virtual, agência, restaurante, imobiliária, escola, academia, turismo, software, construção, beleza e pet), 197 categorias no total. Cada categoria tem o nome nos três idiomas, o id da IAB 3.1 e, quando cabe, o id do IPTC. Um CSV por segmento e tudo junto no `sets.json`.
+
+## Página de busca
+
+O `docs/index.html` é uma página de busca estática: escolha a taxonomia, digite uma palavra em qualquer um dos três idiomas e copie o id. Com o GitHub Pages ativado na pasta `docs/`, ela fica em `https://lucasferrazseo.github.io/Google-Taxonomies-EN-PT-ES/`.
 
 Qual usar:
 
 - **Categorias de blog ou portal de notícias:** IAB 3.1 para uma árvore curta e comercial; IPTC Media Topics para uma árvore editorial mais funda;
 - **Categorias de loja ou catálogo:** taxonomia do Google se você envia feed ao Merchant Center; Shopify se quer a árvore mais detalhada e atual;
-- **Negócio local:** categorias do Perfil da Empresa, para escolher a categoria principal e as secundárias e comparar os nomes entre idiomas.
+- **Negócio local:** categorias do Perfil da Empresa, para escolher a categoria principal e as secundárias e comparar os nomes entre idiomas; o mapeamento para schema.org dá o `@type` do JSON-LD do negócio, e o da CNAE parte do código de atividade do cartão CNPJ;
+- **Anúncios e classificação de conteúdo:** verticais do Google Ads e categorias do Cloud Natural Language, as classes que o próprio Google usa para públicos e para textos;
+- **Apps:** categorias do Google Play.
 
 ## Formato dos arquivos
 
@@ -95,7 +122,11 @@ rodar o script mais de uma vez.
 
 - A taxonomia de produtos do Google não muda desde 2021-09-21. O Merchant Center continua aceitando, mas tipos de produto novos podem faltar.
 - O Google não publica lista oficial baixável das categorias do Perfil da Empresa. A lista daqui vem de listas de terceiros (ver [NOTICE](NOTICE.md)) e pode divergir do que o Google mostra em cada país. Confirme sempre a categoria dentro do Perfil da Empresa antes de escolher.
-- Os nomes em pt-BR e es da IAB e 76 nomes do IPTC são traduções deste projeto. Não são oficiais.
+- Os nomes em pt-BR e es da IAB, das categorias do Cloud Natural Language e das verticais do Google Ads, os nomes em en e es da CNAE e 76 nomes do IPTC são traduções deste projeto. Não são oficiais.
+- Os mapeamentos feitos por este projeto (Perfil da Empresa para schema.org, CNAE para Perfil da Empresa) são sugestões editoriais. Confira a coluna `confidence` e o próprio negócio antes de usar.
+- Ficaram de fora, com o motivo: categorias do Google Trends (só existem por endpoint não documentado), categorias de vídeo do YouTube (a política da API limita guardar os dados), mapeamento IAB 2.x para 3.1 (a IAB Tech Lab não publica) e ISIC Rev.4 / CIIU (os termos de uso da ONU não permitem redistribuir).
+- A lista do Cloud Natural Language fica em uma cópia local (`source-v2.txt`) e a do Google Play em `source.csv`, porque nenhuma das duas tem arquivo estável para baixar. Elas são atualizadas à mão.
+- Um workflow mensal (`.github/workflows/rebuild.yml`) refaz os arquivos e abre um pull request quando uma fonte muda; o `scripts/diff.py` resume as diferenças.
 - O mesmo nome pode aparecer em dois IDs (por exemplo, duas categorias do Perfil da Empresa com o mesmo nome em espanhol). Cruze sempre pelo `id`, nunca pelo nome.
 - Este projeto não tem vínculo com Google, Shopify, IPTC ou IAB Tech Lab nem é endossado por eles.
 
