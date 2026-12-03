@@ -13,8 +13,27 @@ category research.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with code under the MIT license and the data license of each source listed in NOTICE.md. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Dataset of Google and related category taxonomies in English, Portuguese and Spanish, side by side with the same ID |
+| Who it is for | Blog and news site editors, online stores, Merchant Center feed managers, local businesses choosing Business Profile categories, developers |
+| Problem it solves | Using the same product, content or Business Profile categories in three languages, with one ID that joins them |
+| What it includes | Google Product Taxonomy, Google Business Profile categories, IAB Content Taxonomy 3.1, IPTC Media Topics, Shopify taxonomy, Google Ads verticals, mappings and blog starter sets |
+| Requirements | Python 3.9+, standard library only (only to rebuild the files with scripts/build.py) |
+| Runs on | Static CSV, JSON and text files, the rebuild script downloads every source |
+| Content language | English (en-US), Portuguese (pt-BR) and Spanish (es, plus es-419 for Business Profile) |
+| Related surfaces | Google Merchant Center, Google Business Profile, Google Ads, Google Cloud Natural Language, Google Play, Shopify |
+| Limitations | Business Profile categories come from third-party lists, and part of the translations are made by this project, not official |
+| License | Code MIT, each dataset keeps its source license, translations by this project CC BY 4.0 (see NOTICE.md) |
+| Version | v1.1.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Taxonomies](#taxonomies)
 - [Mappings](#mappings)
 - [Blog starter sets](#blog-starter-sets)
