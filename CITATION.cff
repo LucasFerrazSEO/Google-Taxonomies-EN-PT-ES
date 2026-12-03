@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: dataset
+title: "Google-Taxonomies-EN-PT-ES"
+abstract: "Google taxonomies in English, Portuguese and Spanish: Google Product Taxonomy, Business Profile categories, Google Ads verticals, IAB, IPTC and Shopify, with shared IDs, CSV and JSON. By Lucas Ferraz."
+version: 1.1.0
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES"
+url: "https://lucasferrazseo.com/glossario/google-perfil-da-empresa/"
+keywords:
+  - categories
+  - cnae
+  - content-taxonomy
+  - dataset
+  - google-ads
+  - google-business-profile
+  - google-merchant-center
+  - google-product-taxonomy
+  - iab-taxonomy
+  - iptc
+  - local-seo
+  - multilingual
+  - portuguese
+  - product-taxonomy
+  - schema-org
+  - seo
+  - spanish
+  - taxonomy

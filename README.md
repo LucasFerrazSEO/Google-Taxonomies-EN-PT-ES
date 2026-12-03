@@ -11,6 +11,8 @@ and one plain text list per language, ready to use as blog categories,
 product categories in a store, Merchant Center mapping or Business Profile
 category research.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with code under the MIT license and the data license of each source listed in NOTICE.md. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Taxonomies](#taxonomies)
