@@ -14,8 +14,27 @@ de categorías del Perfil de Empresa.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con código bajo la licencia MIT y la licencia de los datos de cada fuente indicada en NOTICE.md. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Conjunto de datos de taxonomías de categorías de Google y afines en inglés, portugués y español, lado a lado con el mismo ID |
+| Para quién es | Editores de blogs y sitios de noticias, tiendas en línea, responsables de feeds de Merchant Center, negocios locales que eligen categorías del Perfil de Empresa, desarrolladores |
+| Problema que resuelve | Usar las mismas categorías de producto, de contenido o del Perfil de Empresa en tres idiomas, con un ID que las une |
+| Qué incluye | Taxonomía de productos de Google, categorías del Perfil de Empresa, IAB Content Taxonomy 3.1, IPTC Media Topics, taxonomía de Shopify, verticales de Google Ads, mapeos y listas para blog |
+| Requisitos | Python 3.9+, solo biblioteca estándar (solo para rehacer los archivos con scripts/build.py) |
+| Dónde se ejecuta | Archivos estáticos en CSV, JSON y texto, el script de reconstrucción descarga cada fuente |
+| Idioma del contenido | Inglés (en-US), portugués (pt-BR) y español (es, más es-419 en el Perfil de Empresa) |
+| Superficies relacionadas | Google Merchant Center, Perfil de Empresa de Google, Google Ads, Google Cloud Natural Language, Google Play, Shopify |
+| Limitaciones | Las categorías del Perfil de Empresa vienen de listas de terceros, y parte de las traducciones son de este proyecto, no oficiales |
+| Licencia | Código MIT, cada conjunto de datos mantiene la licencia de su fuente, traducciones de este proyecto CC BY 4.0 (ver NOTICE.md) |
+| Versión | v1.1.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Taxonomías](#taxonomías)
 - [Mapeos](#mapeos)
 - [Listas listas para blog](#listas-listas-para-blog)

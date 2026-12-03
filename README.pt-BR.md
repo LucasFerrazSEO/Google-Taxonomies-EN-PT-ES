@@ -14,8 +14,27 @@ Perfil da Empresa.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com código sob a licença MIT e a licença dos dados de cada fonte listada no NOTICE.md. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Conjunto de dados de taxonomias de categorias do Google e afins em inglês, português e espanhol, lado a lado com o mesmo ID |
+| Para quem é | Editores de blog e de site de notícias, lojas virtuais, quem envia feed ao Merchant Center, negócios locais que escolhem categorias do Perfil da Empresa, desenvolvedores |
+| Problema que resolve | Usar as mesmas categorias de produto, de conteúdo ou do Perfil da Empresa em três idiomas, com um ID que liga os três |
+| O que inclui | Taxonomia de produtos do Google, categorias do Perfil da Empresa, IAB Content Taxonomy 3.1, IPTC Media Topics, taxonomia da Shopify, verticais do Google Ads, mapeamentos e listas prontas para blog |
+| Requisitos | Python 3.9+, só biblioteca padrão (só para gerar os arquivos de novo com scripts/build.py) |
+| Onde roda | Arquivos estáticos em CSV, JSON e texto, o script de geração baixa cada fonte |
+| Idioma do conteúdo | Inglês (en-US), português (pt-BR) e espanhol (es, mais es-419 no Perfil da Empresa) |
+| Superfícies relacionadas | Google Merchant Center, Perfil da Empresa no Google, Google Ads, Google Cloud Natural Language, Google Play, Shopify |
+| Limitações | As categorias do Perfil da Empresa vêm de listas de terceiros, e parte das traduções é deste projeto, não oficial |
+| Licença | Código MIT, cada conjunto de dados mantém a licença da fonte, traduções deste projeto CC BY 4.0 (ver NOTICE.md) |
+| Versão | v1.1.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Conteúdo
 
+- [Resumo rápido](#resumo-rápido)
 - [Taxonomias](#taxonomias)
 - [Mapeamentos](#mapeamentos)
 - [Listas prontas para blog](#listas-prontas-para-blog)
