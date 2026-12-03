@@ -12,6 +12,8 @@ por idioma, lista para usar como categorías de blog, categorías de
 productos de una tienda en línea, mapeo en Merchant Center o investigación
 de categorías del Perfil de Empresa.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con código bajo la licencia MIT y la licencia de los datos de cada fuente indicada en NOTICE.md. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Taxonomías](#taxonomías)

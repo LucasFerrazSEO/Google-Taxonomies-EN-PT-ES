@@ -12,6 +12,8 @@ idioma, pronta para usar como categorias de blog, categorias de produto de
 loja virtual, mapeamento no Merchant Center ou pesquisa de categorias do
 Perfil da Empresa.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com código sob a licença MIT e a licença dos dados de cada fonte listada no NOTICE.md. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Conteúdo
 
 - [Taxonomias](#taxonomias)
