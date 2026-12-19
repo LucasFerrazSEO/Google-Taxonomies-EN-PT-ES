@@ -4,32 +4,31 @@
 
 [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) [![Datos: ver NOTICE](https://img.shields.io/badge/Datos-ver%20NOTICE-lightgrey.svg)](NOTICE.md)
 
-Taxonomías de categorías de productos, de contenido (blog) y del Perfil de
-Empresa de Google (antes Google My Business) en **inglés (en-US)**,
+Taxonomías de categorías de productos, de contenido (blog), de anuncios y
+de aplicaciones en **inglés (en-US)**,
 **portugués (pt-BR)** y **español (es)**, lado a lado, con el mismo ID en
 los tres idiomas. Cada taxonomía viene en CSV, JSON y una lista de texto
 por idioma, lista para usar como categorías de blog, categorías de
-productos de una tienda en línea, mapeo en Merchant Center o investigación
-de categorías del Perfil de Empresa.
+productos de una tienda en línea o mapeo en Merchant Center.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con código bajo la licencia MIT y la licencia de los datos de cada fuente indicada en NOTICE.md. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con código bajo la licencia MIT y la licencia de los datos de cada fuente indicada en NOTICE.md. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
 | | |
 |---|---|
 | Qué es | Conjunto de datos de taxonomías de categorías de Google y afines en inglés, portugués y español, lado a lado con el mismo ID |
-| Para quién es | Editores de blogs y sitios de noticias, tiendas en línea, responsables de feeds de Merchant Center, negocios locales que eligen categorías del Perfil de Empresa, desarrolladores |
-| Problema que resuelve | Usar las mismas categorías de producto, de contenido o del Perfil de Empresa en tres idiomas, con un ID que las une |
-| Qué incluye | Taxonomía de productos de Google, categorías del Perfil de Empresa, IAB Content Taxonomy 3.1, IPTC Media Topics, taxonomía de Shopify, verticales de Google Ads, mapeos y listas para blog |
+| Para quién es | Editores de blogs y sitios de noticias, tiendas en línea, responsables de feeds de Merchant Center, desarrolladores |
+| Problema que resuelve | Usar las mismas categorías de producto o de contenido en tres idiomas, con un ID que las une |
+| Qué incluye | Taxonomía de productos de Google, IAB Content Taxonomy 3.1, IPTC Media Topics, taxonomía de Shopify, verticales de Google Ads, mapeo de Shopify a Google y listas para blog |
 | Requisitos | Python 3.9+, solo biblioteca estándar (solo para rehacer los archivos con scripts/build.py) |
 | Dónde se ejecuta | Archivos estáticos en CSV, JSON y texto, el script de reconstrucción descarga cada fuente |
-| Idioma del contenido | Inglés (en-US), portugués (pt-BR) y español (es, más es-419 en el Perfil de Empresa) |
-| Superficies relacionadas | Google Merchant Center, Perfil de Empresa de Google, Google Ads, Google Cloud Natural Language, Google Play, Shopify |
-| Limitaciones | Las categorías del Perfil de Empresa vienen de listas de terceros, y parte de las traducciones son de este proyecto, no oficiales |
+| Idioma del contenido | Inglés (en-US), portugués (pt-BR) y español (es) |
+| Superficies relacionadas | Google Merchant Center, Google Ads, Google Cloud Natural Language, Google Play, Shopify |
+| Limitaciones | Parte de las traducciones son de este proyecto, no oficiales |
 | Licencia | Código MIT, cada conjunto de datos mantiene la licencia de su fuente, traducciones de este proyecto CC BY 4.0 (ver NOTICE.md) |
 | Versión | v1.1.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -56,7 +55,6 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | [`products/shopify-product-taxonomy`](products/shopify-product-taxonomy) | Taxonomía estándar de productos de Shopify | 14.606 | 8 | en, pt-BR, es, todos oficiales | release v2026-11 |
 | [`content/iptc-media-topics`](content/iptc-media-topics) | IPTC Media Topics, la taxonomía de temas del periodismo y del sector editorial | 1.058 temas activos | 6 | en-US, pt-BR, es, oficiales (76 vacíos completados y marcados) | 2026-09-30 |
 | [`content/iab-content-taxonomy-3.1`](content/iab-content-taxonomy-3.1) | IAB Tech Lab Content Taxonomy 3.1, usada por blogs, medios y anuncios | 704 | 4 | en oficial, pt-BR y es traducidos por este proyecto | 3.1 |
-| [`local/google-business-profile-categories`](local/google-business-profile-categories) | Categorías del Perfil de Empresa de Google, por `gcid` | 4.047 | plana | en, pt-BR, es (España) y es-419 (América Latina) | listas de terceros, noviembre de 2026 |
 | [`content/google-cloud-natural-language-categories`](content/google-cloud-natural-language-categories) | Categorías de contenido de Google Cloud Natural Language (v2), las clases que la API devuelve para un texto | 1.288 nodos | 4 | en oficial, pt-BR y es traducidos por este proyecto | v2, noviembre de 2026 |
 | [`advertising/google-ads-verticals`](advertising/google-ads-verticals) | Verticales de Google Ads (categorías de productos y servicios) | 2.558 | 6 | en oficial, pt-BR y es traducidos por este proyecto | noviembre de 2026 |
 | [`apps/google-play-categories`](apps/google-play-categories) | Categorías de aplicaciones y géneros de juegos de Google Play | 50 | 2 | en, pt-BR, es oficiales | noviembre de 2026 |
@@ -66,11 +64,8 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 | Carpeta | De → a | Filas | Fuente |
 |---|---|---|---|
-| [`mappings/gbp-category-to-schema-org`](mappings/gbp-category-to-schema-org) | Categoría del Perfil de Empresa → tipo de schema.org, con la ruta del tipo y un nivel de confianza | 4.047 | este proyecto (schema.org v30.1) |
 | [`mappings/shopify-to-google-product-taxonomy`](mappings/shopify-to-google-product-taxonomy) | Categoría de Shopify → categoría de la taxonomía de productos de Google, con la ruta de Google en los tres idiomas | 14.528 | archivo de integración de Shopify, release v2026-11 |
-| [`mappings/cnae-to-gbp-category`](mappings/cnae-to-gbp-category) | Subclase de la CNAE → hasta tres categorías sugeridas del Perfil de Empresa (`rank` 1 es la sugerencia de categoría principal) | 1.969 filas para 1.331 subclases | este proyecto, solo sugerencias |
 
-Confianza en los mapeos de este proyecto: `high` es un tipo o categoría hecho para ese negocio exacto, `medium` uno cercano o el tipo padre, `low` uno genérico por falta de opción y `none` (solo en la CNAE) indica que no hay categoría adecuada.
 
 ## Listas listas para blog
 
@@ -84,7 +79,6 @@ Cuál usar:
 
 - **Categorías de blog o sitio de noticias:** IAB 3.1 para un árbol corto y comercial; IPTC Media Topics para un árbol editorial más profundo;
 - **Categorías de tienda o catálogo:** la taxonomía de Google si envías feeds a Merchant Center; Shopify si quieres el árbol más detallado y actual;
-- **Negocio local:** categorías del Perfil de Empresa, para elegir la categoría principal y las secundarias y comparar los nombres entre idiomas; el mapeo a schema.org da el `@type` del JSON-LD del negocio, y el de la CNAE parte del código de actividad de una empresa brasileña;
 - **Anuncios y clasificación de contenido:** verticales de Google Ads y categorías de Cloud Natural Language, las clases que el propio Google usa para audiencias y para textos;
 - **Aplicaciones:** categorías de Google Play.
 
@@ -98,7 +92,6 @@ Cada carpeta tiene los mismos archivos:
 Columnas adicionales:
 
 - **IPTC:** `unofficial_translation` indica los idiomas (`pt-BR`, `es`) en los que IPTC todavía no publicó el nombre y este proyecto completó el vacío (fuente en `translations-unofficial.json`);
-- **Perfil de Empresa:** `name_es_419` (español de América Latina) y `group_en` (grupo de sector, del conjunto de datos de lobstr.io), además de `es-419.txt`.
 
 Las traducciones de la IAB están en [`content/iab-content-taxonomy-3.1/translations.json`](content/iab-content-taxonomy-3.1/translations.json).
 
@@ -144,21 +137,17 @@ cuando ejecutes el script más de una vez.
 ## Limitaciones
 
 - La taxonomía de productos de Google no cambia desde 2021-09-21. Merchant Center la sigue aceptando, pero pueden faltar tipos de producto nuevos.
-- Google no publica una lista oficial descargable de las categorías del Perfil de Empresa. La lista de aquí viene de listas de terceros (ver [NOTICE](NOTICE.md)) y puede diferir de lo que Google muestra en cada país. Confirma siempre la categoría dentro del Perfil de Empresa antes de elegirla.
 - Los nombres en pt-BR y es de la IAB, de las categorías de Cloud Natural Language y de las verticales de Google Ads, los nombres en en y es de la CNAE y 76 nombres de IPTC son traducciones de este proyecto. No son oficiales.
-- Los mapeos hechos por este proyecto (Perfil de Empresa a schema.org, CNAE a Perfil de Empresa) son sugerencias editoriales. Revisa la columna `confidence` y el propio negocio antes de usarlos.
-- Quedaron fuera, con el motivo: categorías de Google Trends (solo existen en un endpoint no documentado), categorías de video de YouTube (la política de la API limita guardar los datos), un mapeo IAB 2.x a 3.1 (IAB Tech Lab no lo publica) e ISIC Rev.4 / CIIU (los términos de uso de la ONU no permiten redistribuirla).
+- Quedaron fuera, con el motivo: categorías del Perfil de Empresa de Google (Google no publica una lista descargable con licencia de reutilización), categorías de Google Trends (solo existen en un endpoint no documentado), categorías de video de YouTube (la política de la API limita guardar los datos), un mapeo IAB 2.x a 3.1 (IAB Tech Lab no lo publica) e ISIC Rev.4 / CIIU (los términos de uso de la ONU no permiten redistribuirla).
 - La lista de Cloud Natural Language se guarda como copia local (`source-v2.txt`) y la de Google Play como `source.csv`, porque ninguna tiene un archivo estable para descargar. Se actualizan a mano.
 - Un workflow mensual (`.github/workflows/rebuild.yml`) rehace los archivos y abre un pull request cuando cambia una fuente; `scripts/diff.py` resume las diferencias.
-- El mismo nombre puede aparecer en dos IDs (por ejemplo, dos categorías del Perfil de Empresa con el mismo nombre en español). Cruza siempre por `id`, nunca por nombre.
+- El mismo nombre puede aparecer en dos IDs. Cruza siempre por `id`, nunca por nombre.
 - Este proyecto no tiene vínculo con Google, Shopify, IPTC ni IAB Tech Lab ni cuenta con su respaldo.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é Google Perfil da Empresa?](https://lucasferrazseo.com/glossario/google-perfil-da-empresa/) (entrada del glosario de Lucas Ferraz SEO): qué es el Perfil de Empresa de Google, quién puede tenerlo y por qué un perfil puede no aparecer en la búsqueda.
-- [Como criar e otimizar o perfil da empresa no Google](https://lucasferrazseo.com/blog/seo-local/como-criar-e-otimizar-o-perfil-da-empresa-no-google/) (artículo del blog de Lucas Ferraz SEO): cómo crear, verificar y optimizar un Perfil de Empresa de Google con servicios y atributos.
 - [Como planejar a estrutura de site para gerar leads](https://lucasferrazseo.com/blog/sites-para-empresas/estrutura-de-site/) (artículo del blog de Lucas Ferraz SEO): cómo planificar la estructura de un sitio, los tipos de página y los enlaces entre ellas.
 
 ## Repositorios relacionados

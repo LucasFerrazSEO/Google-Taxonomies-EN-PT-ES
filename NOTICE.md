@@ -32,14 +32,6 @@ This project is not affiliated with or endorsed by any of them.
 - **License:** Creative Commons Attribution 3.0 (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/, as stated in the source repository. Attribution: "IAB Tech Lab Content Taxonomy 3.1, IAB Technology Laboratory".
 - **Changes:** the Portuguese (pt-BR) and Spanish (es) names are translations by this project, not by IAB Tech Lab, in `translations.json` (CC BY 4.0). The English names and IDs are unchanged.
 
-## Google Business Profile categories
-
-- **Folder:** `local/google-business-profile-categories/`
-- **Category names and IDs (`gcid`):** defined by Google. Google does not publish a downloadable list; its Business Profile APIs do not allow storing the list.
-- **Names per language (en, pt-BR, es, es-419):** compiled from the public lists by Hypetrix, https://hypetrix.com/resources/google-business-profile-categories/ (downloaded November 2026; no license stated by the source).
-- **Sector group (`group_en`):** from "Google Business Categories" by lobstr.io, https://github.com/lobstrio/google-business-categories, licensed CC BY 4.0. Attribution: lobstr.io, https://www.lobstr.io/blog/google-business-categories.
-- **Note:** this list is not official and can differ from what Google shows in a given country. If you are a rights holder and want this folder changed or removed, open an issue.
-
 ## Google Cloud Natural Language content categories
 
 - **Folder:** `content/google-cloud-natural-language-categories/`
@@ -70,8 +62,6 @@ This project is not affiliated with or endorsed by any of them.
 ## Mappings
 
 - **`mappings/shopify-to-google-product-taxonomy/`:** from Shopify's integration file `data/integrations/google/2021-09-21/mappings/from_shopify.yml`, release `v2026-11`, MIT, Copyright (c) Shopify. Rows kept only when both ids exist in the taxonomies of this repository.
-- **`mappings/gbp-category-to-schema-org/`:** made by this project (`source.json`, CC BY 4.0). Type names and hierarchy from schema.org v30.1, https://schema.org, licensed CC BY-SA 3.0.
-- **`mappings/cnae-to-gbp-category/`:** made by this project (`source.json`, CC BY 4.0), suggestions only.
 
 ## Blog starter sets
 

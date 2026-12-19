@@ -11,6 +11,15 @@ report from `python scripts/diff.py`, which can be pasted here.
 
 <!-- next -->
 
+### Removed
+
+- `local/google-business-profile-categories`: the names came from a third-party list with no stated license, and Google publishes no downloadable list with a license for reuse.
+- `mappings/gbp-category-to-schema-org` and `mappings/cnae-to-gbp-category`, which depended on that list.
+
+### Changed
+
+- READMEs with a single author section and one further reading link.
+
 ## [1.1.0] - 2026-11-28
 
 ### Added

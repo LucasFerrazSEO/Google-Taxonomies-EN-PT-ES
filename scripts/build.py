@@ -40,8 +40,6 @@ IPTC_LANG = {"en": "en-US", "pt-BR": "pt-BR", "es": "es"}
 IAB_URL = ("https://raw.githubusercontent.com/InteractiveAdvertisingBureau/Taxonomies/main/"
            "Content%20Taxonomies/Content%20Taxonomy%203.1.tsv")
 
-GBP_HYPETRIX_URL = "https://hypetrix.com/wp-json/hypetrix/v1/gbp-categories/csv?lang={lang}"
-GBP_LOBSTR_URL = "https://raw.githubusercontent.com/lobstrio/google-business-categories/main/data/google-business-categories.csv"
 
 
 def fetch(url: str, cache: Path | None, name: str) -> str:
@@ -218,41 +216,11 @@ def build_iab(cache: Path | None) -> None:
     write_outputs(folder, rows)
 
 
-# --- Google Business Profile categories (third-party lists) ------------------
-def build_gbp(cache: Path | None) -> None:
-    """Flat list keyed by gcid. Names per language from the Hypetrix CSVs, sector group
-    (English) from the lobstr.io dataset (CC BY 4.0). Spanish: es = Spain, es_419 = Latin America."""
-    folder = ROOT / "local" / "google-business-profile-categories"
-    names: dict[str, dict[str, str]] = {}
-    for key, param in (("en", "en"), ("pt-BR", "pt"), ("es", "es"), ("es-419", "es-419")):
-        text = fetch(GBP_HYPETRIX_URL.format(lang=param), cache, f"gbp-hypetrix-{param}.csv").lstrip("﻿")
-        for rec in csv.DictReader(io.StringIO(text)):
-            gcid = rec["Category ID"].strip()
-            names.setdefault(gcid, {})[key] = rec["Category"].strip()
-    groups = {}
-    text = fetch(GBP_LOBSTR_URL, cache, "gbp-lobstr.csv").lstrip("﻿")
-    for rec in csv.DictReader(io.StringIO(text)):
-        groups[rec["gcid"].strip()] = rec["group"].strip()
-    rows = []
-    for gcid in sorted(names):
-        n = names[gcid]
-        row = {"id": gcid, "parent_id": "", "level": 1, "group_en": groups.get(gcid, ""), "name_es_419": n.get("es-419", "")}
-        for lang in LANGS:
-            row[f"name_{COL[lang]}"] = n.get(lang, "")
-            row[f"path_{COL[lang]}"] = n.get(lang, "")
-        rows.append(row)
-    write_outputs(folder, rows, extra=["name_es_419", "group_en"])
-    (folder / "es-419.txt").write_text(
-        "\n".join(r["name_es_419"] for r in rows if r["name_es_419"]) + "\n", encoding="utf-8", newline="\n")
-    print(f"  with sector group: {sum(1 for r in rows if r['group_en'])} of {len(rows)}")
-
-
 # --- helpers for the 1.1.0 additions ------------------------------------------
 GCNL_DIR = ROOT / "content" / "google-cloud-natural-language-categories"
 ADS_URL = "https://developers.google.com/static/google-ads/api/data/tables/verticals.csv"
 PLAY_DIR = ROOT / "apps" / "google-play-categories"
 CNAE_URL = "https://concla.ibge.gov.br/images/concla/documentacao/CNAE_Subclasses_2_3_Estrutura_Detalhada.xlsx"
-SCHEMA_URL = "https://schema.org/version/latest/schemaorg-current-https-types.csv"
 SHOPIFY_GOOGLE_URL = ("https://raw.githubusercontent.com/Shopify/product-taxonomy/{tag}/data/integrations/"
                       "google/2021-09-21/mappings/from_shopify.yml")
 
@@ -426,72 +394,16 @@ def build_map_shopify_google(cache: Path | None) -> None:
                 ["shopify_id", "shopify_path_en", "google_id", "google_path_en", "google_path_pt_br", "google_path_es"], rows)
 
 
-def build_map_gcid_schema(cache: Path | None) -> None:
-    folder = ROOT / "mappings" / "gbp-category-to-schema-org"
-    mapping = load_json(folder / "source.json")
-    if not mapping:
-        print(f"{folder.relative_to(ROOT)}: skipped (no source.json)")
-        return
-    parents: dict[str, list[str]] = {}
-    for rec in csv.DictReader(io.StringIO(fetch(SCHEMA_URL, cache, "schemaorg-types.csv"))):
-        parents[rec["label"]] = [p.strip().rsplit("/", 1)[-1] for p in rec.get("subTypeOf", "").split(",") if p.strip()]
-
-    def chain(t: str) -> str:
-        out, seen = [t], {t}
-        while parents.get(out[-1]):
-            nxt = parents[out[-1]][0]
-            if nxt in seen:
-                break
-            out.append(nxt)
-            seen.add(nxt)
-        return " > ".join(reversed(out))
-
-    gbp = _tax("local/google-business-profile-categories")
-    rows = []
-    for gcid, m in sorted(mapping.items()):
-        g = gbp.get(gcid, {})
-        rows.append({"gcid": gcid, "name_en": g.get("name_en", ""), "name_pt_br": g.get("name_pt_br", ""),
-                     "name_es": g.get("name_es", ""), "schema_type": m["type"],
-                     "schema_url": f"https://schema.org/{m['type']}", "schema_path": chain(m["type"]),
-                     "confidence": m["confidence"]})
-    write_table(folder, "mapping", ["gcid", "name_en", "name_pt_br", "name_es", "schema_type", "schema_url",
-                                    "schema_path", "confidence"], rows)
-
-
-def build_map_cnae_gcid(cache: Path | None) -> None:
-    folder = ROOT / "mappings" / "cnae-to-gbp-category"
-    mapping = load_json(folder / "source.json")
-    if not mapping:
-        print(f"{folder.relative_to(ROOT)}: skipped (no source.json)")
-        return
-    cnae = _tax("classifications/cnae-2.3")
-    gbp = _tax("local/google-business-profile-categories")
-    rows = []
-    for code, m in sorted(mapping.items()):
-        c = cnae.get(code, {})
-        for rank, gcid in enumerate(m.get("gcids", []), 1):
-            g = gbp.get(gcid, {})
-            rows.append({"cnae_code": code, "cnae_name_pt_br": c.get("name_pt_br", ""), "cnae_name_en": c.get("name_en", ""),
-                         "rank": rank, "gcid": gcid, "gcid_name_pt_br": g.get("name_pt_br", ""),
-                         "gcid_name_en": g.get("name_en", ""), "gcid_name_es": g.get("name_es", ""),
-                         "confidence": m.get("confidence", "")})
-    write_table(folder, "mapping", ["cnae_code", "cnae_name_pt_br", "cnae_name_en", "rank", "gcid", "gcid_name_pt_br",
-                                    "gcid_name_en", "gcid_name_es", "confidence"], rows)
-
-
 BUILDERS = {
     "google": build_google,
     "shopify": build_shopify,
     "iptc": build_iptc,
     "iab": build_iab,
-    "gbp": build_gbp,
     "gcnl": build_gcnl,
     "ads": build_ads,
     "play": build_play,
     "cnae": build_cnae,
     "map-shopify-google": build_map_shopify_google,
-    "map-gcid-schema": build_map_gcid_schema,
-    "map-cnae-gcid": build_map_cnae_gcid,
 }
 
 
