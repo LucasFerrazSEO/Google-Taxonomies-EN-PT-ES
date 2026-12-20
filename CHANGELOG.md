@@ -11,6 +11,8 @@ report from `python scripts/diff.py`, which can be pasted here.
 
 <!-- next -->
 
+## [2.0.0] - 2026-12-19
+
 ### Removed
 
 - `local/google-business-profile-categories`: the names came from a third-party list with no stated license, and Google publishes no downloadable list with a license for reuse.
@@ -53,5 +55,5 @@ report from `python scripts/diff.py`, which can be pasted here.
 - One `taxonomy.csv`, one `taxonomy.json` and one plain text file per language (`en.txt`, `pt-BR.txt`, `es.txt`) in every taxonomy folder.
 - `scripts/build.py` to rebuild every taxonomy from the official sources with the Python standard library only.
 
-[Unreleased]: https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES/releases/tag/v1.0.0
+
+

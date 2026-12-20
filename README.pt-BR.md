@@ -27,7 +27,7 @@ Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optim
 | Superfícies relacionadas | Google Merchant Center, Google Ads, Google Cloud Natural Language, Google Play, Shopify |
 | Limitações | Parte das traduções é deste projeto, não oficial |
 | Licença | Código MIT, cada conjunto de dados mantém a licença da fonte, traduções deste projeto CC BY 4.0 (ver NOTICE.md) |
-| Versão | v1.1.0 |
+| Versão | 2.0.0 |
 | Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
